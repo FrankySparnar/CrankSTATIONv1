@@ -880,7 +880,7 @@
 /obj/item/mail/junkmail,
 /obj/item/market_uplink/blackmarket,
 /obj/item/clothing/suit/armor/bulletproof{
-	desc = "A Type II heavy bulletproof vest that excels in protecting the wearer against traditional projectile weaponry and explosives to a minor extent."
+	desc = "A heavy bulletproof vest that excels in protecting the wearer against traditional projectile weaponry and explosives to a minor extent."
 	},
 /obj/item/coin/gold,
 /obj/item/vending_refill/donksnackvendor,

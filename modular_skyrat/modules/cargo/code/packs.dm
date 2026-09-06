@@ -253,7 +253,7 @@
 /datum/supply_pack/engineering/engi_inducers
 	name = "NT-150 Industrial Power Inducers Crate"
 	desc = "An improved model over the NT-75 EPI, the NT-150 charges at double the rate and contains an improved powercell. Contains two engineering-spec Inducers."
-	cost = CARGO_CRATE_VALUE * 6
+	cost = CARGO_CRATE_VALUE * 8.8
 	contains = list(
 		/obj/item/inducer,
 		/obj/item/inducer,
@@ -270,18 +270,18 @@
 	crate_name = "gas miner delivery beacon crate"
 	crate_type = /obj/structure/closet/crate/secure/engineering
 
-/datum/supply_pack/engineering/improved_rcd
-	name = "Improved RCD Crate"
-	desc = "Contains 3 upgraded RCDs featuring superior material storage. Each comes with complimentary frames and circuitry upgrades to boot!"
-	access = ACCESS_ENGINE_EQUIP
-	cost = CARGO_CRATE_VALUE * 18
-	contains = list(
-		/obj/item/construction/rcd/improved,
-		/obj/item/construction/rcd/improved,
-		/obj/item/construction/rcd/improved,
-	)
-	crate_name = "improved RCD crate"
-	crate_type = /obj/structure/closet/crate/secure/engineering
+// /datum/supply_pack/engineering/improved_rcd
+// 	name = "Improved RCD Crate"
+// 	desc = "Contains 3 upgraded RCDs featuring superior material storage. Each comes with complimentary frames and circuitry upgrades to boot!"
+// 	access = ACCESS_ENGINE_EQUIP
+// 	cost = CARGO_CRATE_VALUE * 18
+// 	contains = list(
+// 		/obj/item/construction/rcd/improved,
+// 		/obj/item/construction/rcd/improved,
+// 		/obj/item/construction/rcd/improved,
+// 	)
+// 	crate_name = "improved RCD crate"
+// 	crate_type = /obj/structure/closet/crate/secure/engineering
 
 /*
 *	MISC

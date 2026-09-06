@@ -1237,7 +1237,8 @@
 	id = "engsm";
 	name = "Radiation Chamber Shutters"
 	},
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "akV" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 8
@@ -18556,9 +18557,6 @@
 /turf/open/floor/iron,
 /area/station/science/ordnance/storage)
 "bUs" = (
-/obj/structure/medieval/bed_1x2{
-	dir = 8
-	},
 /obj/effect/turf_decal/siding/wood{
 	dir = 8
 	},
@@ -19653,12 +19651,6 @@
 	},
 /turf/open/floor/engine,
 /area/station/engineering/atmos/hfr_room)
-"caI" = (
-/obj/item/toy/plush/bigdeer{
-	name = "turbine deer"
-	},
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
 "caK" = (
 /obj/structure/rack,
 /obj/effect/spawner/random/maintenance,
@@ -22061,7 +22053,8 @@
 /area/station/engineering/supermatter/room)
 "cqD" = (
 /obj/structure/sign/warning/radiation,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "cqE" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/mapping_helpers/airlock/cyclelink_helper,
@@ -22070,10 +22063,12 @@
 	name = "Supermatter Chamber"
 	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/general,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "cqF" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/green/visible,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "cqO" = (
 /obj/machinery/door/airlock/security/glass{
 	id_tag = "innerbrig";
@@ -22113,7 +22108,8 @@
 "cqZ" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "cra" = (
 /obj/effect/mapping_helpers/airalarm/engine_access,
 /obj/effect/decal/cleanable/dirt,
@@ -22126,13 +22122,15 @@
 	chamber_id = "engine"
 	},
 /obj/effect/mapping_helpers/airalarm/tlv_no_checks,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "crb" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/components/binary/pump{
 	name = "Gas to Chamber"
 	},
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "crh" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -22157,7 +22155,8 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible{
 	dir = 6
 	},
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "crt" = (
 /obj/effect/mapping_helpers/airlock/cyclelink_helper{
 	dir = 1
@@ -22167,18 +22166,21 @@
 	name = "Supermatter Chamber"
 	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/general,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "cru" = (
 /obj/machinery/meter,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible{
 	dir = 5
 	},
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "crv" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible{
 	dir = 10
 	},
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "cry" = (
 /obj/machinery/door/airlock/external{
 	name = "Construction Zone";
@@ -22216,7 +22218,8 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible{
 	dir = 9
 	},
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "crK" = (
 /obj/machinery/atmospherics/pipe/heat_exchanging/junction{
 	dir = 8
@@ -23809,7 +23812,8 @@
 /area/station/command/vault)
 "cAm" = (
 /obj/machinery/power/supermatter_crystal/engine,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "cAo" = (
 /obj/effect/turf_decal/stripes/corner{
 	dir = 8
@@ -23986,7 +23990,8 @@
 /area/station/science/research)
 "cAP" = (
 /obj/structure/sign/warning/fire,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "cAR" = (
 /obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /obj/effect/mapping_helpers/airlock/cyclelink_helper{
@@ -24518,10 +24523,12 @@
 /area/station/engineering/supermatter/room)
 "cEf" = (
 /obj/machinery/status_display/ai,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "cEg" = (
 /obj/machinery/status_display/evac,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "cEh" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -24580,27 +24587,32 @@
 	id = "engsm";
 	name = "Radiation Chamber Shutters"
 	},
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "cEu" = (
 /obj/machinery/camera/directional/north{
 	c_tag = "Supermatter Chamber";
 	network = list("engine");
 	pixel_x = 23
 	},
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "cEw" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on{
 	dir = 8
 	},
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "cEx" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on{
 	dir = 4
 	},
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "cEz" = (
 /obj/structure/cable,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "cEA" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/turf_decal/stripes/line{
@@ -24610,7 +24622,8 @@
 	id = "engsm";
 	name = "Radiation Chamber Shutters"
 	},
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "cEB" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -24659,7 +24672,8 @@
 	id = "engsm";
 	name = "Radiation Chamber Shutters"
 	},
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "cEO" = (
 /obj/structure/table/glass,
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
@@ -24689,7 +24703,8 @@
 	id = "engsm";
 	name = "Radiation Chamber Shutters"
 	},
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "cFb" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 8
@@ -24716,7 +24731,8 @@
 	id = "engsm";
 	name = "Radiation Chamber Shutters"
 	},
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "cFk" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -24750,7 +24766,8 @@
 /area/station/engineering/supermatter/room)
 "cFw" = (
 /obj/structure/sign/warning/electric_shock,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "cFx" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 4
@@ -25604,12 +25621,15 @@
 /turf/open/floor/carpet/orange,
 /area/station/command/heads_quarters/ce)
 "cMD" = (
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "cMH" = (
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "cMN" = (
 /obj/effect/spawner/structure/window/reinforced/plasma,
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "cNo" = (
 /obj/machinery/airalarm/directional/south,
 /obj/effect/turf_decal/trimline/purple/filled/line,
@@ -25757,6 +25777,9 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
 	dir = 4
 	},
 /turf/open/floor/iron,
@@ -25910,7 +25933,8 @@
 /area/station/tcommsat/server)
 "cSG" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "cSH" = (
 /obj/machinery/meter,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/orange/visible{
@@ -28009,6 +28033,13 @@
 	},
 /turf/open/floor/iron,
 /area/station/commons/storage/tools)
+"dCU" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "dCX" = (
 /obj/machinery/airalarm/directional/south,
 /obj/structure/disposalpipe/segment{
@@ -29198,7 +29229,8 @@
 	},
 /obj/structure/window/reinforced/plasma/spawner/directional/east,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "ebA" = (
 /obj/item/radio/intercom/directional/north,
 /obj/effect/turf_decal/trimline/yellow/filled/warning{
@@ -32310,10 +32342,6 @@
 	},
 /turf/open/floor/plating,
 /area/station/maintenance/starboard/aft)
-"fnC" = (
-/obj/structure/medieval/bed_2x2,
-/turf/open/floor/carpet/red,
-/area/station/commons/dorms)
 "fnJ" = (
 /obj/machinery/hydroponics/constructable,
 /obj/machinery/door/window/left/directional/south,
@@ -33374,6 +33402,8 @@
 "fJu" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/spawner/random/trash/food_packaging,
+/obj/structure/cable,
+/obj/machinery/power/apc/auto_name/directional/west,
 /turf/open/floor/iron,
 /area/station/commons/vacant_room/commissary)
 "fJv" = (
@@ -38323,7 +38353,6 @@
 /obj/effect/turf_decal/stripes/line{
 	dir = 5
 	},
-/mob/living/simple_animal/bot/secbot/beepsky/armsky,
 /turf/open/floor/iron/dark,
 /area/station/security/armory)
 "hEP" = (
@@ -41939,11 +41968,6 @@
 	dir = 1
 	},
 /area/station/security/courtroom)
-"iSB" = (
-/obj/machinery/light/small/directional/east,
-/obj/effect/mapping_helpers/broken_floor,
-/turf/open/floor/wood,
-/area/station/command/heads_quarters/blueshield)
 "iSM" = (
 /obj/item/radio/intercom/directional/west,
 /turf/open/floor/wood,
@@ -45237,10 +45261,6 @@
 	dir = 1
 	},
 /obj/structure/table/glass,
-/obj/item/stack/medical/gauze{
-	pixel_x = -2;
-	pixel_y = 8
-	},
 /obj/item/stack/medical/suture,
 /obj/item/stack/medical/mesh{
 	pixel_x = 6;
@@ -46457,7 +46477,8 @@
 	},
 /obj/structure/window/reinforced/plasma/spawner/directional/west,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "kBl" = (
 /obj/structure/table,
 /obj/item/clothing/mask/gas,
@@ -46967,7 +46988,8 @@
 	},
 /obj/structure/window/reinforced/plasma/spawner/directional/east,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "kIS" = (
 /obj/machinery/door/airlock/security/glass{
 	name = "Prison Wing"
@@ -47728,6 +47750,12 @@
 	},
 /turf/open/floor/wood,
 /area/station/security/prison)
+"kUQ" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "kVv" = (
 /obj/effect/turf_decal/stripes/white/line{
 	dir = 4
@@ -49293,7 +49321,6 @@
 /obj/structure/closet/crate/mail/preopen,
 /obj/item/mail,
 /obj/item/paper,
-/obj/item/paper/crumpled/plap,
 /turf/open/floor/plating,
 /area/station/maintenance/port/aft)
 "lzR" = (
@@ -53707,7 +53734,8 @@
 /area/station/medical/surgery/theatre)
 "nfO" = (
 /obj/machinery/air_sensor/engine_chamber,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "nfU" = (
 /obj/machinery/airalarm/directional/west,
 /turf/open/floor/iron/dark,
@@ -54774,7 +54802,6 @@
 /obj/machinery/firealarm/directional/north,
 /obj/machinery/light/directional/north,
 /obj/item/stack/medical/mesh,
-/obj/item/stack/medical/gauze,
 /obj/item/stack/medical/suture,
 /obj/effect/turf_decal/tile/blue/full,
 /turf/open/floor/iron/dark/smooth_large,
@@ -54831,7 +54858,7 @@
 /turf/open/floor/wood,
 /area/station/maintenance/port/aft)
 "nCP" = (
-/obj/machinery/light/directional/south,
+/obj/machinery/light/small/directional/south,
 /turf/open/floor/iron,
 /area/station/commons/vacant_room/commissary)
 "nCS" = (
@@ -58565,8 +58592,8 @@
 	dir = 4
 	},
 /obj/structure/cable,
-/obj/structure/disposalpipe/segment{
-	dir = 9
+/obj/structure/disposalpipe/junction{
+	dir = 8
 	},
 /turf/open/floor/iron,
 /area/station/commons/vacant_room/commissary)
@@ -62793,10 +62820,6 @@
 /area/station/maintenance/port/aft)
 "qHw" = (
 /obj/machinery/light/directional/east,
-/obj/item/stack/medical/gauze{
-	pixel_x = -2;
-	pixel_y = 8
-	},
 /obj/item/stack/medical/mesh{
 	pixel_x = 6;
 	pixel_y = 5
@@ -63266,6 +63289,9 @@
 /area/station/hallway/primary/central)
 "qPX" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
 	dir = 4
 	},
 /turf/open/floor/iron,
@@ -63994,6 +64020,7 @@
 "rbV" = (
 /obj/effect/decal/cleanable/blood/gibs/old,
 /obj/structure/sign/warning/vacuum/directional/west,
+/obj/machinery/light/small/directional/west,
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "rcd" = (
@@ -68675,11 +68702,6 @@
 	},
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
-"sQp" = (
-/obj/machinery/light/small/directional/west,
-/obj/effect/mapping_helpers/broken_floor,
-/turf/open/floor/wood,
-/area/station/command/heads_quarters/blueshield)
 "sQs" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 4
@@ -70995,7 +71017,8 @@
 	},
 /obj/structure/window/reinforced/plasma/spawner/directional/west,
 /obj/machinery/power/energy_accumulator/grounding_rod/anchored,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "tKF" = (
 /obj/effect/turf_decal/siding/dark{
 	dir = 4;
@@ -73148,6 +73171,7 @@
 "uCC" = (
 /obj/effect/decal/cleanable/blood/old,
 /obj/structure/sign/warning/vacuum/directional/east,
+/obj/machinery/light/small/directional/east,
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "uCK" = (
@@ -74307,8 +74331,8 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/science/robotics/lab)
 "uVf" = (
-/obj/machinery/power/apc/auto_name/directional/west,
 /obj/structure/cable,
+/obj/machinery/light/directional/west,
 /turf/open/floor/iron,
 /area/station/commons/vacant_room/commissary)
 "uVi" = (
@@ -77255,9 +77279,9 @@
 	id = "commissaryshutter2";
 	pixel_x = 24
 	},
-/obj/machinery/light/directional/north,
 /obj/effect/spawner/random/trash,
 /obj/effect/decal/cleanable/dirt,
+/obj/machinery/light/small/directional/north,
 /turf/open/floor/iron,
 /area/station/commons/vacant_room/commissary)
 "wcb" = (
@@ -77925,7 +77949,8 @@
 	},
 /obj/structure/window/reinforced/plasma/spawner/directional/west,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "wpa" = (
 /obj/structure/disposalpipe/segment,
 /obj/structure/cable,
@@ -80479,7 +80504,8 @@
 	},
 /obj/structure/window/reinforced/plasma/spawner/directional/east,
 /obj/machinery/power/energy_accumulator/grounding_rod/anchored,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "xha" = (
 /obj/machinery/button/door/directional/north{
 	id = "rndbreak";
@@ -82249,10 +82275,6 @@
 	},
 /turf/open/floor/iron,
 /area/station/hallway/primary/fore)
-"xPm" = (
-/obj/machinery/light/directional/west,
-/turf/open/floor/iron,
-/area/station/commons/vacant_room/commissary)
 "xPs" = (
 /obj/effect/turf_decal/trimline/red/filled/line,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -105336,7 +105358,7 @@ btX
 aph
 tRC
 rbV
-sQp
+nFa
 cyz
 ciq
 mEE
@@ -105865,12 +105887,12 @@ aSs
 pcB
 fQa
 ctp
-xPm
+oHm
 fJu
 uVf
 hMP
 oXE
-xPm
+oHm
 ctp
 bfj
 aZK
@@ -106364,7 +106386,7 @@ aka
 aph
 xkT
 uCC
-iSB
+nFa
 cyz
 mEE
 mEE
@@ -106897,7 +106919,7 @@ oHm
 oHm
 nzH
 oHm
-oHm
+kUQ
 xDl
 ctp
 aZH
@@ -107154,7 +107176,7 @@ wbV
 oHm
 oHm
 oHm
-nzH
+dCU
 nCP
 ctp
 beA
@@ -122886,7 +122908,7 @@ bzs
 bzs
 cdL
 bzs
-caI
+uRx
 bzs
 bzs
 bzs
@@ -123058,7 +123080,7 @@ arf
 qar
 arf
 cTF
-fnC
+cTF
 jZq
 scA
 arf

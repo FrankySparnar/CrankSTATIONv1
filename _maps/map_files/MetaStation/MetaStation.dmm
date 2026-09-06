@@ -2145,7 +2145,8 @@
 "aMw" = (
 /obj/machinery/meter,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/green/visible,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "aMB" = (
 /obj/effect/turf_decal/tile/blue/half/contrasted,
 /turf/open/floor/iron/dark,
@@ -2243,7 +2244,8 @@
 /area/station/hallway/secondary/entry)
 "aOg" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/green/visible,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "aOo" = (
 /obj/structure/sink/kitchen/directional/south{
 	desc = "A sink used for washing one's hands and face. It looks rusty and home-made";
@@ -3641,7 +3643,8 @@
 /area/station/security/prison/mess)
 "bmU" = (
 /obj/machinery/light/small/directional/west,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "bmV" = (
 /obj/machinery/door/airlock/command{
 	name = "Emergency Escape"
@@ -4799,7 +4802,8 @@
 /area/station/medical/pharmacy)
 "bFR" = (
 /obj/machinery/light/small/directional/east,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "bGl" = (
 /obj/machinery/door/airlock/security/glass{
 	name = "Security E.V.A. Storage"
@@ -9117,7 +9121,8 @@
 	name = "Radiation Chamber Shutters"
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "dhi" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -11861,7 +11866,8 @@
 /area/station/maintenance/solars/starboard/aft)
 "edB" = (
 /obj/structure/sign/warning/electric_shock,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "edC" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -11937,7 +11943,8 @@
 /area/station/engineering/atmos/pumproom)
 "efq" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "eft" = (
 /obj/structure/extinguisher_cabinet/directional/north,
 /obj/structure/closet/secure_closet/security/sec,
@@ -12080,7 +12087,8 @@
 	dir = 4;
 	name = "Gas to Chamber"
 	},
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "ehs" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/siding/purple,
@@ -12526,7 +12534,8 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/green/visible,
 /obj/machinery/power/energy_accumulator/grounding_rod/anchored,
 /obj/structure/window/reinforced/plasma/spawner/directional/north,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "env" = (
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 8
@@ -12962,7 +12971,8 @@
 	id = "engsm";
 	name = "Radiation Chamber Shutters"
 	},
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "euj" = (
 /obj/machinery/suit_storage_unit/standard_unit,
 /obj/machinery/light_switch/directional/north,
@@ -16638,7 +16648,8 @@
 /area/station/service/library)
 "fKH" = (
 /obj/machinery/camera/directional/east,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "fKP" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -16984,7 +16995,8 @@
 /turf/open/floor/wood,
 /area/station/commons/lounge)
 "fSm" = (
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "fSz" = (
 /obj/effect/turf_decal/delivery,
 /obj/structure/disposalpipe/segment{
@@ -19214,7 +19226,8 @@
 	name = "Supermatter Chamber"
 	},
 /obj/effect/mapping_helpers/airlock/access/all/engineering/general,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "gGy" = (
 /turf/open/floor/iron/dark,
 /area/station/command/bridge)
@@ -19869,7 +19882,8 @@
 	id = "engsm";
 	name = "Radiation Chamber Shutters"
 	},
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "gSr" = (
 /obj/structure/bed/medical/emergency,
 /obj/machinery/camera/directional/west{
@@ -20690,7 +20704,8 @@
 /area/station/maintenance/aft/greater)
 "hgg" = (
 /obj/machinery/air_sensor/engine_chamber,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "hgi" = (
 /obj/structure/cable,
 /obj/structure/disposalpipe/segment{
@@ -25103,7 +25118,8 @@
 	name = "Radiation Chamber Shutters"
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "iGA" = (
 /obj/machinery/portable_atmospherics/canister/carbon_dioxide,
 /obj/effect/turf_decal/siding/purple,
@@ -26310,7 +26326,8 @@
 /area/station/medical/treatment_center)
 "jah" = (
 /obj/effect/spawner/structure/window/reinforced/plasma,
-/turf/open/floor/plating)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter)
 "jaj" = (
 /obj/structure/chair,
 /obj/structure/cable,
@@ -30702,7 +30719,8 @@
 /area/station/medical/pharmacy)
 "kxg" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "kxw" = (
 /obj/structure/cable,
 /obj/machinery/power/apc/auto_name/directional/east,
@@ -31658,7 +31676,8 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
 /obj/machinery/power/energy_accumulator/grounding_rod/anchored,
 /obj/structure/window/reinforced/plasma/spawner/directional/south,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "kMX" = (
 /obj/machinery/washing_machine,
 /obj/effect/turf_decal/tile/blue/opposingcorners{
@@ -36243,7 +36262,8 @@
 	dir = 4
 	},
 /obj/effect/mapping_helpers/airlock/access/all/engineering/general,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "muZ" = (
 /obj/machinery/camera/directional/west{
 	c_tag = "Departure Lounge - Port Fore"
@@ -41126,7 +41146,8 @@
 /area/station/security/office)
 "ocm" = (
 /obj/structure/sign/warning/fire,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "ocs" = (
 /obj/machinery/light/small/directional/east,
 /obj/machinery/camera/directional/east{
@@ -43590,7 +43611,8 @@
 /area/station/security/prison)
 "oVP" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "oVY" = (
 /obj/structure/chair{
 	dir = 8;
@@ -44130,7 +44152,8 @@
 /turf/open/floor/plating,
 /area/station/maintenance/starboard/lesser)
 "pgo" = (
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "pgA" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -51985,7 +52008,8 @@
 /area/station/ai/satellite/interior)
 "rNt" = (
 /obj/structure/cable,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "rNv" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 1
@@ -58121,7 +58145,8 @@
 "tUd" = (
 /obj/machinery/meter,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
-/turf/closed/wall/r_wall)
+/turf/closed/wall/r_wall,
+/area/station/engineering/supermatter)
 "tUh" = (
 /obj/effect/turf_decal/siding/wideplating_new{
 	dir = 4
@@ -58380,7 +58405,8 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
 /obj/structure/window/reinforced/plasma/spawner/directional/south,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "tXO" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/mapping_helpers/broken_floor,
@@ -60669,7 +60695,8 @@
 /area/station/commons/fitness/recreation)
 "uKV" = (
 /obj/machinery/power/supermatter_crystal/engine,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "uKW" = (
 /obj/effect/turf_decal/delivery,
 /obj/machinery/door/poddoor/preopen{
@@ -64328,7 +64355,8 @@
 	name = "Gas to Filter"
 	},
 /obj/machinery/light/small/directional/south,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "vWn" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -65812,7 +65840,8 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/on{
 	dir = 1
 	},
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "wvd" = (
 /obj/machinery/door/airlock{
 	id_tag = "Cabin5";
@@ -68658,7 +68687,8 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/green/visible,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
 /obj/structure/window/reinforced/plasma/spawner/directional/north,
-/turf/open/floor/engine)
+/turf/open/floor/engine,
+/area/station/engineering/supermatter)
 "xuS" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,

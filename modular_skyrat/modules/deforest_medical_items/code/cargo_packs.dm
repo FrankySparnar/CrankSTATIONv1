@@ -19,22 +19,22 @@
 		/obj/item/storage/medkit/combat_surgeon/stocked = 3,
 	)
 
-/datum/supply_pack/medical/kit_surgical
-	name = "Heavy Duty Medical Kit Crate - Surgical"
-	crate_name = "surgical kit crate"
-	desc = "Contains a grey first responder surgical kit."
-	access = ACCESS_MEDICAL
-	cost = CARGO_CRATE_VALUE * 9
-	contains = list(
-		/obj/item/storage/backpack/duffelbag/deforest_surgical/stocked,
-	)
+// /datum/supply_pack/medical/kit_surgical
+// 	name = "First Responder Surgical Kit Crate"
+// 	crate_name = "surgical kit crate"
+// 	desc = "Contains a grey first responder surgical kit."
+// 	access = ACCESS_MEDICAL
+// 	cost = CARGO_CRATE_VALUE * 9
+// 	contains = list(
+// 		/obj/item/storage/backpack/duffelbag/deforest_surgical/stocked,
+// 	)
 
-/datum/supply_pack/medical/kit_medical
-	name = "Heavy Duty Medical Kit Crate - Medical"
-	crate_name = "medical kit crate"
-	desc = "Contains an orange satchel medical kit."
-	access = ACCESS_MEDICAL
-	cost = CARGO_CRATE_VALUE * 12.5
-	contains = list(
-		/obj/item/storage/backpack/duffelbag/deforest_medkit/stocked,
-	)
+// /datum/supply_pack/medical/kit_medical
+// 	name = "Heavy Duty Medical Kit Crate"
+// 	crate_name = "medical kit crate"
+// 	desc = "Contains an orange satchel medical kit."
+// 	access = ACCESS_MEDICAL
+// 	cost = CARGO_CRATE_VALUE * 12.5
+// 	contains = list(
+// 		/obj/item/storage/backpack/duffelbag/deforest_medkit/stocked,
+// 	)

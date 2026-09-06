@@ -214,8 +214,8 @@
 /datum/supply_pack/security/armory/ballistic
 	name = "Combat Shotguns Crate"
 	desc = "For when the enemy absolutely needs to be replaced with lead. \
-		Contains three Aussec-designed Combat Shotguns, and three Shotgun Bandoliers."
-	cost = CARGO_CRATE_VALUE * 23
+		Contains three combat shotguns, and three shotgun bandoliers."
+	cost = CARGO_CRATE_VALUE * 27.8
 	contains = list(/obj/item/gun/ballistic/shotgun/automatic/combat = 3,
 					/obj/item/storage/belt/bandolier = 3)
 	crate_name = "combat shotguns crate"
@@ -333,13 +333,13 @@
 				)
 	crate_name = "swat crate"
 
-/datum/supply_pack/security/armory/thermal
-	name = "Thermal Pistol Crate"
-	desc = "Contains a pair of holsters each with two experimental thermal pistols, \
-		using nanites as the basis for their ammo. Can be shaken to reload."
-	cost = CARGO_CRATE_VALUE * 10
-	contains = list(/obj/item/storage/belt/holster/energy/thermal = 2)
-	crate_name = "thermal pistol crate"
+// /datum/supply_pack/security/armory/thermal
+// 	name = "Thermal Pistol Crate"
+// 	desc = "Contains a pair of holsters each with two experimental thermal pistols, \
+// 		using nanites as the basis for their ammo. Can be shaken to reload."
+// 	cost = CARGO_CRATE_VALUE * 10
+// 	contains = list(/obj/item/storage/belt/holster/energy/thermal = 2)
+// 	crate_name = "thermal pistol crate"
 
 /datum/supply_pack/security/sunglasses
 	name = "Sunglasses Crate"

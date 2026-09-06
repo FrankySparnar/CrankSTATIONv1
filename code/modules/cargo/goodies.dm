@@ -53,11 +53,11 @@
 	cost = PAYCHECK_CREW * 7.5
 	access_view = ACCESS_WEAPONS
 	contains = list(/obj/item/ammo_box/magazine/m38/match/bouncy)
-	
+
 /datum/supply_pack/goody/mars_single
 	name = "Colt Detective Special Single-Pack"
 	desc = "The HoS took your gun and your badge? No problem! Just pay the absurd taxation fee and you too can be reunited with the lethal power of a .38!"
-	cost = PAYCHECK_COMMAND * 11.5 //they really mean a premium here
+	cost = PAYCHECK_COMMAND * 13 //they really mean a premium here
 	access_view = ACCESS_WEAPONS
 	contains = list(/obj/item/gun/ballistic/revolver/c38/detective)
 
@@ -77,7 +77,7 @@
 /datum/supply_pack/goody/ballistic_single
 	name = "Combat Shotgun Single-Pack"
 	desc = "For when the enemy absolutely needs to be replaced with lead. Contains one Aussec-designed Combat Shotgun, and one Shotgun Bandolier."
-	cost = PAYCHECK_COMMAND * 18.5
+	cost = PAYCHECK_COMMAND * 22.5
 	access_view = ACCESS_ARMORY
 	contains = list(
 		/obj/item/gun/ballistic/shotgun/automatic/combat,

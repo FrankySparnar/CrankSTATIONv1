@@ -9,12 +9,17 @@
 	item_type = /obj/item/circuitboard/machine/dish_drive/bullet
 	cost = PAYCHECK_COMMAND * 2
 
-/datum/supply_pack/company_import/vitezstvi/accessory/suppressor
-	item_type = /obj/item/suppressor/standard
-	cost = PAYCHECK_COMMAND
+// /datum/supply_pack/company_import/vitezstvi/accessory/suppressor
+// 	item_type = /obj/item/suppressor/standard
+// 	cost = PAYCHECK_COMMAND
+
+/datum/supply_pack/company_import/vitezstvi/armor_vest
+	name = "Armor Vest"
+	item_type = /obj/item/clothing/suit/armor/vest
+	cost = PAYCHECK_COMMAND * 6.5
 
 /datum/supply_pack/company_import/vitezstvi/speedloader
-	cost = PAYCHECK_CREW * 2
+	cost = PAYCHECK_COMMAND * 5.5
 
 /datum/supply_pack/company_import/vitezstvi/speedloader/detective_lethal
 	item_type = /obj/item/ammo_box/speedloader/c38
@@ -26,7 +31,7 @@
 	item_type = /obj/item/ammo_box/speedloader/c38/match
 
 /datum/supply_pack/company_import/vitezstvi/shot_shells
-	cost = PAYCHECK_COMMAND
+	cost = PAYCHECK_COMMAND * 6
 
 /datum/supply_pack/company_import/vitezstvi/shot_shells/beanbag_slugs
 	item_type = /obj/item/ammo_box/advanced/s12gauge/bean
@@ -41,23 +46,23 @@
 	item_type = /obj/item/ammo_box/advanced/s12gauge/honkshot
 	cost = PAYCHECK_LOWER
 
-/datum/supply_pack/company_import/vitezstvi/grenade_shells
-	cost = PAYCHECK_COMMAND
+// /datum/supply_pack/company_import/vitezstvi/grenade_shells
+// 	cost = PAYCHECK_COMMAND
 
-/datum/supply_pack/company_import/vitezstvi/grenade_shells/practice
-	item_type = /obj/item/ammo_box/c980grenade
+// /datum/supply_pack/company_import/vitezstvi/grenade_shells/practice
+// 	item_type = /obj/item/ammo_box/c980grenade
 
-/datum/supply_pack/company_import/vitezstvi/grenade_shells/smoke
-	item_type = /obj/item/ammo_box/c980grenade/smoke
+// /datum/supply_pack/company_import/vitezstvi/grenade_shells/smoke
+// 	item_type = /obj/item/ammo_box/c980grenade/smoke
 
-/datum/supply_pack/company_import/vitezstvi/grenade_shells/riot
-	item_type = /obj/item/ammo_box/c980grenade/riot
+// /datum/supply_pack/company_import/vitezstvi/grenade_shells/riot
+// 	item_type = /obj/item/ammo_box/c980grenade/riot
 
-/datum/supply_pack/company_import/vitezstvi/grenade_shells/shrapnel
-	item_type = /obj/item/ammo_box/c980grenade/shrapnel
-	order_flags = ORDER_CONTRABAND
+// /datum/supply_pack/company_import/vitezstvi/grenade_shells/shrapnel
+// 	item_type = /obj/item/ammo_box/c980grenade/shrapnel
+// 	order_flags = ORDER_CONTRABAND
 
-/datum/supply_pack/company_import/vitezstvi/grenade_shells/phosphor
-	item_type = /obj/item/ammo_box/c980grenade/shrapnel/phosphor
-	order_flags = ORDER_CONTRABAND
+// /datum/supply_pack/company_import/vitezstvi/grenade_shells/phosphor
+// 	item_type = /obj/item/ammo_box/c980grenade/shrapnel/phosphor
+// 	order_flags = ORDER_CONTRABAND
 
