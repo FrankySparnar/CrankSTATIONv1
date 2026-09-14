@@ -1,9 +1,9 @@
-/datum/supply_pack/goody/lasercarbine_single
-	name = "Laser Carbine Single-Pack"
-	desc = "Contains one laser carbine, an automatic variant of the laser gun. For when you need a fast-firing lethal-only solution."
-	cost = PAYCHECK_COMMAND * 17
-	access_view = ACCESS_WEAPONS
-	contains = list(/obj/item/gun/energy/laser/carbine)
+// /datum/supply_pack/goody/lasercarbine_single
+// 	name = "Laser Carbine Single-Pack"
+// 	desc = "Contains one laser carbine, an automatic variant of the laser gun. For when you need a fast-firing lethal-only solution."
+// 	cost = PAYCHECK_COMMAND * 17
+// 	access_view = ACCESS_WEAPONS
+// 	contains = list(/obj/item/gun/energy/laser/carbine)
 
 /datum/supply_pack/goody/miniegun_single
 	name = "Mini E-Gun Single-Pack"
@@ -170,7 +170,7 @@
 /datum/supply_pack/goody/tacticool_laser
 	name = "Tacticool Energy Gun Single-Pack"
 	desc = "Contains one tacticool energy gun, for all your operator needs."
-	cost = PAYCHECK_COMMAND * 17
+	cost = PAYCHECK_COMMAND * 13
 	access_view = ACCESS_WEAPONS
 	contains = list(/obj/item/gun/energy/tacticool)
 

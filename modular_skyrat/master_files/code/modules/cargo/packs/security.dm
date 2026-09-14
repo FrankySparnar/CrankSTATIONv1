@@ -15,14 +15,14 @@
 /datum/supply_pack/goody/energy_single
 	name = "Energy Gun Single-Pack"
 	desc = "Contains one energy gun, capable of firing both nonlethal and lethal blasts of light."
-	cost = PAYCHECK_COMMAND * 14
+	cost = PAYCHECK_COMMAND * 15
 	access_view = ACCESS_WEAPONS
 	contains = list(/obj/item/gun/energy/e_gun)
 
 /datum/supply_pack/goody/laser_single
 	name = "Laser Gun Single-Pack"
 	desc = "Contains one laser gun, the lethal workhorse of Nanotrasen security everywehere."
-	cost = PAYCHECK_COMMAND * 3
+	cost = PAYCHECK_COMMAND * 13
 	access_view = ACCESS_WEAPONS
 	contains = list(/obj/item/gun/energy/laser)
 
