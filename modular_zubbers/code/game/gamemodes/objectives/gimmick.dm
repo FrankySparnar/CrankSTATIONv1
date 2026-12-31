@@ -1,13 +1,14 @@
 /datum/objective/gimmick
 	name = "Dastardly Act"
 	explanation_text = "Be dastardly as hell!"
+	no_failure = TRUE
+	completed = TRUE
 	var/list/gimmick_list
 
 /datum/objective/gimmick/New()
 	if(isnull(gimmick_list))
 		gimmick_list = list(
 			"Frame innocent crewmembers for various pretty crimes they did not do.",
-			"Get yourself arrested, then stage a mass jailbreak.",
 			"Rescue anyone caught and arrested by security.",
 			"Obstruct the flow of traffic around the station.",
 			"Wage a personal war against assistants, forcing them to get a real job.",
@@ -31,7 +32,4 @@
 		)
 
 	explanation_text = pick(gimmick_list)
-
-/datum/objective/gimmick/check_completion()
-	return TRUE
 

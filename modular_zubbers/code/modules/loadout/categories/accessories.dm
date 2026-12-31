@@ -32,6 +32,14 @@
 	name = "Latex Maid Apron"
 	item_path = /obj/item/clothing/accessory/lewdapron
 
+/datum/loadout_item/accessory/lone_skirt
+	name = "Recolourable Clip-On Skirt"
+	item_path = /obj/item/clothing/accessory/lone_skirt
+
+/datum/loadout_item/accessory/miniskirt
+	name = "Recolourable Clip-On Miniskirt"
+	item_path = /obj/item/clothing/accessory/miniskirt
+
 //No red armband for obvious reasons.
 
 /*
@@ -71,6 +79,9 @@
 	item_path = /obj/item/clothing/accessory/badge/holo/jade
 	//ckeywhitelist = list("konstyantyn")
 
+/datum/loadout_item/accessory/heirloom/syntech
+	name = "Normalizer Safety Pin"
+	item_path = /obj/item/clothing/accessory/syntech
 /*
 *
 * Accessory Medals

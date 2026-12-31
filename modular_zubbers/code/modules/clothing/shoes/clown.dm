@@ -11,6 +11,7 @@
 	name = "squeaky clown heels"
 	desc = "Some Clowns have been throwing away their shoes to wear heels. This corrects that through painful nerve implanting needles! And squeaking heels. May have went a bit far in a few places..."
 	icon_state = "clussy_heels"
+	worn_icon_teshari = 'modular_zubbers/icons/mob/clothing/feet/feet_teshari.dmi'
 
 //No waddle and no squeak version for all use.
 /obj/item/clothing/shoes/latex_heels/bubber/clussy/mute
@@ -19,12 +20,13 @@
 	icon = 'modular_zubbers/icons/obj/clothing/feet/feet.dmi'
 	worn_icon = 'modular_zubbers/icons/mob/clothing/feet/feet.dmi'
 	worn_icon_digi = 'modular_zubbers/icons/mob/clothing/feet/feet_digi.dmi'
+	worn_icon_teshari = 'modular_zubbers/icons/mob/clothing/feet/feet_teshari.dmi'
 	icon_state = "clussy_heels"
 	worn_icon_state = "clussy_heels"
 
 /obj/item/clothing/shoes/latex_heels/bubber/clussy/mute/Initialize(mapload)
 	. = ..()
-	AddComponent(/datum/component/squeak, list('modular_zubbers/sound/effects/footstep/highheel1.ogg' = 1, 'modular_zubbers/sound/effects/footstep/highheel2.ogg' = 1, 'modular_zubbers/sound/effects/footstep/highheel3.ogg' = 1, 'modular_zubbers/sound/effects/footstep/highheel4.ogg' = 1), 70)
+	AddComponent(/datum/component/shoe_footstep, list('modular_zubbers/sound/effects/footstep/highheel1.ogg' = 1, 'modular_zubbers/sound/effects/footstep/highheel2.ogg' = 1, 'modular_zubbers/sound/effects/footstep/highheel3.ogg' = 1, 'modular_zubbers/sound/effects/footstep/highheel4.ogg' = 1), 70)
 
 /obj/item/clothing/shoes/clown_shoes/bubber/jester
 	name = "amazing jester shoes"

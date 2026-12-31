@@ -100,25 +100,21 @@
 	modsuit.skin = LOWER_TEXT(modsuit_skin)
 
 	var/static/list/hardlight_display_names = list(
-		"Standard Blue" = "standard_blue",
-		"Alert Amber" = "alert_amber",
-		"Contractor Red" = "contractor_red",
-		"Extrashield Green" = "extrashield_green",
-		"Evil Green" = "evil_green",
-		"Royal Purple" = "royal_purple",
-		"Hazard Orange" = "hazard_orange",
-		"Cosmic Blue" = "cosmic_blue"
+		"Standard Blue" = STANDARD_BLUE,
+		"Alert Amber" = ALERT_AMBER,
+		"Contractor Red" = CONTRACTOR_RED,
+		"Extrashield Green" = EXTRASHIELD_GREEN,
+		"Evil Green" = EVIL_GREEN,
+		"Royal Purple" = ROYAL_PURPLE,
+		"Hazard Orange" = HAZARD_ORANGE,
+		"Cosmic Blue" = COSMIC_BLUE,
+		"Survival Orange" = SURVIVAL_ORANGE,
+		"PSC Green" = PSC_GREEN,
 	)
 
-	if (modsuit_hardlight == NONE)
-		modsuit_hardlight = "standard_blue"
-	else
-		modsuit_hardlight = hardlight_display_names[modsuit_hardlight] || "standard_blue"
-
-	if (!modsuit_hardlight)
-		modsuit_hardlight = "standard_blue"
-
-	modsuit.theme.hardlight_theme = modsuit_hardlight
+	// themes are shared singletons, so the choice goes on this suit only
+	if (modsuit_hardlight != NONE)
+		modsuit.hardlight_color_override = hardlight_display_names[modsuit_hardlight]
 
 	add_unique_skin()
 
@@ -154,6 +150,18 @@
 	if (modsuit.skin == "lustwish")
 		skin_override = 'modular_zubbers/icons/obj/clothing/modsuit/mod_lustwish.dmi'
 		mob_override = 'modular_zubbers/icons/mob/clothing/modsuit/mod_lustwish.dmi'
+	if (modsuit.skin == "frontier")
+		skin_override = 'modular_skyrat/modules/kahraman_equipment/icons/modsuits/mod.dmi'
+		mob_override = 'modular_skyrat/modules/kahraman_equipment/icons/modsuits/mod_worn.dmi'
+	if (modsuit.skin == "frontline")
+		skin_override = 'modular_skyrat/modules/novaya_ert/icons/mod.dmi'
+		mob_override = 'modular_skyrat/modules/novaya_ert/icons/wornmod.dmi'
+	if (modsuit.skin == "voskhod")
+		skin_override = 'modular_zubbers/icons/obj/clothing/modsuit/mod_clothing.dmi'
+		mob_override = 'modular_zubbers/icons/mob/clothing/modsuit/mod_clothing.dmi'
+	if (modsuit.skin == "marine")
+		skin_override = 'modular_skyrat/modules/marines/icons/mod.dmi'
+		mob_override = 'modular_skyrat/modules/marines/icons/wornmod.dmi'
 
 	if(isnull(skin_override) || isnull(mob_override))
 		return
@@ -220,7 +228,11 @@
 		"Mining",
 		"Prototype",
 		"Security",
-		"Lustwish"
+		"Lustwish",
+		"Frontier",
+		"Frontline",
+		"Voskhod",
+		"Marine"
 	)
 
 /datum/preference/choiced/entombed_hardlight_theme
@@ -248,6 +260,8 @@
 		"Royal Purple",
 		"Hazard Orange",
 		"Cosmic Blue",
+		"Frontier Orange",
+		"PSC Green",
 	)
 
 /datum/preference/choiced/entombed_skin/create_default_value()

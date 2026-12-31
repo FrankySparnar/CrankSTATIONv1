@@ -118,7 +118,7 @@
 	name = "lustwish"
 	desc = "A specialty designed lustwish themed modsuit which is based entirely off of earlier civilian modsuits."
 	default_skin = "lustwish"
-	hardlight_theme = ROYAL_PURPLE
+	hardlight_color = ROYAL_PURPLE
 	ui_theme = "ntos_darkmode"
 	variants = list(
 		"lustwish" = list(
@@ -147,7 +147,7 @@
 				UNSEALED_MESSAGE = LUSTWISH_GAUNTLET_UNSEAL,
 				SEALED_MESSAGE = LUSTWISH_GAUNTLET_SEAL,
 			),
-			/obj/item/clothing/shoes/mod = list(
+			/obj/item/clothing/shoes/mod/heels = list(
 				UNSEALED_CLOTHING = THICKMATERIAL,
 				SEALED_CLOTHING = STOPSPRESSUREDAMAGE,
 				CAN_OVERSLOT = TRUE,
@@ -156,6 +156,10 @@
 			),
 		),
 	)
+
+/// Overrides the footstep sounds since it's hardcoded.
+/obj/item/clothing/shoes/mod/heels/update_footstep_sounds()
+	AddComponent(/datum/component/shoe_footstep, list('modular_zubbers/sound/effects/footstep/highheel1.ogg', 'modular_zubbers/sound/effects/footstep/highheel2.ogg', 'modular_zubbers/sound/effects/footstep/highheel3.ogg', 'modular_zubbers/sound/effects/footstep/highheel4.ogg'), volume = 70)
 
 #undef LUSTWISH_HELMET_SEAL
 #undef LUSTWISH_HELMET_UNSEAL
@@ -226,12 +230,45 @@
 	)
 
 /datum/armor/mod_theme_voskhod
-	melee = 30
-	bullet = 30
+	melee = 20
+	bullet = 35
 	laser = 30
-	energy = 30
+	energy = 20
 	bomb = 30
 	bio = 30
 	fire = 80
 	acid = 85
 	wound = 20
+
+/datum/mod_theme/administrative
+	variants = list(
+		"debug" = list(
+			MOD_WORN_ICON_OVERRIDE = 'modular_zubbers/icons/mob/clothing/modsuit/mod_clothing.dmi',
+			/obj/item/clothing/head/mod = list(
+				UNSEALED_CLOTHING = SNUG_FIT|THICKMATERIAL|STOPSPRESSUREDAMAGE|BLOCK_GAS_SMOKE_EFFECT|HEADINTERNALS,
+				UNSEALED_INVISIBILITY = HIDEFACIALHAIR|HIDEEARS|HIDEHAIR|HIDESNOUT,
+				SEALED_INVISIBILITY = HIDEMASK|HIDEEARS|HIDEEYES|HIDEFACE,
+				UNSEALED_COVER = HEADCOVERSMOUTH|HEADCOVERSEYES|PEPPERPROOF,
+				UNSEALED_MESSAGE = HELMET_UNSEAL_MESSAGE,
+				SEALED_MESSAGE = HELMET_SEAL_MESSAGE,
+			),
+			/obj/item/clothing/suit/mod = list(
+				UNSEALED_CLOTHING = THICKMATERIAL|STOPSPRESSUREDAMAGE,
+				SEALED_INVISIBILITY = HIDEJUMPSUIT,
+				UNSEALED_MESSAGE = CHESTPLATE_UNSEAL_MESSAGE,
+				SEALED_MESSAGE = CHESTPLATE_SEAL_MESSAGE,
+			),
+			/obj/item/clothing/gloves/mod = list(
+				UNSEALED_CLOTHING = THICKMATERIAL|STOPSPRESSUREDAMAGE,
+				CAN_OVERSLOT = TRUE,
+				UNSEALED_MESSAGE = GAUNTLET_UNSEAL_MESSAGE,
+				SEALED_MESSAGE = GAUNTLET_SEAL_MESSAGE,
+			),
+			/obj/item/clothing/shoes/mod = list(
+				UNSEALED_CLOTHING = THICKMATERIAL|STOPSPRESSUREDAMAGE,
+				CAN_OVERSLOT = TRUE,
+				UNSEALED_MESSAGE = BOOT_UNSEAL_MESSAGE,
+				SEALED_MESSAGE = BOOT_SEAL_MESSAGE,
+			),
+		),
+	)
