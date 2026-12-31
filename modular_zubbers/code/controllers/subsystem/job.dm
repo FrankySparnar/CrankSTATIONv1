@@ -31,55 +31,33 @@
 		if(JOB_QUARTERMASTER)
 			return new /obj/item/modular_computer/pda/crew/heads/quartermaster
 		if(JOB_RESEARCH_DIRECTOR)
-			return new /obj/item/modular_computer/pda/crew/heads/rd
-		if(JOB_BLUESHIELD)
-			return new /obj/item/modular_computer/pda/crew/blueshield
-		if(JOB_NT_REP)
-			return new /obj/item/modular_computer/pda/crew/nanotrasen_consultant
+			return new /obj/item/modular_computer/pda/heads/rd
 		if(JOB_WARDEN) // SEC
 			return new /obj/item/modular_computer/pda/crew/warden
 		if(JOB_DETECTIVE)
 			return new /obj/item/modular_computer/pda/crew/detective
 		if(JOB_SECURITY_OFFICER)
-			return new /obj/item/modular_computer/pda/crew/security
-		if(JOB_SECURITY_MEDIC)
-			return new /obj/item/modular_computer/pda/crew/security
-		if(JOB_CORRECTIONS_OFFICER)
-			return new /obj/item/modular_computer/pda/crew/security
+			return new /obj/item/modular_computer/pda/security
 		if(JOB_STATION_ENGINEER) //ENGI
 			return new /obj/item/modular_computer/pda/crew/engineering
 		if(JOB_ATMOSPHERIC_TECHNICIAN)
-			return new /obj/item/modular_computer/pda/crew/atmos
-		if(JOB_ENGINEERING_GUARD)
-			return new /obj/item/modular_computer/pda/crew/engineering
-		if(JOB_TELECOMMS_SPECIALIST)
-			return new /obj/item/modular_computer/pda/crew/telecomms
+			return new /obj/item/modular_computer/pda/atmos
 		if(JOB_MEDICAL_DOCTOR) //MEDICAL
-			return new /obj/item/modular_computer/pda/crew/medical
-		if(JOB_CORONER)
-			return new /obj/item/modular_computer/pda/crew/coroner
+			return new /obj/item/modular_computer/pda/medical
 		if(JOB_CHEMIST)
-			return new /obj/item/modular_computer/pda/crew/chemist
-		if(JOB_PARAMEDIC)
-			return new /obj/item/modular_computer/pda/crew/medical/paramedic
-		if(JOB_ORDERLY)
-			return new /obj/item/modular_computer/pda/crew/medical
+			return new /obj/item/modular_computer/pda/chemist
 		if(JOB_SCIENTIST) // SCI
 			return new /obj/item/modular_computer/pda/crew/science
 		if(JOB_ROBOTICIST)
 			return new /obj/item/modular_computer/pda/crew/roboticist
 		if(JOB_GENETICIST)
-			return new /obj/item/modular_computer/pda/crew/geneticist
-		if(JOB_SCIENCE_GUARD)
-			return new /obj/item/modular_computer/pda/crew/science
+			return new /obj/item/modular_computer/pda/geneticist
 		if(JOB_CARGO_TECHNICIAN) // CARGO
 			return new /obj/item/modular_computer/pda/crew/cargo
 		if(JOB_SHAFT_MINER)
 			return new /obj/item/modular_computer/pda/crew/shaftminer
 		if(JOB_BITRUNNER)
-			return new /obj/item/modular_computer/pda/crew/bitrunner
-		if(JOB_CUSTOMS_AGENT)
-			return new /obj/item/modular_computer/pda/crew/cargo
+			return new /obj/item/modular_computer/pda/bitrunner
 		if(JOB_BARTENDER) // SERVICE
 			return new /obj/item/modular_computer/pda/crew/bar
 		if(JOB_BOTANIST)
@@ -101,11 +79,7 @@
 		if(JOB_CHAPLAIN)
 			return new /obj/item/modular_computer/pda/crew/chaplain
 		if(JOB_PSYCHOLOGIST)
-			return new /obj/item/modular_computer/pda/crew/psychologist
-		if(JOB_BARBER)
-			return new /obj/item/modular_computer/pda/crew
-		if(JOB_BOUNCER)
-			return new /obj/item/modular_computer/pda/crew/bar
+			return new /obj/item/modular_computer/pda/psychologist
 		else
 			return null
 

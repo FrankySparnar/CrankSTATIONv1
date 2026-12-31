@@ -268,16 +268,6 @@
 	greyscale_colors = "#FAFAFA#355FAC#EA6400"
 	painting_region = REGION_MEDBAY
 
-/obj/item/modular_computer/pda/crew/coroner
-	name = "coroner PDA"
-	icon_state = "/obj/item/modular_computer/pda/crew/coroner"
-	greyscale_config = /datum/greyscale_config/tablet/stripe_thick
-	greyscale_colors = "#FAFAFA#000099#1f2026"
-	painting_region = REGION_MEDBAY
-	starting_programs = list(
-		/datum/computer_file/program/records/medical,
-	)
-
 /**
  * Supply
  */

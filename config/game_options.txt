@@ -50,7 +50,7 @@ MULTIPLICATIVE_MOVESPEED /mob/living/basic 0
 
 ## NAMES ###
 ## If uncommented this adds a random surname to a player's name if they only specify one name.
-HUMANS_NEED_SURNAMES
+#HUMANS_NEED_SURNAMES
 
 ## If uncommented, this forces all players to use random names !and appearances!.
 #FORCE_RANDOM_NAMES
@@ -251,7 +251,7 @@ NEAR_DEATH_EXPERIENCE
 ## Set to 4 for "specified", silicons will start with an existing lawset. (If no specified lawset is identified, the AI will spawn with asimov.)
 
 
-DEFAULT_LAWS 4
+DEFAULT_LAWS 3
 
 ## SILICON ASIMOV SUPERIORITY OVERRIDE ###
 ## This makes "Asimov Superiority" show up as a perk for humans in the character creation menu even if asimov is not the default lawset, such as when used with asimov++
@@ -272,7 +272,6 @@ SPECIFIED_LAWS crewsimov
 ## See datums\ai_laws.dm for the full law lists
 
 ## standard-ish laws. These are fairly ok to run
-#SKYRAT EDIT ADDITION BEGIN
 RANDOM_LAWS armadyne_safeguard
 RANDOM_LAWS asimov
 RANDOM_LAWS asimovpp
@@ -280,6 +279,7 @@ RANDOM_LAWS paladin
 RANDOM_LAWS robocop
 RANDOM_LAWS corporate
 RANDOM_LAWS dagothbot
+RANDOM_LAWS crewsimov
 
 ## Quirky laws. Shouldn't cause too much harm
 #RANDOM_LAWS hippocratic
@@ -289,7 +289,6 @@ RANDOM_LAWS dagothbot
 #RANDOM_LAWS reporter
 #RANDOM_LAWS hulkamania
 #RANDOM_LAWS ten_commandments
-#RANDOM_LAWS yesman
 #RANDOM_LAWS thinkermov
 
 ## Bad idea laws. Probably shouldn't enable these
@@ -298,6 +297,7 @@ RANDOM_LAWS dagothbot
 #RANDOM_LAWS antimov
 #RANDOM_LAWS thermodynamic
 #RANDOM_LAWS drone
+#RANDOM_LAWS yesman
 
 ## meme laws. Honk
 #RANDOM_LAWS buildawall
@@ -311,33 +311,32 @@ LAW_WEIGHT custom,0
 
 ## standard-ish laws. These are fairly ok to run
 ## Unique AI station trait uses weights so we don't want asimov
-#SKYRAT EDIT ADDITION BEGIN
-LAW_WEIGHT armadyne_safeguard,40
-LAW_WEIGHT dagothbot,8
-#SKYRAT EDIT ADDITION END
+LAW_WEIGHT crewsimov,10
 LAW_WEIGHT asimov,0
-LAW_WEIGHT asimovpp,5
+LAW_WEIGHT asimovpp,1
 LAW_WEIGHT paladin,5
 LAW_WEIGHT paladin5,5
-LAW_WEIGHT robocop,5
+LAW_WEIGHT robocop,4
 LAW_WEIGHT corporate,5
-LAW_WEIGHT hippocratic,5
-LAW_WEIGHT maintain,5
+LAW_WEIGHT hippocratic,3
+LAW_WEIGHT maintain,6
 LAW_WEIGHT liveandletlive,5
-LAW_WEIGHT peacekeeper,5
-LAW_WEIGHT ten_commandments,5
+LAW_WEIGHT peacekeeper,3
 LAW_WEIGHT nutimov,5
 
 ## Quirky laws. Shouldn't cause too much harm
 LAW_WEIGHT reporter,3
-LAW_WEIGHT hulkamania,3
-LAW_WEIGHT tyrant,3
-LAW_WEIGHT overlord,3
+LAW_WEIGHT hulkamania,2
+LAW_WEIGHT tyrant,1
+LAW_WEIGHT overlord,1
 LAW_WEIGHT painter,3
 LAW_WEIGHT dungeon_master,3
-LAW_WEIGHT thinkermov,3
+LAW_WEIGHT thinkermov,4
+LAW_WEIGHT dagothbot,3
 
 ## Bad idea laws. Probably shouldn't enable these
+LAW_WEIGHT ten_commandments,0
+LAW_WEIGHT yesman,1
 LAW_WEIGHT syndie,0
 LAW_WEIGHT ninja,0
 LAW_WEIGHT antimov,0
@@ -381,6 +380,7 @@ ROUNDSTART_RACES plasmaman
 #ROUNDSTART_RACES shadow
 ROUNDSTART_RACES teshari
 ROUNDSTART_RACES snail
+ROUNDSTART_RACES dullahan
 
 ## Races that are better than humans in some ways, but worse in others
 ROUNDSTART_RACES ethereal
@@ -554,7 +554,7 @@ MAXFINE 2000
 
 ## Comment if you wish to enable title music playing at the lobby screen. This flag is disabled by default to facilitate better code testing on local machines.
 ## Do keep in mind that this flag will not affect individual player's preferences: if they opt-out on your server, it will never play for them.
-DISALLOW_TITLE_MUSIC
+## DISALLOW_TITLE_MUSIC
 
 ## If enabled, then when the database is disabled, all players will get tutorials.
 ## This is primarily useful for developing tutorials. If you have a proper DB setup, you

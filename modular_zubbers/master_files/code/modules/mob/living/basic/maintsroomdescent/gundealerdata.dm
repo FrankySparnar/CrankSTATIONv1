@@ -13,8 +13,8 @@
 	initial_products = list(
 		/obj/item/gun/ballistic/automatic/sol_rifle/machinegun = list(PAYCHECK_CREW * 1200, INFINITY),
 		/obj/item/ammo_box/magazine/c40sol_rifle/standard = list(PAYCHECK_CREW * 60, INFINITY),
-		/obj/item/gun/ballistic/automatic/lanca = list(PAYCHECK_CREW * 500, INFINITY),
-		/obj/item/ammo_box/magazine/lanca = list(PAYCHECK_CREW * 10, INFINITY),
+		// /obj/item/gun/ballistic/automatic/lanca = list(PAYCHECK_CREW * 500, INFINITY),
+		// /obj/item/ammo_box/magazine/lanca = list(PAYCHECK_CREW * 10, INFINITY),
 		/obj/item/gun/ballistic/automatic/m90/unrestricted = list(PAYCHECK_CREW * 5000, INFINITY),
 		/obj/item/ammo_box/magazine/m223 = list(PAYCHECK_CREW * 12, INFINITY),
 		/obj/item/gun/ballistic/automatic/napad = list(PAYCHECK_CREW * 400, INFINITY),
@@ -52,7 +52,6 @@
 		/obj/item/gun/energy/e_gun = list(PAYCHECK_CREW * 10, INFINITY, ""),
 		/obj/item/gun/energy/alien = list(PAYCHECK_CREW * 7500, INFINITY, ""),
 		/obj/item/gun/energy/disabler = list(PAYCHECK_CREW * 10, INFINITY, ""),
-		/obj/item/gun/energy/disabler/smg = list(PAYCHECK_CREW * 10, INFINITY, ""),
 		/obj/item/gun/energy/disabler/smoothbore/prime = list(PAYCHECK_CREW * 10, INFINITY, ""),
 		/obj/item/gun/energy/dueling = list(PAYCHECK_CREW * 100, INFINITY, ""),
 		/obj/item/gun/energy/e_gun/dragnet = list(PAYCHECK_CREW * 100, INFINITY, ""),

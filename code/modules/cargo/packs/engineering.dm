@@ -49,7 +49,7 @@
 	name = "Engineering Gear Crate"
 	desc = "Gear up with three toolbelts, high-visibility vests, welding helmets, hardhats, \
 		and two pairs of meson goggles!"
-	cost = CARGO_CRATE_VALUE * 4
+	cost = CARGO_CRATE_VALUE * 6.5
 	access_view = ACCESS_ENGINEERING
 	contains = list(/obj/item/storage/belt/utility = 3,
 					/obj/item/clothing/suit/hazardvest = 3,
@@ -73,7 +73,7 @@
 	name = "NT-75 Electromagnetic Power Inducers Crate"
 	desc = "No rechargers? No problem, with the NT-75 EPI, you can recharge any standard \
 		cell-based equipment anytime, anywhere. Contains two Inducers."
-	cost = CARGO_CRATE_VALUE * 4
+	cost = CARGO_CRATE_VALUE * 6.7
 	contains = list(/obj/item/inducer/orderable = 2)
 	crate_name = "inducer crate"
 	crate_type = /obj/structure/closet/crate/nakamura
@@ -88,13 +88,13 @@
 	crate_name = "\improper PACMAN generator crate"
 	crate_type = /obj/structure/closet/crate/nakamura
 
-/datum/supply_pack/engineering/power
-	name = "Power Cell Crate"
-	desc = "Looking for power overwhelming? Look no further. Contains three high-voltage power cells."
-	cost = CARGO_CRATE_VALUE * 3
-	contains = list(/obj/item/stock_parts/power_store/cell/high = 3)
-	crate_name = "power cell crate"
-	crate_type = /obj/structure/closet/crate/engineering/electrical
+// /datum/supply_pack/engineering/power
+// 	name = "Power Cell Crate"
+// 	desc = "Looking for power overwhelming? Look no further. Contains three high-voltage power cells."
+// 	cost = CARGO_CRATE_VALUE * 3
+// 	contains = list(/obj/item/stock_parts/power_store/cell/high = 3)
+// 	crate_name = "power cell crate"
+// 	crate_type = /obj/structure/closet/crate/engineering/electrical
 
 /datum/supply_pack/engineering/shuttle_engine
 	name = "Shuttle Engine Crate"

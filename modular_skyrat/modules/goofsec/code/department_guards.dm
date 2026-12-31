@@ -339,7 +339,6 @@
 	uniform = /obj/item/clothing/under/rank/security/officer/blueshirt/skyrat/orderly
 	shoes = /obj/item/clothing/shoes/sneakers/white
 	head = /obj/item/clothing/head/beret/sec/medical
-	glasses = /obj/item/clothing/glasses/hud/security/sunglasses/guard/medical
 	suit = /obj/item/clothing/suit/armor/vest/blueshirt/skyrat/orderly
 	r_pocket = /obj/item/reagent_containers/spray/pepper
 	l_pocket = /obj/item/restraints/handcuffs
@@ -370,7 +369,6 @@
 		ACCESS_MEDICAL,
 		ACCESS_MINERAL_STOREROOM,
 		ACCESS_MORGUE,
-		ACCESS_PARAMEDIC,
 		ACCESS_PHARMACY,
 		ACCESS_PLUMBING,
 		ACCESS_SECURITY,
@@ -386,7 +384,6 @@
 		ACCESS_MEDICAL,
 		ACCESS_MINERAL_STOREROOM,
 		ACCESS_MORGUE,
-		ACCESS_PARAMEDIC,
 		ACCESS_PHARMACY,
 		ACCESS_PLUMBING,
 		ACCESS_SECURITY,
@@ -937,55 +934,6 @@
 	icon_state = "/obj/item/melee/baton/security/loaded/departmental/prison" // map icon preview
 	greyscale_colors = "#A54900#C7CBD6#78C8FF"
 	valid_areas = list(/area/station/security/prison, /area/station/security/processing, /area/shuttle/escape)
-
-/datum/supply_pack/security/baton_prison
-	name = "Prison Baton Crate"
-	desc = "Contains an extra baton for Corrections Officers. \
-		Just in case you hated the idea of a normal baton in their hands."
-	cost = CARGO_CRATE_VALUE * 2
-	access_view = ACCESS_SECURITY
-	access = ACCESS_SECURITY
-	contains = list(/obj/item/melee/baton/security/loaded/departmental/prison)
-
-/datum/supply_pack/service/baton_service
-	name = "Service Baton Crate"
-	desc = "Contains an extra baton for Service Guards."
-	cost = CARGO_CRATE_VALUE * 2
-	access_view = ACCESS_SECURITY
-	access = ACCESS_SECURITY
-	contains = list(/obj/item/melee/baton/security/loaded/departmental/service)
-
-/datum/supply_pack/medical/baton_medical
-	name = "Medical Baton Crate"
-	desc = "Contains an extra baton for Orderlies."
-	cost = CARGO_CRATE_VALUE * 2
-	access_view = ACCESS_SECURITY
-	access = ACCESS_SECURITY
-	contains = list(/obj/item/melee/baton/security/loaded/departmental/medical)
-
-/datum/supply_pack/engineering/baton_engineering
-	name = "Engineering Baton Crate"
-	desc = "Contains an extra baton for Engineering Guards."
-	cost = CARGO_CRATE_VALUE * 2
-	access_view = ACCESS_SECURITY
-	access = ACCESS_SECURITY
-	contains = list(/obj/item/melee/baton/security/loaded/departmental/engineering)
-
-/datum/supply_pack/science/baton_science
-	name = "Science Baton Crate"
-	desc = "Contains an extra baton for Science Guards."
-	cost = CARGO_CRATE_VALUE * 2
-	access_view = ACCESS_SECURITY
-	access = ACCESS_SECURITY
-	contains = list(/obj/item/melee/baton/security/loaded/departmental/science)
-
-/datum/supply_pack/misc/baton_cargo
-	name = "Cargo Baton Crate"
-	desc = "Contains an extra baton for Customs Agents."
-	cost = CARGO_CRATE_VALUE * 2
-	access_view = ACCESS_SECURITY
-	access = ACCESS_SECURITY
-	contains = list(/obj/item/melee/baton/security/loaded/departmental/cargo)
 /*
 * Garment Bags
 */

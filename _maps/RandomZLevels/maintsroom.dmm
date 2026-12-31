@@ -1700,7 +1700,6 @@
 /obj/item/cigarette/robust,
 /obj/structure/closet/emcloset,
 /obj/item/clothing/suit/utility/fire/heavy,
-/obj/item/clothing/head/utility/hardhat/welding/atmos,
 /obj/item/survivalcapsule/bathroom,
 /turf/open/floor/plating/rust,
 /area/awaymission/caves/maintsroom)
@@ -9067,9 +9066,6 @@
 /turf/open/floor/iron/dark/textured,
 /area/awaymission/caves/maintsroom)
 "DC" = (
-/obj/item/gun/ballistic/rocketlauncher{
-	anchored = 1
-	},
 /obj/structure/rack,
 /obj/machinery/light/floor,
 /turf/open/floor/iron/smooth,

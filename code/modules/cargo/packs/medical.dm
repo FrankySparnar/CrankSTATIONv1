@@ -191,13 +191,13 @@
 		/obj/item/clothing/under/rank/medical/chief_medical_officer/turtleneck/skirt,
 	)
 
-/datum/supply_pack/medical/arm_implants
-	name = "Strong-Arm Implant Set"
-	desc = "A crate containing two implants, which can be surgically implanted to empower the strength of humanoid arms. Warranty void if exposed to electromagnetic pulses."
-	cost = CARGO_CRATE_VALUE * 6
-	contains = list(/obj/item/organ/cyberimp/arm/strongarm = 2)
-	crate_name = "\improper Strong-Arm implant crate"
-	discountable = SUPPLY_PACK_RARE_DISCOUNTABLE
+// /datum/supply_pack/medical/arm_implants
+// 	name = "Strong-Arm Implant Set"
+// 	desc = "A crate containing two implants, which can be surgically implanted to empower the strength of humanoid arms. Warranty void if exposed to electromagnetic pulses."
+// 	cost = CARGO_CRATE_VALUE * 6
+// 	contains = list(/obj/item/organ/cyberimp/arm/strongarm = 2)
+// 	crate_name = "\improper Strong-Arm implant crate"
+// 	discountable = SUPPLY_PACK_RARE_DISCOUNTABLE
 
 /datum/supply_pack/medical/paperwork_implants
 	name = "Paperwork Implant Set"
@@ -251,11 +251,11 @@
 	crate_name = null
 	crate_type = /obj/structure/closet/crate/deforest
 
-/datum/supply_pack/medical/first_aid_board
-	name = "DeForest First Aid Station"
-	desc = "A crate containing a circuit board used to construct a DeForest First Aid Station - \
-		a machine designed to treat minor injuries and ailments. Components not included."
-	cost = CARGO_CRATE_VALUE * 6
-	contains = list(/obj/item/circuitboard/machine/wall_healer)
-	crate_name = null
-	crate_type = /obj/structure/closet/crate/deforest
+// /datum/supply_pack/medical/first_aid_board
+// 	name = "DeForest First Aid Station"
+// 	desc = "A crate containing a circuit board used to construct a DeForest First Aid Station - \
+// 		a machine designed to treat minor injuries and ailments. Components not included."
+// 	cost = CARGO_CRATE_VALUE * 6
+// 	contains = list(/obj/item/circuitboard/machine/wall_healer)
+// 	crate_name = null
+// 	crate_type = /obj/structure/closet/crate/deforest

@@ -181,25 +181,6 @@
 	contains = list(/obj/item/mod/control/pre_equipped/security)
 	crate_name = "security MODsuit crate"
 
-/datum/supply_pack/security/armor_skyrat
-	name = "Armor Crate"
-	desc = "Three vests of well-rounded, decently-protective armor."
-	cost = CARGO_CRATE_VALUE * 2.5
-	access_view = ACCESS_SECURITY
-	contains = list(
-		/obj/item/clothing/suit/armor/vest/alt,
-		/obj/item/clothing/suit/armor/vest/alt,
-		/obj/item/clothing/suit/armor/vest/alt,
-	)
-	crate_name = "armor crate"
-
-/datum/supply_pack/security/helmets_skyrat
-	name = "Helmets Crate"
-	desc = "Contains three standard-issue brain buckets."
-	cost = CARGO_CRATE_VALUE * 2.5
-	contains = list(/obj/item/clothing/head/helmet/sec = 3)
-	crate_name = "helmet crate"
-
 /datum/supply_pack/security/deployablebarricades
 	name = "C.U.C.K.S Deployable Barricades"
 	desc = "Two cases of deployable barricades, for all your fortification needs."
@@ -223,7 +204,7 @@
 		/obj/item/storage/pouch/material,
 		/obj/item/storage/pouch/material,
 	)
-	cost = CARGO_CRATE_VALUE * 15
+	cost = CARGO_CRATE_VALUE * 6
 	crate_name = "material pouches crate"
 
 /datum/supply_pack/engineering/doublecap_tanks
@@ -239,17 +220,17 @@
 	cost = CARGO_CRATE_VALUE * 15
 	crate_name = "double extended emergency tank crate"
 
-/datum/supply_pack/engineering/advanced_extinguisher
-	name = "Advanced Foam Extinguisher Crate"
-	desc = "Contains advanced fire extinguishers which use foam as extinguishing agent."
-	access_view = ACCESS_ENGINE_EQUIP
-	contains = list(
-		/obj/item/extinguisher/advanced,
-		/obj/item/extinguisher/advanced,
-		/obj/item/extinguisher/advanced,
-	)
-	cost = CARGO_CRATE_VALUE * 18
-	crate_name = "advanced extinguisher crate"
+// /datum/supply_pack/engineering/advanced_extinguisher
+// 	name = "Advanced Foam Extinguisher Crate"
+// 	desc = "Contains advanced fire extinguishers which use foam as extinguishing agent."
+// 	access_view = ACCESS_ENGINE_EQUIP
+// 	contains = list(
+// 		/obj/item/extinguisher/advanced,
+// 		/obj/item/extinguisher/advanced,
+// 		/obj/item/extinguisher/advanced,
+// 	)
+// 	cost = CARGO_CRATE_VALUE * 18
+// 	crate_name = "advanced extinguisher crate"
 
 /datum/supply_pack/engineering/modsuit_engineering
 	name = "Engineering MODsuit Crate"
@@ -272,7 +253,7 @@
 /datum/supply_pack/engineering/engi_inducers
 	name = "NT-150 Industrial Power Inducers Crate"
 	desc = "An improved model over the NT-75 EPI, the NT-150 charges at double the rate and contains an improved powercell. Contains two engineering-spec Inducers."
-	cost = CARGO_CRATE_VALUE * 6
+	cost = CARGO_CRATE_VALUE * 8.8
 	contains = list(
 		/obj/item/inducer,
 		/obj/item/inducer,
@@ -289,18 +270,18 @@
 	crate_name = "gas miner delivery beacon crate"
 	crate_type = /obj/structure/closet/crate/secure/engineering
 
-/datum/supply_pack/engineering/improved_rcd
-	name = "Improved RCD Crate"
-	desc = "Contains 3 upgraded RCDs featuring superior material storage. Each comes with complimentary frames and circuitry upgrades to boot!"
-	access = ACCESS_ENGINE_EQUIP
-	cost = CARGO_CRATE_VALUE * 18
-	contains = list(
-		/obj/item/construction/rcd/improved,
-		/obj/item/construction/rcd/improved,
-		/obj/item/construction/rcd/improved,
-	)
-	crate_name = "improved RCD crate"
-	crate_type = /obj/structure/closet/crate/secure/engineering
+// /datum/supply_pack/engineering/improved_rcd
+// 	name = "Improved RCD Crate"
+// 	desc = "Contains 3 upgraded RCDs featuring superior material storage. Each comes with complimentary frames and circuitry upgrades to boot!"
+// 	access = ACCESS_ENGINE_EQUIP
+// 	cost = CARGO_CRATE_VALUE * 18
+// 	contains = list(
+// 		/obj/item/construction/rcd/improved,
+// 		/obj/item/construction/rcd/improved,
+// 		/obj/item/construction/rcd/improved,
+// 	)
+// 	crate_name = "improved RCD crate"
+// 	crate_type = /obj/structure/closet/crate/secure/engineering
 
 /*
 *	MISC
@@ -774,9 +755,3 @@
 	desc = "This crate contains a single refill for the LustWish vendor."
 	cost = CARGO_CRATE_VALUE * 2
 	contains = list(/obj/item/vending_refill/lustwish)
-
-/datum/supply_pack/vending/barber
-	name = "Fab-O-Vend Supply Crate"
-	desc = "Contains a single restock for the Fab-O-Vend, great for those who are indecisive about their looks."
-	cost = CARGO_CRATE_VALUE * 3
-	contains = list(/obj/item/vending_refill/barbervend)

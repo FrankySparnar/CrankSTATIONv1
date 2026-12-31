@@ -41,19 +41,7 @@
 /area/station/cargo/blacksmith)
 "aaD" = (
 /obj/structure/table/wood/fancy/orange,
-/obj/item/clothing/head/costume/crown{
-	pixel_y = 10;
-	name = "cargonian crown"
-	},
-/obj/item/gun/ballistic/revolver/golden{
-	spawnwithmagazine = 0;
-	name = "Quartermaster's Sidearm";
-	force = 1;
-	throwforce = 1;
-	desc = "Could probably save Cargo's budget if the QM sold that damn thing. Uses .357 ammo.";
-	move_force = 1;
-	pull_force = 1
-	},
+/obj/item/toy/figure/qm,
 /turf/open/floor/wood/parquet,
 /area/station/command/heads_quarters/qm)
 "aaG" = (
@@ -117,10 +105,6 @@
 /turf/open/floor/carpet/red,
 /area/station/command/heads_quarters/hos)
 "abt" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
-	dir = 4
-	},
 /turf/open/floor/wood/parquet,
 /area/station/command/heads_quarters/qm)
 "abu" = (
@@ -198,7 +182,6 @@
 /obj/effect/mapping_helpers/requests_console/assistance,
 /obj/item/radio/intercom/directional/west,
 /obj/structure/table/wood,
-/obj/machinery/fax/heads/hos,
 /turf/open/floor/carpet/red,
 /area/station/command/heads_quarters/hos)
 "abV" = (
@@ -516,13 +499,12 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 8
 	},
+/obj/structure/disposalpipe/segment,
 /obj/effect/turf_decal/trimline/yellow/filled/warning{
 	alpha = 120;
 	dir = 1
 	},
-/obj/structure/disposalpipe/segment{
-	dir = 9
-	},
+/obj/effect/landmark/start/chemist,
 /turf/open/floor/iron/white/smooth_edge{
 	dir = 1
 	},
@@ -1267,7 +1249,7 @@
 	name = "Radiation Chamber Shutters"
 	},
 /turf/open/floor/plating,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "akV" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 8
@@ -2008,24 +1990,8 @@
 	},
 /area/station/medical/medbay/aft)
 "apg" = (
-/obj/structure/table/wood,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/item/paper_bin{
-	pixel_y = 4;
-	pixel_x = -5
-	},
-/obj/item/pen/fourcolor{
-	pixel_x = -5;
-	pixel_y = 5
-	},
-/obj/machinery/recharger{
-	pixel_x = 7;
-	pixel_y = 6
-	},
-/turf/open/floor/carpet/blue,
+/obj/structure/lattice,
+/turf/open/space/basic,
 /area/station/command/heads_quarters/blueshield)
 "aph" = (
 /turf/closed/wall/r_wall,
@@ -2074,17 +2040,8 @@
 /turf/open/floor/iron,
 /area/station/construction/mining/aux_base)
 "aps" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/wood/corner,
-/turf/open/floor/iron/dark,
+/obj/item/food/crab_rangoon,
+/turf/open/misc/beach/sand,
 /area/station/command/heads_quarters/blueshield)
 "apt" = (
 /obj/structure/cable,
@@ -3218,11 +3175,6 @@
 	},
 /turf/open/floor/plating,
 /area/station/maintenance/department/electrical)
-"avr" = (
-/obj/effect/turf_decal/siding/dark,
-/obj/effect/landmark/start/nanotrasen_consultant,
-/turf/open/floor/carpet/green,
-/area/station/command/heads_quarters/nt_rep)
 "avs" = (
 /turf/open/floor/iron/smooth_large,
 /area/station/science/cytology)
@@ -3260,8 +3212,9 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/commons/toilet)
 "avD" = (
-/turf/closed/wall/r_wall,
-/area/station/command/heads_quarters/nt_rep)
+/obj/structure/sign/clock/directional/north,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "avE" = (
 /obj/machinery/door/poddoor/preopen{
 	id = "maint3"
@@ -4321,11 +4274,6 @@
 /obj/structure/cable,
 /turf/open/floor/plating,
 /area/station/maintenance/department/electrical)
-"aAB" = (
-/obj/effect/turf_decal/tile/neutral/opposingcorners,
-/obj/item/kirbyplants/random,
-/turf/open/floor/iron/dark,
-/area/station/command/heads_quarters/nt_rep)
 "aAD" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
@@ -4679,9 +4627,9 @@
 /turf/closed/wall,
 /area/station/maintenance/starboard/fore)
 "aCB" = (
-/obj/effect/mapping_helpers/turn_off_lights_with_lightswitch,
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "aCC" = (
 /obj/machinery/door/poddoor/preopen{
 	id = "maint1"
@@ -4820,23 +4768,9 @@
 /turf/open/floor/iron,
 /area/station/commons/storage/primary)
 "aDi" = (
-/obj/machinery/light_switch/directional/north{
-	pixel_x = 7
-	},
-/obj/machinery/button/curtain{
-	id = "bluey_priv";
-	pixel_x = -6;
-	pixel_y = 26;
-	req_access = list("captain")
-	},
-/turf/open/floor/carpet/blue,
-/area/station/command/heads_quarters/blueshield)
-"aDj" = (
-/obj/machinery/photocopier/prebuilt,
 /obj/machinery/airalarm/directional/west,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/carpet/blue,
-/area/station/command/heads_quarters/blueshield)
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "aDo" = (
 /turf/open/floor/iron,
 /area/station/commons/storage/primary)
@@ -4861,17 +4795,9 @@
 /turf/open/floor/carpet/black,
 /area/station/maintenance/dorm_room)
 "aDx" = (
-/obj/machinery/light/directional/north,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/machinery/requests_console/auto_name/directional/north,
-/obj/effect/mapping_helpers/requests_console/announcement,
-/obj/effect/mapping_helpers/requests_console/information,
-/obj/effect/mapping_helpers/requests_console/supplies,
-/obj/effect/mapping_helpers/requests_console/assistance,
-/turf/open/floor/carpet/blue,
+/obj/effect/spawner/structure/window/reinforced,
+/obj/effect/mapping_helpers/damaged_window,
+/turf/open/space/basic,
 /area/station/command/heads_quarters/blueshield)
 "aDG" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
@@ -5389,22 +5315,10 @@
 /turf/open/floor/iron/dark/small,
 /area/station/science/robotics/mechbay)
 "aFW" = (
-/obj/structure/table/wood,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/item/storage/fancy/donut_box,
-/turf/open/floor/carpet/blue,
-/area/station/command/heads_quarters/blueshield)
-"aFX" = (
-/obj/structure/table/wood,
-/obj/machinery/fax{
-	name = "Blueshield's Fax Machine";
-	fax_name = "Blueshield's Office"
-	},
-/obj/item/radio/intercom/command/directional/west,
-/turf/open/floor/carpet/blue,
+/obj/structure/lattice,
+/obj/structure/lattice/catwalk,
+/obj/structure/marker_beacon/jade,
+/turf/open/space/basic,
 /area/station/command/heads_quarters/blueshield)
 "aFZ" = (
 /obj/structure/table,
@@ -5472,7 +5386,6 @@
 /area/station/maintenance/dorm_room)
 "aGj" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
-/obj/effect/landmark/start/coroner,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/medical/morgue)
@@ -5635,8 +5548,9 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/effect/turf_decal/tile/yellow,
+/obj/structure/cable,
 /turf/open/floor/iron/dark/smooth_corner,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "aGP" = (
 /obj/item/stack/sheet/iron/fifty,
 /obj/item/stack/rods/fifty,
@@ -5719,11 +5633,7 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/service/chapel/office)
 "aHj" = (
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/obj/effect/turf_decal/siding/wood{
-	dir = 9
-	},
-/turf/open/floor/iron/dark,
+/turf/open/misc/beach/sand,
 /area/station/command/heads_quarters/blueshield)
 "aHk" = (
 /obj/machinery/holopad,
@@ -6152,14 +6062,6 @@
 /obj/effect/turf_decal/trimline/yellow/filled/line,
 /turf/open/floor/iron,
 /area/station/commons/storage/primary)
-"aJa" = (
-/obj/machinery/door/window/brigdoor/right/directional/east{
-	req_access = list("captain");
-	name = "Blueshield's Armory"
-	},
-/obj/effect/spawner/random/loot/dignitary/blueshield,
-/turf/open/floor/iron/dark/textured,
-/area/station/command/heads_quarters/blueshield)
 "aJb" = (
 /obj/effect/turf_decal/delivery,
 /obj/effect/turf_decal/trimline/yellow/filled/line,
@@ -6252,15 +6154,8 @@
 /turf/open/floor/circuit/green,
 /area/station/commons/toilet)
 "aJA" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 1
-	},
-/obj/structure/chair/office{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/obj/machinery/holopad,
-/turf/open/floor/iron/dark,
+/mob/living/basic/crab,
+/turf/open/misc/beach/sand,
 /area/station/command/heads_quarters/blueshield)
 "aJC" = (
 /turf/closed/wall,
@@ -7427,7 +7322,6 @@
 	dir = 4
 	},
 /obj/structure/chair/comfy/black,
-/obj/effect/landmark/start/barber,
 /obj/machinery/newscaster/directional/north,
 /turf/open/floor/iron/dark,
 /area/station/service/barber)
@@ -7689,6 +7583,35 @@
 /obj/effect/turf_decal/tile/dark_green/anticorner{
 	dir = 1
 	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/station/command/bridge)
+"aRs" = (
+/obj/structure/table/reinforced,
+/obj/item/assembly/timer{
+	pixel_x = 3;
+	pixel_y = 10
+	},
+/obj/item/assembly/signaler{
+	pixel_x = -8;
+	pixel_y = 9
+	},
+/obj/item/assembly/signaler{
+	pixel_x = -8;
+	pixel_y = 5
+	},
+/obj/item/wrench{
+	pixel_x = 0;
+	pixel_y = 4
+	},
+/obj/item/clothing/head/beret/sec/service{
+	name = "commendant beret";
+	pixel_x = 5;
+	pixel_y = 0
+	},
+/obj/effect/turf_decal/tile/dark_green/anticorner{
+	dir = 4
+	},
+/obj/machinery/wall_healer/directional/east,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/command/bridge)
 "aRu" = (
@@ -8042,7 +7965,6 @@
 /obj/effect/turf_decal/tile/purple/opposingcorners{
 	dir = 4
 	},
-/obj/machinery/vending/barbervend,
 /turf/open/floor/iron/dark,
 /area/station/service/barber)
 "aTu" = (
@@ -8245,42 +8167,18 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/wood/parquet,
 /area/station/command/heads_quarters/cmo)
-"aUt" = (
-/obj/structure/table/reinforced,
-/obj/machinery/door/firedoor,
-/obj/machinery/door/window/right/directional/west{
-	name = "Chemistry Desk";
-	req_access = list("plumbing")
-	},
-/obj/item/paper{
-	pixel_x = -1;
-	pixel_y = 3
-	},
-/obj/structure/desk_bell{
-	pixel_x = 7;
-	pixel_y = -1
-	},
-/obj/item/pen,
-/obj/machinery/door/poddoor/preopen{
-	id = "chemistry_shutters2";
-	name = "Chemistry Shutter"
-	},
-/turf/open/floor/iron,
-/area/station/medical/treatment_center)
 "aUu" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 8;
-	alpha = 120
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 8
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 8;
-	alpha = 120
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 8
 	},
-/obj/structure/cable,
+/obj/machinery/light/directional/west,
 /turf/open/floor/iron/white/smooth_edge{
 	dir = 8
 	},
-/area/station/medical/chemistry)
+/area/station/medical/surgery/theatre)
 "aUx" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/plating,
@@ -9118,16 +9016,6 @@
 	},
 /turf/open/floor/iron/small,
 /area/station/service/janitor)
-"aYi" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/effect/spawner/random/loot/dignitary/consultant,
-/turf/open/floor/carpet/royalblack,
-/area/station/command/heads_quarters/nt_rep)
 "aYm" = (
 /obj/machinery/door/firedoor,
 /turf/open/floor/iron/large,
@@ -9390,6 +9278,7 @@
 /obj/structure/chair/comfy/barber_chair{
 	dir = 4
 	},
+/obj/structure/sign/poster/contraband/dolphin/directional/south,
 /turf/open/floor/wood,
 /area/station/service/barber)
 "aZr" = (
@@ -9754,18 +9643,13 @@
 /area/station/medical/virology)
 "baU" = (
 /obj/structure/cable,
-/obj/machinery/door/poddoor/shutters/preopen{
-	id = "reps";
-	name = "Privacy Shutters"
+/obj/structure/table/reinforced,
+/obj/machinery/door/poddoor/shutters{
+	id = "commissaryshutter2";
+	name = "Vacant Commissary Shutter"
 	},
-/obj/effect/spawner/structure/window/reinforced,
 /turf/open/floor/plating,
 /area/station/command/heads_quarters/nt_rep)
-"baV" = (
-/obj/effect/spawner/random/trash/cigbutt,
-/obj/structure/trash_pile,
-/turf/open/floor/plating,
-/area/station/maintenance/port/aft)
 "baW" = (
 /obj/structure/window/reinforced/spawner/directional/east,
 /obj/structure/table/reinforced,
@@ -9972,16 +9856,6 @@
 	},
 /turf/open/floor/iron/cafeteria,
 /area/station/commons/dorms/laundry)
-"bbQ" = (
-/obj/structure/chair{
-	dir = 8
-	},
-/obj/effect/turf_decal/delivery/white{
-	color = "#00ff00";
-	name = "green"
-	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/hallway/primary/central)
 "bbU" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 4
@@ -9996,13 +9870,9 @@
 	name = "Representative's Maintenance"
 	},
 /obj/structure/cable,
-/obj/machinery/door/poddoor/shutters/preopen{
-	id = "reps";
-	name = "Privacy Shutters"
-	},
-/obj/effect/mapping_helpers/airlock/access/any/cent_com/rep_door,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/maintenance,
 /turf/open/floor/plating,
-/area/station/command/heads_quarters/nt_rep)
+/area/station/commons/vacant_room/commissary)
 "bbV" = (
 /obj/effect/turf_decal/siding/thinplating/dark/corner{
 	dir = 8
@@ -10713,7 +10583,7 @@
 /area/station/engineering/atmos)
 "bfF" = (
 /turf/closed/wall,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bfG" = (
 /obj/structure/flora/grass/jungle,
 /obj/structure/window/fulltile,
@@ -10883,7 +10753,7 @@
 	pixel_y = -2
 	},
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bgI" = (
 /obj/machinery/wall_healer/directional/south,
 /obj/effect/spawner/random/entertainment/slot_machine{
@@ -10915,16 +10785,13 @@
 /turf/open/floor/plating,
 /area/station/maintenance/solars/starboard/fore)
 "bgP" = (
-/obj/structure/cable,
 /obj/effect/turf_decal/tile/yellow/half{
 	dir = 1
 	},
-/obj/structure/tank_holder/extinguisher{
-	anchored = 1
-	},
+/obj/structure/tank_holder/extinguisher,
 /obj/effect/turf_decal/box,
 /turf/open/floor/iron/dark/smooth_half,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bgR" = (
 /obj/structure/lattice/catwalk,
 /turf/open/space/basic,
@@ -10972,7 +10839,7 @@
 /obj/machinery/chem_heater/withbuffer,
 /obj/machinery/light/directional/north,
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bhc" = (
 /obj/structure/chair,
 /obj/effect/turf_decal/stripes/line{
@@ -10980,6 +10847,21 @@
 	},
 /turf/open/floor/plating/airless,
 /area/station/science/ordnance/bomb)
+"bhd" = (
+/obj/machinery/button/door{
+	id = "pharmacy_shutters";
+	name = "Pharmacy Shutter Control";
+	pixel_x = 6;
+	pixel_y = 24;
+	req_access = list("pharmacy")
+	},
+/obj/structure/sign/warning/no_smoking/circle/directional/north{
+	pixel_x = 32;
+	pixel_y = 32
+	},
+/obj/machinery/chem_master,
+/turf/open/floor/iron/dark/small,
+/area/station/medical/pharmacy)
 "bhe" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 1
@@ -11230,10 +11112,12 @@
 /obj/effect/turf_decal/tile/yellow{
 	dir = 4
 	},
+/obj/effect/landmark/start/chemist,
+/obj/structure/cable,
 /turf/open/floor/iron/dark/smooth_corner{
 	dir = 4
 	},
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bio" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 4
@@ -11242,10 +11126,10 @@
 	dir = 8
 	},
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bip" = (
 /turf/open/floor/iron/white,
-/area/station/medical/chemistry)
+/area/station/medical/surgery/theatre)
 "bis" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 8
@@ -11254,7 +11138,7 @@
 	dir = 4
 	},
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "biA" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -11306,17 +11190,6 @@
 /obj/structure/cable,
 /turf/open/floor/plating,
 /area/station/maintenance/department/electrical)
-"biK" = (
-/obj/structure/disposalpipe/segment,
-/obj/structure/cable,
-/obj/effect/turf_decal/bot_white{
-	color = "#D381C9"
-	},
-/obj/structure/railing{
-	dir = 1
-	},
-/turf/open/floor/iron/dark,
-/area/station/science/robotics/lab)
 "biL" = (
 /obj/structure/cable,
 /obj/effect/landmark/event_spawn,
@@ -11457,12 +11330,15 @@
 /turf/open/floor/plating,
 /area/station/maintenance/port)
 "bjj" = (
-/obj/machinery/modular_computer/preset/command{
-	dir = 4
+/obj/structure/cable,
+/obj/effect/spawner/structure/window/reinforced,
+/obj/machinery/door/poddoor/shutters/preopen{
+	dir = 1;
+	id = "medsecprivacy";
+	name = "Privacy Shutters"
 	},
-/obj/machinery/newscaster/directional/west,
-/turf/open/floor/carpet/blue,
-/area/station/command/heads_quarters/blueshield)
+/turf/open/floor/iron/dark,
+/area/station/medical/treatment_center)
 "bjl" = (
 /obj/structure/disposalpipe/segment{
 	dir = 9
@@ -11477,11 +11353,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
 /turf/open/floor/plating,
 /area/station/maintenance/port)
-"bjn" = (
-/obj/structure/chair/comfy/brown,
-/obj/effect/landmark/start/blueshield,
-/turf/open/floor/carpet/blue,
-/area/station/command/heads_quarters/blueshield)
 "bjq" = (
 /obj/structure/cable,
 /turf/open/floor/iron/smooth_edge{
@@ -11582,8 +11453,9 @@
 /obj/effect/turf_decal/tile/yellow{
 	dir = 4
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/dark,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bjO" = (
 /obj/effect/turf_decal/tile/yellow{
 	dir = 8
@@ -11591,16 +11463,16 @@
 /turf/open/floor/iron/dark/smooth_corner{
 	dir = 8
 	},
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bjQ" = (
 /obj/effect/turf_decal/tile/yellow/fourcorners,
 /obj/machinery/smartfridge/chemistry/preloaded,
 /turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bjR" = (
 /obj/machinery/chem_dispenser,
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bjW" = (
 /obj/machinery/mass_driver/trash,
 /obj/effect/turf_decal/stripes/line{
@@ -11793,13 +11665,17 @@
 	},
 /obj/effect/turf_decal/tile/yellow,
 /turf/open/floor/iron/dark,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bkL" = (
-/obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/turf_decal/tile/yellow/half,
+/obj/item/toy/figure/chemist{
+	pixel_x = -4;
+	pixel_y = -16;
+	name = "\improper Badass Chemist action figure"
+	},
 /turf/open/floor/iron/dark/smooth_half,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bkM" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 4
@@ -11921,6 +11797,22 @@
 	},
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
+"blf" = (
+/obj/structure/closet/secure_closet/chemical,
+/obj/item/clothing/head/helmet/space/plasmaman/chemist,
+/obj/item/radio/headset/headset_med,
+/obj/structure/sign/warning/chem_diamond/directional/west,
+/obj/machinery/light/directional/west,
+/obj/item/clothing/glasses/science{
+	pixel_x = 0;
+	pixel_y = 12
+	},
+/obj/item/clothing/glasses/science{
+	pixel_x = 0;
+	pixel_y = 12
+	},
+/turf/open/floor/iron/dark/small,
+/area/station/medical/pharmacy)
 "blg" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 5
@@ -12006,6 +11898,50 @@
 "blw" = (
 /turf/open/floor/circuit/red,
 /area/station/science/robotics/mechbay)
+"bly" = (
+/obj/machinery/light_switch{
+	pixel_x = -23
+	},
+/obj/structure/disposalpipe/segment,
+/obj/item/assembly/flash/handheld{
+	pixel_x = 10;
+	pixel_y = 12
+	},
+/obj/item/assembly/flash/handheld{
+	pixel_x = 10;
+	pixel_y = 4
+	},
+/obj/item/assembly/flash/handheld{
+	pixel_x = 10;
+	pixel_y = -4
+	},
+/obj/structure/table/glass,
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 1
+	},
+/obj/structure/cable,
+/obj/item/stack/sheet/plasteel/twenty{
+	pixel_y = 6;
+	pixel_x = -6
+	},
+/obj/item/stack/cable_coil{
+	pixel_x = -5;
+	pixel_y = 0
+	},
+/obj/item/assembly/flash/handheld{
+	pixel_x = 2;
+	pixel_y = 12
+	},
+/obj/item/assembly/flash/handheld{
+	pixel_x = 2;
+	pixel_y = 4
+	},
+/obj/item/assembly/flash/handheld{
+	pixel_x = 2;
+	pixel_y = -4
+	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/station/science/robotics/lab)
 "blz" = (
 /obj/structure/disposalpipe/segment,
 /obj/structure/cable,
@@ -12239,10 +12175,46 @@
 	},
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/captain)
+"bmF" = (
+/obj/machinery/requests_console{
+	department = "Chemistry";
+	pixel_x = -30
+	},
+/obj/structure/table/reinforced/rglass,
+/obj/item/grenade/chem_grenade{
+	pixel_x = -1;
+	pixel_y = 3
+	},
+/obj/item/screwdriver{
+	pixel_x = 0;
+	pixel_y = -4
+	},
+/obj/item/stack/cable_coil{
+	pixel_x = 0;
+	pixel_y = 9
+	},
+/obj/item/stack/cable_coil{
+	pixel_x = -7;
+	pixel_y = 11
+	},
+/obj/item/grenade/chem_grenade{
+	pixel_x = -8;
+	pixel_y = 6
+	},
+/obj/item/grenade/chem_grenade{
+	pixel_x = 0;
+	pixel_y = 9
+	},
+/obj/item/grenade/chem_grenade{
+	pixel_x = 7;
+	pixel_y = 5
+	},
+/turf/open/floor/iron/dark/small,
+/area/station/medical/pharmacy)
 "bmI" = (
 /obj/machinery/chem_heater/withbuffer,
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bmJ" = (
 /obj/structure/sign/departments/chemistry/pharmacy/directional/west,
 /obj/machinery/light/directional/south,
@@ -12325,6 +12297,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/sign/poster/contraband/moffuchis_pizza/directional/east,
 /turf/open/floor/iron/cafeteria,
 /area/station/service/kitchen)
 "bnh" = (
@@ -12399,6 +12372,37 @@
 /obj/machinery/airalarm/directional/north,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/science/xenobiology)
+"bnD" = (
+/obj/structure/cable,
+/obj/machinery/power/apc/auto_name/directional/north,
+/obj/structure/table/reinforced/rglass,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 1
+	},
+/obj/item/storage/box/beakers{
+	pixel_x = 8;
+	pixel_y = 8
+	},
+/obj/item/reagent_containers/cup/beaker/large{
+	pixel_x = -7;
+	pixel_y = 9
+	},
+/obj/item/reagent_containers/dropper{
+	pixel_x = 0;
+	pixel_y = -1
+	},
+/turf/open/floor/iron/dark/small,
+/area/station/medical/pharmacy)
+"bnJ" = (
+/obj/machinery/firealarm/directional/north,
+/obj/effect/turf_decal/trimline/brown/filled/line{
+	dir = 5
+	},
+/obj/structure/chair/sofa/bench/tram/right{
+	dir = 8
+	},
+/turf/open/floor/iron,
+/area/station/cargo/office)
 "bnK" = (
 /obj/structure/window/reinforced/spawner/directional/east,
 /obj/structure/window/reinforced/spawner/directional/west,
@@ -12518,7 +12522,7 @@
 	},
 /obj/machinery/airalarm/directional/west,
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bod" = (
 /obj/machinery/chem_dispenser,
 /obj/machinery/button/door{
@@ -12530,7 +12534,7 @@
 	},
 /obj/machinery/firealarm/directional/east,
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "boe" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/medical/glass{
@@ -12801,7 +12805,7 @@
 	name = "Pharmacy Shutters"
 	},
 /turf/open/floor/plating,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "bpz" = (
 /obj/docking_port/stationary/escape_pod{
 	dir = 8
@@ -13391,26 +13395,6 @@
 	dir = 4
 	},
 /area/station/command/teleporter)
-"btg" = (
-/obj/machinery/light/directional/east,
-/obj/machinery/chem_heater/withbuffer,
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 1;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 5;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 4;
-	alpha = 120
-	},
-/obj/structure/extinguisher_cabinet/directional/east,
-/turf/open/floor/iron/dark/smooth_corner{
-	dir = 8
-	},
-/area/station/medical/chemistry)
 "bto" = (
 /obj/structure/disposalpipe/segment{
 	dir = 10
@@ -13457,7 +13441,6 @@
 /turf/open/floor/carpet/royalblue,
 /area/station/command/heads_quarters/hop)
 "btD" = (
-/obj/machinery/fax/heads/hop,
 /obj/structure/table/reinforced/rglass,
 /obj/effect/turf_decal/siding/wood{
 	dir = 1
@@ -13633,9 +13616,15 @@
 /turf/open/floor/plating,
 /area/station/maintenance/department/medical/central)
 "bui" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/white,
-/area/station/medical/chemistry)
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment,
+/turf/open/floor/iron,
+/area/station/medical/surgery/theatre)
 "buj" = (
 /obj/machinery/door/poddoor/shutters/preopen{
 	id = "robotics2";
@@ -13902,35 +13891,21 @@
 /turf/open/floor/iron/white,
 /area/station/science/research)
 "bvh" = (
-/obj/machinery/chem_dispenser,
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 1;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 1;
-	alpha = 120
-	},
-/turf/open/floor/iron/dark/smooth_edge{
-	dir = 1
-	},
-/area/station/medical/chemistry)
-"bvj" = (
-/obj/machinery/chem_master,
-/obj/effect/turf_decal/stripes/line{
+/obj/machinery/light/directional/south,
+/obj/effect/turf_decal/trimline/yellow/filled/warning{
+	alpha = 120;
 	dir = 8
 	},
-/obj/machinery/newscaster/directional/north,
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 1;
-	alpha = 120
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 4
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 1;
-	alpha = 120
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 4
 	},
-/turf/open/floor/iron/dark/smooth_corner,
-/area/station/medical/chemistry)
+/turf/open/floor/iron/white/smooth_corner{
+	dir = 1
+	},
+/area/station/medical/medbay/central)
 "bvk" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 1
@@ -14201,28 +14176,11 @@
 /obj/machinery/teleport/hub,
 /turf/open/floor/plating/reinforced,
 /area/station/command/teleporter)
-"bwv" = (
-/obj/effect/spawner/structure/window/reinforced,
-/obj/machinery/door/poddoor/preopen{
-	id = "chemistry_shutters2";
-	name = "Chemistry Shutter"
-	},
-/turf/open/floor/plating,
-/area/station/medical/chemistry)
 "bwD" = (
-/obj/item/stack/medical/wrap/gauze{
-	pixel_x = -2;
-	pixel_y = 8
+/obj/effect/turf_decal/trimline/blue/filled/corner{
+	dir = 1
 	},
-/obj/item/stack/medical/mesh{
-	pixel_x = 6;
-	pixel_y = 5
-	},
-/obj/item/stack/medical/suture,
-/obj/effect/turf_decal/tile/blue/full,
-/obj/structure/table/glass,
-/obj/machinery/airalarm/directional/west,
-/turf/open/floor/iron/dark/smooth_large,
+/turf/open/floor/iron/white,
 /area/station/medical/treatment_center)
 "bwF" = (
 /obj/structure/chair/office{
@@ -14232,14 +14190,8 @@
 /turf/open/floor/iron/grimy,
 /area/station/security/detectives_office)
 "bwG" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
-/turf/open/floor/iron/dark/smooth_edge{
-	dir = 8
-	},
-/area/station/medical/chemistry)
+/turf/closed/wall/r_wall,
+/area/station/medical/surgery/theatre)
 "bwH" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -14644,17 +14596,9 @@
 /turf/open/floor/iron,
 /area/station/maintenance/disposal/incinerator)
 "bzS" = (
-/obj/effect/turf_decal/tile/yellow,
-/obj/effect/turf_decal/tile/yellow{
-	dir = 4
-	},
-/obj/effect/turf_decal/tile/blue/half{
-	dir = 8
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 8
-	},
-/area/station/medical/chemistry)
+/obj/structure/chair,
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "bzZ" = (
 /obj/machinery/door/firedoor/heavy,
 /obj/machinery/light/directional/east,
@@ -15069,15 +15013,10 @@
 /turf/closed/wall,
 /area/station/service/janitor)
 "bCx" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/turf/open/floor/iron/dark,
+/obj/structure/lattice,
+/obj/structure/lattice/catwalk,
+/obj/structure/marker_beacon/indigo,
+/turf/open/space/basic,
 /area/station/command/heads_quarters/blueshield)
 "bCC" = (
 /obj/machinery/atmospherics/components/binary/pump{
@@ -15094,26 +15033,42 @@
 /turf/open/floor/iron/smooth,
 /area/station/engineering/atmos/hfr_room)
 "bCE" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 8
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
 	},
 /turf/open/floor/iron/white,
-/area/station/medical/chemistry)
+/area/station/medical/surgery/theatre)
 "bCN" = (
-/obj/machinery/light/directional/west,
-/obj/effect/turf_decal/tile/blue/full,
-/obj/structure/table/glass,
-/obj/item/book/manual/wiki/medicine,
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/treatment_center)
-"bCO" = (
-/obj/effect/spawner/random/medical/patient_stretcher,
-/obj/effect/turf_decal/tile/blue/full,
-/obj/effect/turf_decal/siding/blue{
-	color = "#8ab4cb";
+/obj/effect/turf_decal/trimline/blue/filled/line{
 	dir = 10
 	},
-/turf/open/floor/iron/white/smooth_large,
+/obj/effect/turf_decal/siding/blue{
+	color = "#8ab4cb"
+	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner,
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 8
+	},
+/obj/effect/spawner/random/medical/medkit,
+/obj/structure/table/glass,
+/turf/open/floor/iron/white/smooth_corner{
+	dir = 4
+	},
+/area/station/medical/treatment_center)
+"bCO" = (
+/obj/effect/turf_decal/siding/blue{
+	color = "#8ab4cb"
+	},
+/obj/effect/turf_decal/trimline/blue/filled/line,
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner,
+/obj/effect/spawner/random/medical/patient_stretcher,
+/turf/open/floor/iron/white/smooth_edge,
 /area/station/medical/treatment_center)
 "bCQ" = (
 /turf/closed/wall/r_wall,
@@ -15324,19 +15279,6 @@
 /obj/effect/turf_decal/bot,
 /turf/open/floor/iron,
 /area/station/maintenance/department/medical/central)
-"bDR" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 4;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 4;
-	alpha = 120
-	},
-/turf/open/floor/iron/dark/smooth_edge{
-	dir = 4
-	},
-/area/station/medical/chemistry)
 "bDS" = (
 /obj/machinery/light/directional/east,
 /obj/machinery/fax{
@@ -15751,7 +15693,12 @@
 	dir = 8
 	},
 /obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
+	},
 /turf/open/floor/plating,
 /area/station/maintenance/department/medical/central)
 "bFp" = (
@@ -15769,22 +15716,26 @@
 /turf/open/floor/plating,
 /area/station/maintenance/aft)
 "bFv" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 10
+/obj/effect/turf_decal/siding/blue/corner{
+	color = "#8ab4cb";
+	dir = 1
 	},
-/obj/effect/turf_decal/trimline/yellow,
-/obj/structure/chair/office/light{
-	dir = 4
+/obj/effect/turf_decal/trimline/blue/filled/corner{
+	dir = 1
 	},
 /turf/open/floor/iron/white/smooth_edge{
-	dir = 4
+	dir = 8
 	},
-/area/station/medical/chemistry)
+/area/station/medical/treatment_center)
 "bFA" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
 /obj/effect/turf_decal/weather/snow,
 /obj/effect/turf_decal/siding{
 	dir = 10
+	},
+/obj/item/stack/sheet/cardboard{
+	pixel_x = 0;
+	pixel_y = 1
 	},
 /turf/open/floor/iron/freezer,
 /area/station/medical/cryo)
@@ -15802,7 +15753,7 @@
 	dir = 10
 	},
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "bFP" = (
 /obj/effect/turf_decal/tile/blue{
 	dir = 8
@@ -15827,7 +15778,7 @@
 /obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /obj/structure/cable,
 /turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "bFQ" = (
 /obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /obj/effect/mapping_helpers/airlock/cyclelink_helper{
@@ -16027,6 +15978,7 @@
 /area/station/hallway/primary/aft)
 "bGT" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
+/mob/living/basic/bot/cleanbot/medbay,
 /obj/effect/turf_decal/weather/snow,
 /obj/effect/turf_decal/siding{
 	dir = 6
@@ -16035,12 +15987,13 @@
 /area/station/medical/cryo)
 "bGY" = (
 /obj/structure/table,
-/obj/item/pen{
-	pixel_y = 8;
-	pixel_x = -4
-	},
 /obj/item/reagent_containers/cup/glass/coffee{
-	pixel_x = 10
+	pixel_x = 8;
+	pixel_y = 2
+	},
+/obj/item/toy/figure/scientist{
+	pixel_x = -6;
+	pixel_y = 4
 	},
 /turf/open/floor/carpet/black,
 /area/station/science/breakroom)
@@ -16058,7 +16011,7 @@
 	},
 /obj/structure/extinguisher_cabinet/directional/west,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "bHa" = (
 /obj/effect/turf_decal/tile/brown,
 /obj/effect/turf_decal/tile/brown{
@@ -16070,7 +16023,7 @@
 /obj/structure/table/glass,
 /obj/machinery/microwave/engineering/cell_included,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "bHb" = (
 /obj/effect/turf_decal/tile/brown{
 	dir = 1
@@ -16083,7 +16036,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/light/small/directional/north,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "bHe" = (
 /obj/structure/chair/sofa/corp/left{
 	dir = 4
@@ -16389,7 +16342,7 @@
 	dir = 8
 	},
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "bIx" = (
 /obj/structure/closet/emcloset,
 /turf/open/floor/plating,
@@ -16698,25 +16651,19 @@
 /turf/open/floor/plating,
 /area/station/engineering/atmos)
 "bJG" = (
-/obj/item/stack/sheet/iron/fifty{
-	pixel_x = 5;
-	pixel_y = 4
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 2;
+	alpha = 120
 	},
-/obj/item/stack/sheet/iron/fifty{
-	pixel_y = 2
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
 	},
-/obj/item/plunger,
-/obj/item/construction/plumbing{
-	pixel_x = 2;
-	pixel_y = 2
-	},
-/obj/item/construction/plumbing,
-/obj/structure/table/glass,
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/chemistry)
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/medbay/central)
 "bJK" = (
 /obj/effect/spawner/structure/window/reinforced,
 /obj/machinery/door/poddoor/preopen{
@@ -16967,23 +16914,22 @@
 /obj/effect/turf_decal/tile/brown,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "bKS" = (
 /obj/effect/turf_decal/tile/brown{
 	dir = 1
 	},
-/obj/effect/landmark/start/paramedic,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 5
 	},
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "bKT" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 8
 	},
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "bKU" = (
 /obj/machinery/door/airlock/engineering{
 	name = "Construction Area"
@@ -17212,17 +17158,6 @@
 	},
 /turf/open/floor/carpet/blue,
 /area/station/medical/psychology)
-"bLX" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/door/firedoor,
-/obj/effect/mapping_helpers/airlock/access/any/medical/chemistry,
-/obj/effect/turf_decal/tile/yellow/full,
-/obj/machinery/door/airlock/medical{
-	name = "Chemistry"
-	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/chemistry)
 "bLZ" = (
 /obj/structure/transit_tube/curved{
 	dir = 4
@@ -17684,7 +17619,6 @@
 	dir = 8
 	},
 /obj/structure/cable,
-/obj/effect/landmark/start/telecomms_specialist,
 /turf/open/floor/iron,
 /area/station/tcommsat/computer)
 "bOE" = (
@@ -18065,9 +17999,18 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/engineering/break_room)
 "bRs" = (
-/obj/effect/decal/cleanable/dirt,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/machinery/iv_drip,
 /turf/open/floor/iron/white,
-/area/station/medical/chemistry)
+/area/station/medical/surgery/theatre)
 "bRv" = (
 /obj/structure/chair/office{
 	dir = 4
@@ -18486,9 +18429,6 @@
 /turf/open/floor/iron,
 /area/station/science/ordnance/storage)
 "bUs" = (
-/obj/structure/medieval/bed_1x2{
-	dir = 8
-	},
 /obj/effect/turf_decal/siding/wood{
 	dir = 8
 	},
@@ -18810,7 +18750,6 @@
 /obj/structure/chair/office{
 	dir = 8
 	},
-/obj/effect/landmark/start/telecomms_specialist,
 /turf/open/floor/iron,
 /area/station/tcommsat/computer)
 "bWu" = (
@@ -19574,12 +19513,6 @@
 	},
 /turf/open/floor/engine,
 /area/station/engineering/atmos/hfr_room)
-"caI" = (
-/obj/item/toy/plush/bigdeer{
-	name = "turbine deer"
-	},
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
 "caK" = (
 /obj/structure/rack,
 /obj/effect/spawner/random/maintenance,
@@ -19639,7 +19572,12 @@
 	},
 /obj/structure/cable,
 /obj/effect/landmark/firealarm_sanity,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
+	},
 /turf/open/floor/plating,
 /area/station/maintenance/department/medical/central)
 "caT" = (
@@ -20987,13 +20925,8 @@
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
 "ciq" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 8
-	},
-/obj/machinery/computer/crew{
-	dir = 8
-	},
-/turf/open/floor/iron/dark/textured,
+/obj/structure/flora/ocean/longseaweed,
+/turf/open/space/basic,
 /area/station/command/heads_quarters/blueshield)
 "cis" = (
 /obj/structure/cable,
@@ -21223,7 +21156,6 @@
 /obj/structure/disposalpipe/segment{
 	dir = 9
 	},
-/obj/machinery/fax/heads/ce,
 /obj/effect/turf_decal/tile/yellow/anticorner/contrasted,
 /turf/open/floor/iron/white/corner{
 	dir = 1
@@ -21961,7 +21893,7 @@
 "cqD" = (
 /obj/structure/sign/warning/radiation,
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cqE" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/mapping_helpers/airlock/cyclelink_helper,
@@ -21971,11 +21903,11 @@
 	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cqF" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/green/visible,
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cqO" = (
 /obj/machinery/door/airlock/security/glass{
 	id_tag = "innerbrig";
@@ -22016,7 +21948,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cra" = (
 /obj/effect/mapping_helpers/airalarm/engine_access,
 /obj/effect/decal/cleanable/dirt,
@@ -22030,14 +21962,14 @@
 	},
 /obj/effect/mapping_helpers/airalarm/tlv_no_checks,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "crb" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/components/binary/pump{
 	name = "Gas to Chamber"
 	},
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "crh" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -22063,7 +21995,7 @@
 	dir = 6
 	},
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "crt" = (
 /obj/effect/mapping_helpers/airlock/cyclelink_helper{
 	dir = 1
@@ -22074,20 +22006,20 @@
 	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cru" = (
 /obj/machinery/meter,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible{
 	dir = 5
 	},
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "crv" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible{
 	dir = 10
 	},
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cry" = (
 /obj/machinery/door/airlock/external{
 	name = "Construction Zone";
@@ -22126,7 +22058,7 @@
 	dir = 9
 	},
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "crK" = (
 /obj/machinery/atmospherics/pipe/heat_exchanging/junction{
 	dir = 8
@@ -22317,16 +22249,9 @@
 /turf/open/floor/plating,
 /area/station/ai/satellite/interior)
 "csZ" = (
-/obj/machinery/door/airlock/maintenance{
-	name = "Quartermaster Office Maintenance"
-	},
-/obj/effect/mapping_helpers/airlock/access/any/supply/qm,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
-	dir = 4
-	},
+/obj/effect/decal/cleanable/blood/old,
 /turf/open/floor/plating,
-/area/station/command/heads_quarters/qm)
+/area/station/maintenance/fore)
 "cta" = (
 /obj/effect/mapping_helpers/airlock/cyclelink_helper{
 	dir = 4;
@@ -22396,9 +22321,8 @@
 /turf/open/floor/iron/dark,
 /area/station/ai/satellite/interior)
 "ctp" = (
-/obj/structure/chalkboard,
 /turf/closed/wall/r_wall,
-/area/station/command/heads_quarters/nt_rep)
+/area/station/commons/vacant_room/commissary)
 "ctq" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 8
@@ -22874,7 +22798,6 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/mob/living/basic/bot/secbot/pingsky,
 /turf/open/floor/iron/dark,
 /area/station/ai/satellite/interior)
 "cuT" = (
@@ -23465,16 +23388,8 @@
 /turf/open/floor/iron,
 /area/station/cargo/office)
 "cyz" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 5
-	},
-/obj/machinery/camera{
-	c_tag = "Blueshield's Office";
-	dir = 6
-	},
-/obj/item/kirbyplants/random,
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/turf/open/floor/iron/dark,
+/obj/effect/spawner/structure/window/reinforced,
+/turf/open/space/basic,
 /area/station/command/heads_quarters/blueshield)
 "cyD" = (
 /obj/effect/mapping_helpers/airlock/cyclelink_helper{
@@ -23725,7 +23640,7 @@
 "cAm" = (
 /obj/machinery/power/supermatter_crystal/engine,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cAo" = (
 /obj/effect/turf_decal/stripes/corner{
 	dir = 8
@@ -23903,7 +23818,7 @@
 "cAP" = (
 /obj/structure/sign/warning/fire,
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cAR" = (
 /obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /obj/effect/mapping_helpers/airlock/cyclelink_helper{
@@ -24137,7 +24052,6 @@
 /area/station/service/chapel/office)
 "cCh" = (
 /obj/item/bedsheet/red,
-/mob/living/basic/bot/secbot/beepsky/officer,
 /obj/structure/cable,
 /turf/open/floor/plating,
 /area/station/maintenance/fore)
@@ -24421,11 +24335,11 @@
 "cEf" = (
 /obj/machinery/status_display/ai,
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cEg" = (
 /obj/machinery/status_display/evac,
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cEh" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -24497,7 +24411,7 @@
 	name = "Radiation Chamber Shutters"
 	},
 /turf/open/floor/plating,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cEu" = (
 /obj/machinery/camera/directional/north{
 	c_tag = "Supermatter Chamber";
@@ -24505,23 +24419,23 @@
 	pixel_x = 23
 	},
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cEw" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on{
 	dir = 8
 	},
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cEx" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on{
 	dir = 4
 	},
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cEz" = (
 /obj/structure/cable,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cEA" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/turf_decal/stripes/line{
@@ -24532,7 +24446,7 @@
 	name = "Radiation Chamber Shutters"
 	},
 /turf/open/floor/plating,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cEB" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -24581,7 +24495,7 @@
 	name = "Radiation Chamber Shutters"
 	},
 /turf/open/floor/plating,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cEO" = (
 /obj/structure/table/glass,
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
@@ -24612,7 +24526,7 @@
 	name = "Radiation Chamber Shutters"
 	},
 /turf/open/floor/plating,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cFb" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 8
@@ -24640,7 +24554,7 @@
 	name = "Radiation Chamber Shutters"
 	},
 /turf/open/floor/plating,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cFk" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -24675,7 +24589,7 @@
 "cFw" = (
 /obj/structure/sign/warning/electric_shock,
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cFx" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 4
@@ -25490,14 +25404,14 @@
 /area/station/command/heads_quarters/ce)
 "cMD" = (
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cMH" = (
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cMN" = (
 /obj/effect/spawner/structure/window/reinforced/plasma,
 /turf/open/floor/plating,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cNo" = (
 /obj/machinery/airalarm/directional/south,
 /obj/effect/turf_decal/trimline/purple/filled/line,
@@ -25666,9 +25580,8 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/structure/cable,
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "cPH" = (
 /obj/effect/mapping_helpers/airlock/cyclelink_helper{
 	dir = 4
@@ -25809,7 +25722,7 @@
 "cSG" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "cSH" = (
 /obj/machinery/meter,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/orange/visible{
@@ -25849,9 +25762,12 @@
 /turf/closed/wall,
 /area/station/service/barber)
 "cSX" = (
-/obj/structure/sign/flag/galfed,
-/turf/closed/wall/r_wall,
-/area/station/command/heads_quarters/nt_rep)
+/obj/structure/table,
+/obj/item/food/muffin/berry{
+	pixel_y = 4
+	},
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "cSY" = (
 /obj/machinery/door/airlock/bathroom{
 	name = "Restroom"
@@ -26438,6 +26354,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/greenglow,
 /turf/open/floor/iron/textured_large,
 /area/station/command/gateway)
 "ddz" = (
@@ -26542,22 +26459,15 @@
 /area/station/engineering/supermatter/room)
 "dfJ" = (
 /obj/machinery/airalarm/directional/south,
-/obj/effect/turf_decal/siding/wood{
-	dir = 1
-	},
-/obj/structure/chair/plastic{
-	dir = 1
-	},
-/obj/machinery/holopad,
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "dfN" = (
-/obj/effect/decal/cleanable/dirt,
 /obj/machinery/holopad{
 	pixel_x = 1
 	},
 /obj/effect/spawner/random/engineering/tracking_beacon,
 /obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/command/gateway)
 "dfQ" = (
@@ -26634,15 +26544,22 @@
 /turf/open/floor/iron/dark,
 /area/station/security/mechbay)
 "dhN" = (
-/obj/machinery/light/directional/east,
-/obj/effect/turf_decal/siding/wood{
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 9
+	},
+/obj/effect/turf_decal/siding/blue{
+	color = "#8ab4cb";
 	dir = 8
 	},
-/obj/machinery/computer/records/medical{
+/obj/machinery/airalarm/directional/west,
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
 	dir = 8
 	},
-/turf/open/floor/iron/dark/textured,
-/area/station/command/heads_quarters/blueshield)
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 1
+	},
+/turf/open/floor/iron/white/smooth_corner,
+/area/station/medical/treatment_center)
 "din" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 4
@@ -26834,10 +26751,9 @@
 /turf/open/floor/iron,
 /area/station/science/ordnance)
 "dld" = (
-/obj/structure/disposalpipe/segment,
-/obj/structure/sign/departments/chemistry/alt/directional/east,
-/turf/open/floor/plating,
-/area/station/maintenance/department/medical/central)
+/obj/machinery/firealarm/directional/west,
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "dlh" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -27193,10 +27109,6 @@
 /obj/machinery/computer/records/security{
 	dir = 1
 	},
-/obj/machinery/requests_console{
-	department = "Security";
-	pixel_y = -30
-	},
 /obj/effect/mapping_helpers/requests_console/information,
 /obj/effect/turf_decal/tile/red,
 /obj/effect/turf_decal/tile/red{
@@ -27204,6 +27116,9 @@
 	},
 /obj/effect/turf_decal/tile/neutral,
 /obj/effect/mapping_helpers/requests_console/assistance,
+/obj/machinery/computer/security/telescreen/research/directional/south{
+	pixel_y = -26
+	},
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/science)
 "dsf" = (
@@ -27514,10 +27429,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
-/obj/effect/turf_decal/trimline/purple/punch{
-	dir = 9;
-	alpha = 160
-	},
 /turf/open/floor/iron/white/smooth_corner,
 /area/station/medical/medbay/lobby)
 "dxl" = (
@@ -27709,8 +27620,6 @@
 	c_tag = "Stasis Center";
 	network = list("ss13","medbay")
 	},
-/obj/machinery/requests_console/directional/south,
-/obj/effect/mapping_helpers/requests_console/assistance,
 /turf/open/floor/iron/white/smooth_edge,
 /area/station/medical/treatment_center)
 "dAl" = (
@@ -27864,6 +27773,13 @@
 	},
 /turf/open/floor/iron,
 /area/station/commons/storage/tools)
+"dCU" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "dCX" = (
 /obj/machinery/airalarm/directional/south,
 /obj/structure/disposalpipe/segment{
@@ -28090,19 +28006,9 @@
 /turf/open/floor/iron,
 /area/station/service/hydroponics)
 "dHL" = (
-/obj/effect/turf_decal/tile/yellow{
-	dir = 8
-	},
-/obj/effect/turf_decal/tile/blue/half{
-	dir = 4
-	},
-/obj/effect/turf_decal/tile/blue{
-	dir = 1
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 4
-	},
-/area/station/medical/chemistry)
+/obj/structure/disposalpipe/segment,
+/turf/open/floor/iron,
+/area/station/medical/surgery/theatre)
 "dHR" = (
 /obj/structure/table,
 /obj/machinery/microwave/frontier_printed,
@@ -29047,7 +28953,7 @@
 /obj/structure/window/reinforced/plasma/spawner/directional/east,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "ebA" = (
 /obj/item/radio/intercom/directional/north,
 /obj/effect/turf_decal/trimline/yellow/filled/warning{
@@ -29176,6 +29082,7 @@
 	name = "Jim Norton's Quebecois Coffee"
 	},
 /obj/effect/turf_decal/siding/wood,
+/obj/effect/landmark/navigate_destination,
 /turf/open/floor/iron,
 /area/station/hallway/primary/port)
 "eet" = (
@@ -29217,11 +29124,11 @@
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/captain)
 "eeP" = (
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 1
-	},
-/area/station/medical/chemistry)
+/obj/structure/chair,
+/obj/machinery/newscaster/directional/east,
+/obj/machinery/light/directional/east,
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "efc" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 4
@@ -29577,7 +29484,7 @@
 	},
 /obj/effect/spawner/structure/window/reinforced,
 /turf/open/floor/plating,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "emn" = (
 /obj/effect/spawner/structure/window/reinforced,
 /obj/machinery/door/poddoor/preopen{
@@ -29649,9 +29556,6 @@
 	},
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/captain)
-"epc" = (
-/turf/open/floor/carpet/green,
-/area/station/command/heads_quarters/nt_rep)
 "epq" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -29734,23 +29638,9 @@
 /turf/open/floor/iron/dark,
 /area/station/ai/satellite/service)
 "eqn" = (
-/obj/machinery/light/directional/west,
-/obj/structure/extinguisher_cabinet/directional/west,
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 8;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 8;
-	alpha = 120
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 1
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 8
-	},
-/area/station/medical/chemistry)
+/obj/effect/spawner/structure/window/reinforced,
+/turf/open/floor/plating,
+/area/station/medical/surgery/theatre)
 "eqs" = (
 /obj/structure/cable,
 /obj/machinery/power/apc/auto_name/directional/west,
@@ -30004,12 +29894,8 @@
 /turf/open/floor/iron/dark,
 /area/station/security/warden)
 "ewj" = (
-/obj/structure/table/wood,
-/obj/item/flashlight/lamp{
-	pixel_y = 7;
-	pixel_x = -9
-	},
-/turf/open/floor/carpet/blue,
+/mob/living/basic/dolphin,
+/turf/open/space/basic,
 /area/station/command/heads_quarters/blueshield)
 "ewk" = (
 /obj/machinery/atmospherics/pipe/smart/simple/dark/visible,
@@ -30436,13 +30322,20 @@
 /turf/open/floor/iron/textured,
 /area/station/cargo/storage)
 "eFO" = (
-/obj/effect/turf_decal/trimline/purple/filled/mid_joiner,
-/obj/structure/reagent_dispensers/water_cooler/punch_cooler/medical,
-/obj/effect/turf_decal/tile/purple/full{
-	alpha = 160
+/obj/machinery/light/directional/west,
+/obj/effect/turf_decal/tile/blue/full,
+/obj/structure/table/glass,
+/obj/item/reagent_containers/cup/bottle/epinephrine,
+/obj/item/reagent_containers/cup/bottle/multiver{
+	pixel_x = 6
+	},
+/obj/item/reagent_containers/syringe,
+/obj/effect/turf_decal/siding/blue{
+	color = "#8ab4cb";
+	dir = 9
 	},
 /turf/open/floor/iron/white/smooth_large,
-/area/station/medical/medbay/lobby)
+/area/station/medical/treatment_center)
 "eFS" = (
 /obj/machinery/door/airlock/maintenance,
 /obj/effect/mapping_helpers/airlock/access/any/engineering/maintenance,
@@ -30917,17 +30810,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/plating,
 /area/station/security/checkpoint/escape)
-"eQl" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/trimline/yellow/filled/warning{
-	dir = 1;
-	alpha = 120
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 1
-	},
-/area/station/medical/chemistry)
 "eQs" = (
 /obj/effect/turf_decal/siding/dark{
 	dir = 1
@@ -31357,6 +31239,18 @@
 	},
 /turf/open/floor/iron/freezer,
 /area/station/maintenance/port/aft)
+"eXr" = (
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 2;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/obj/machinery/newscaster/directional/south,
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/chemistry)
 "eXx" = (
 /obj/machinery/camera/directional/east{
 	c_tag = "Research Division South"
@@ -31661,7 +31555,7 @@
 /area/station/maintenance/solars/port/fore)
 "fdm" = (
 /obj/effect/turf_decal/delivery/red,
-/obj/effect/spawner/armory_spawn/smg,
+/obj/effect/spawner/armory_spawn/laser,
 /obj/structure/rack/gunrack,
 /turf/open/floor/iron/smooth,
 /area/station/security/armory)
@@ -31914,6 +31808,8 @@
 	alpha = 160
 	},
 /obj/structure/cable,
+/obj/effect/spawner/random/medical/patient_stretcher,
+/obj/machinery/iv_drip,
 /turf/open/floor/iron/white/smooth_edge{
 	dir = 1
 	},
@@ -32323,10 +32219,6 @@
 	},
 /turf/open/floor/plating,
 /area/station/maintenance/starboard/aft)
-"fnC" = (
-/obj/structure/medieval/bed_2x2,
-/turf/open/floor/carpet/red,
-/area/station/commons/dorms)
 "fnJ" = (
 /obj/machinery/hydroponics/constructable,
 /obj/machinery/door/window/left/directional/south,
@@ -32763,17 +32655,6 @@
 /obj/effect/spawner/random/burgerstation/vending,
 /turf/open/floor/iron/dark,
 /area/station/maintenance/port/fore)
-"fwj" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/mapping_helpers/airlock/access/all/command/captain,
-/obj/machinery/door/airlock/highsecurity{
-	name = "Blueshield's Quarters"
-	},
-/turf/open/floor/wood,
-/area/station/command/heads_quarters/blueshield)
 "fwk" = (
 /obj/effect/spawner/liquids_spawner,
 /obj/structure/railing/corner{
@@ -32842,6 +32723,17 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/dark,
 /area/station/security/office)
+"fxI" = (
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 2;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/chemistry)
 "fxY" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
@@ -32862,15 +32754,6 @@
 	},
 /turf/open/floor/iron/smooth_large,
 /area/station/engineering/engine_smes)
-"fya" = (
-/obj/effect/turf_decal/trimline/purple/punch{
-	dir = 1;
-	alpha = 160
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 1
-	},
-/area/station/medical/medbay/lobby)
 "fyf" = (
 /obj/effect/turf_decal/tile/purple/opposingcorners{
 	dir = 1
@@ -33205,7 +33088,6 @@
 	location = "QM #1"
 	},
 /obj/effect/turf_decal/bot,
-/mob/living/basic/bot/mulebot,
 /turf/open/floor/iron/textured_large,
 /area/station/cargo/storage)
 "fDX" = (
@@ -33328,8 +33210,6 @@
 /obj/item/clothing/head/utility/hardhat/orange,
 /obj/item/clothing/head/utility/hardhat,
 /obj/item/clothing/head/utility/hardhat,
-/obj/item/clothing/head/playbunnyears/engineer,
-/obj/item/clothing/head/playbunnyears/engineer,
 /turf/open/floor/plating,
 /area/station/maintenance/aft)
 "fGw" = (
@@ -33348,7 +33228,6 @@
 "fGA" = (
 /obj/effect/turf_decal/tile/neutral/fourcorners,
 /obj/effect/spawner/random/armory/disablers,
-/obj/item/gun/energy/disabler/smg,
 /obj/structure/rack,
 /turf/open/floor/iron/dark,
 /area/station/security/armory)
@@ -33359,20 +33238,8 @@
 /turf/open/floor/plating,
 /area/station/hallway/secondary/entry)
 "fHi" = (
-/obj/effect/turf_decal/tile/neutral/opposingcorners{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/red/opposingcorners,
-/obj/structure/table/reinforced,
-/obj/item/paper_bin{
-	pixel_x = -3;
-	pixel_y = 7
-	},
-/obj/item/pen,
-/obj/item/folder/red,
-/obj/item/binoculars{
-	pixel_x = 5;
-	pixel_y = -13
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 4
 	},
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
@@ -33466,21 +33333,12 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/hallway/primary/starboard)
 "fJu" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 4
-	},
-/obj/structure/bed/double{
-	dir = 1
-	},
-/obj/item/bedsheet/centcom/double{
-	dir = 1
-	},
-/obj/structure/sign/flag/nanotrasen/directional/west,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/turf/open/floor/carpet/royalblack,
-/area/station/command/heads_quarters/nt_rep)
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/spawner/random/trash/food_packaging,
+/obj/structure/cable,
+/obj/machinery/power/apc/auto_name/directional/west,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "fJv" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/bed,
@@ -33492,16 +33350,6 @@
 	dir = 6
 	},
 /area/station/hallway/primary/fore)
-"fKL" = (
-/obj/structure/chair/office/light{
-	dir = 1
-	},
-/obj/effect/turf_decal/trimline/neutral,
-/obj/effect/landmark/start/chemist,
-/turf/open/floor/iron/dark/smooth_edge{
-	dir = 1
-	},
-/area/station/medical/chemistry)
 "fKT" = (
 /obj/effect/landmark/blobstart,
 /obj/structure/cable,
@@ -33556,22 +33404,11 @@
 /turf/open/floor/plating,
 /area/station/maintenance/abandon_cafeteria)
 "fLw" = (
-/obj/machinery/airalarm/directional/west,
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 8;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 8;
-	alpha = 120
-	},
-/obj/structure/disposalpipe/segment{
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 1
 	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 8
-	},
-/area/station/medical/chemistry)
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "fLy" = (
 /obj/machinery/door/airlock/mining/glass{
 	name = "Cargo Bay"
@@ -33735,7 +33572,6 @@
 /obj/structure/chair{
 	dir = 8
 	},
-/obj/effect/landmark/start/security_medic,
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 8
 	},
@@ -34077,9 +33913,6 @@
 /turf/open/floor/iron/smooth_edge,
 /area/station/engineering/atmos)
 "fUZ" = (
-/obj/effect/turf_decal/trimline/blue/filled/corner{
-	dir = 1
-	},
 /obj/effect/turf_decal/siding/blue/corner{
 	color = "#8ab4cb"
 	},
@@ -34217,14 +34050,36 @@
 	dir = 4
 	},
 /area/station/security/processing)
-"fXF" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 5
+"fXE" = (
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 2;
+	alpha = 120
 	},
-/obj/structure/chair/comfy/shuttle{
-	dir = 4;
-	name = "adjustable office seat";
-	desc = "A comfortable, secure seat. It has a more sturdy looking buckling system, for smoother working sessions."
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/medbay/central)
+"fXH" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 10
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/turf_decal/siding/dark{
+	dir = 2;
+	icon_state = "siding_plain_end"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/structure/cable,
+/obj/effect/turf_decal/tile/purple/full,
+/turf/open/floor/iron/white/smooth_large,
+/area/station/science/lab)
+"fXI" = (
+/obj/machinery/computer/order_console/bitrunning,
+/obj/machinery/computer/security/telescreen/entertainment/directional/east,
+/obj/effect/turf_decal/siding/thinplating_new{
+	dir = 9
 	},
 /turf/open/floor/carpet/executive,
 /area/station/command/heads_quarters/captain)
@@ -34239,14 +34094,6 @@
 	dir = 4
 	},
 /area/station/security/brig)
-"fXT" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 8
-	},
-/obj/effect/mapping_helpers/turn_off_lights_with_lightswitch,
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/turf/open/floor/iron/dark,
-/area/station/command/heads_quarters/blueshield)
 "fXZ" = (
 /obj/effect/turf_decal/trimline/neutral/filled/line{
 	dir = 1
@@ -34328,6 +34175,21 @@
 /obj/structure/cable,
 /turf/closed/wall,
 /area/station/commons/dorms/apartment2)
+"gaA" = (
+/obj/effect/turf_decal/siding/thinplating_new/light{
+	dir = 2;
+	color = "#a3bfbc"
+	},
+/obj/effect/turf_decal/siding/thinplating_new/light/corner{
+	color = "#a3bfbc";
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/thinplating_new/light/corner{
+	color = "#a3bfbc";
+	dir = 4
+	},
+/turf/open/floor/iron/freezer,
+/area/station/medical/break_room)
 "gaC" = (
 /obj/structure/table/wood,
 /obj/item/flashlight/lamp{
@@ -34451,8 +34313,7 @@
 /turf/open/floor/plating,
 /area/station/maintenance/dorm_room)
 "gcO" = (
-/obj/structure/sign/flag/nanotrasen/directional/west,
-/obj/machinery/light/directional/west,
+/obj/effect/spawner/random/vending/colavend,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/hallway/primary/central)
 "gcP" = (
@@ -34515,12 +34376,10 @@
 /turf/open/floor/plating/airless,
 /area/station/solars/port/fore)
 "geH" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/trimline/yellow/filled/warning{
-	alpha = 120
+/obj/structure/disposalpipe/segment{
+	dir = 9
 	},
-/turf/open/floor/iron/white/smooth_edge,
+/turf/open/floor/iron/white,
 /area/station/medical/medbay/central)
 "geK" = (
 /obj/structure/cable,
@@ -34635,15 +34494,6 @@
 	},
 /turf/open/floor/carpet/red,
 /area/station/commons/dorms)
-"ghm" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/obj/effect/turf_decal/siding/wood,
-/turf/open/floor/iron/dark,
-/area/station/command/heads_quarters/blueshield)
 "ghw" = (
 /obj/machinery/power/apc/auto_name/directional/west,
 /obj/machinery/light/directional/west,
@@ -34752,7 +34602,7 @@
 	dir = 8
 	},
 /turf/open/floor/iron/freezer,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "gkh" = (
 /obj/machinery/atmospherics/components/binary/valve{
 	dir = 4
@@ -35191,7 +35041,12 @@
 	dir = 8
 	},
 /obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
+	},
 /turf/open/floor/plating,
 /area/station/maintenance/department/medical/central)
 "gsv" = (
@@ -35243,6 +35098,11 @@
 	pixel_x = 6
 	},
 /obj/machinery/light/small/directional/west,
+/obj/machinery/button/door{
+	id = "coffee";
+	name = "Business Shutter Control";
+	pixel_x = -24
+	},
 /turf/open/floor/wood/tile,
 /area/station/hallway/primary/port)
 "gsP" = (
@@ -35405,11 +35265,6 @@
 	},
 /turf/open/floor/carpet,
 /area/station/service/chapel)
-"gwP" = (
-/obj/effect/turf_decal/bot_white,
-/obj/effect/decal/cleanable/greenglow,
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/command/gateway)
 "gwZ" = (
 /obj/effect/turf_decal/tile/yellow{
 	dir = 4
@@ -35539,6 +35394,8 @@
 /area/station/maintenance/port/aft)
 "gzq" = (
 /obj/structure/window/reinforced/spawner/directional/east,
+/obj/structure/closet/secure_closet/security_medic,
+/obj/item/healthanalyzer,
 /obj/item/radio/intercom/directional/north,
 /obj/effect/turf_decal/trimline/red/real_red/filled/line{
 	dir = 5
@@ -35747,19 +35604,17 @@
 /turf/open/floor/iron/dark,
 /area/station/service/chapel)
 "gDa" = (
-/obj/effect/turf_decal/tile/yellow{
+/obj/effect/turf_decal/siding/blue/corner{
+	color = "#8ab4cb";
 	dir = 8
 	},
-/obj/effect/turf_decal/tile/yellow{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/blue/half{
-	dir = 4
+/obj/effect/turf_decal/trimline/blue/filled/corner{
+	dir = 8
 	},
 /turf/open/floor/iron/white/smooth_edge{
-	dir = 4
+	dir = 8
 	},
-/area/station/medical/chemistry)
+/area/station/medical/treatment_center)
 "gDc" = (
 /obj/structure/sign/directions/arrival/directional/east{
 	pixel_y = 11
@@ -35872,8 +35727,8 @@
 /obj/structure/disposalpipe/segment{
 	dir = 10
 	},
-/turf/open/floor/iron,
-/area/station/hallway/primary/central)
+/turf/open/floor/iron/dark/smooth_edge,
+/area/station/security/office)
 "gES" = (
 /obj/machinery/photocopier/prebuilt,
 /obj/item/toy/plush/skyrat/ian/lisa{
@@ -36108,10 +35963,11 @@
 	},
 /area/station/hallway/primary/central)
 "gIQ" = (
-/turf/open/floor/iron/white/smooth_edge{
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 1
 	},
-/area/station/medical/chemistry)
+/turf/open/floor/iron/white,
+/area/station/medical/surgery/theatre)
 "gIV" = (
 /obj/effect/turf_decal/siding/dark{
 	dir = 4
@@ -36712,6 +36568,18 @@
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /turf/open/floor/iron,
 /area/station/science/ordnance)
+"gWa" = (
+/obj/machinery/light/directional/south,
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 2;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/medbay/central)
 "gWd" = (
 /obj/structure/cable,
 /turf/open/floor/plating,
@@ -38065,7 +37933,6 @@
 /obj/effect/turf_decal/tile/neutral{
 	dir = 1
 	},
-/obj/effect/landmark/start/engineering_guard,
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/engineering)
 "huA" = (
@@ -38377,6 +38244,10 @@
 	pixel_y = -1;
 	pixel_x = 9
 	},
+/obj/item/toy/figure/geneticist{
+	pixel_x = -4;
+	pixel_y = 8
+	},
 /turf/open/floor/iron/dark/textured,
 /area/station/science/genetics)
 "hCd" = (
@@ -38464,7 +38335,6 @@
 /obj/effect/mapping_helpers/requests_console/announcement,
 /obj/effect/mapping_helpers/requests_console/information,
 /obj/effect/mapping_helpers/requests_console/assistance,
-/obj/machinery/fax/heads/captain,
 /obj/structure/table/wood/fancy/blue,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/command/heads_quarters/captain)
@@ -38602,6 +38472,18 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
 /turf/open/floor/plating,
 /area/station/maintenance/starboard)
+"hGL" = (
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 2;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/obj/machinery/light/directional/south,
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/chemistry)
 "hGN" = (
 /turf/open/floor/glass/reinforced,
 /area/station/hallway/secondary/entry)
@@ -38614,7 +38496,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/item/radio/intercom/directional/east,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "hGR" = (
 /obj/effect/turf_decal/trimline/purple/filled/line{
 	dir = 10
@@ -38899,22 +38781,21 @@
 /turf/open/floor/iron/dark/small,
 /area/station/security/brig)
 "hMs" = (
-/obj/effect/turf_decal/siding/dark{
-	dir = 1
-	},
+/obj/structure/cable,
 /obj/machinery/vending/wardrobe/sec_wardrobe,
 /obj/machinery/power/apc/auto_name/directional/east,
-/obj/structure/cable,
-/obj/structure/sign/calendar/directional/south,
-/turf/open/floor/iron/dark/small,
+/obj/effect/turf_decal/tile/red,
+/obj/effect/turf_decal/tile/neutral/opposingcorners{
+	dir = 1
+	},
+/turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "hMP" = (
 /obj/machinery/disposal/bin,
 /obj/structure/disposalpipe/trunk,
 /obj/structure/cable,
-/obj/machinery/power/apc/auto_name/directional/west,
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "hMW" = (
 /obj/effect/turf_decal/trimline/yellow/filled/shrink_cw{
 	dir = 1
@@ -39203,6 +39084,13 @@
 	},
 /turf/open/floor/iron/large,
 /area/station/hallway/primary/aft)
+"hRZ" = (
+/obj/effect/turf_decal/arrows,
+/obj/effect/turf_decal/trimline/brown/filled/warning,
+/turf/open/floor/iron/edge{
+	dir = 1
+	},
+/area/station/cargo/office)
 "hSa" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -39311,22 +39199,19 @@
 /turf/open/floor/iron/dark,
 /area/station/security/prison/safe)
 "hTE" = (
-/obj/machinery/firealarm/directional/west,
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 8;
-	alpha = 120
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 9
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 8;
-	alpha = 120
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 1
-	},
-/turf/open/floor/iron/white/smooth_edge{
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
 	dir = 8
 	},
-/area/station/medical/chemistry)
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 1
+	},
+/obj/machinery/power/apc/auto_name/directional/west,
+/obj/structure/cable,
+/turf/open/floor/iron/white/smooth_corner,
+/area/station/medical/surgery/theatre)
 "hTO" = (
 /obj/effect/turf_decal/trimline/white/filled/line{
 	dir = 8;
@@ -39346,40 +39231,10 @@
 "hTU" = (
 /turf/closed/wall/r_wall,
 /area/station/medical/chemistry)
-"hTY" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 6;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 4;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	alpha = 120
-	},
-/obj/item/kirbyplants/random,
-/turf/open/floor/iron/white/smooth_corner{
-	dir = 1
-	},
-/area/station/medical/chemistry)
 "hUf" = (
 /obj/machinery/atmospherics/components/unary/thermomachine/heater/on,
 /turf/open/floor/iron,
 /area/station/engineering/atmos)
-"hUg" = (
-/obj/effect/turf_decal/siding/blue{
-	color = "#8ab4cb";
-	dir = 10
-	},
-/obj/effect/turf_decal/trimline/blue/filled/warning{
-	alpha = 160;
-	dir = 10
-	},
-/turf/open/floor/iron/white/smooth_corner{
-	dir = 4
-	},
-/area/station/medical/treatment_center)
 "hUq" = (
 /turf/open/floor/iron/smooth_edge{
 	dir = 1
@@ -39458,13 +39313,9 @@
 /area/station/ai/satellite/chamber)
 "hVY" = (
 /obj/effect/turf_decal/trimline/yellow/filled/warning{
-	alpha = 120;
-	dir = 6
+	dir = 4
 	},
-/obj/machinery/vending/wallmed/directional/south,
-/turf/open/floor/iron/white/smooth_corner{
-	dir = 1
-	},
+/turf/open/floor/iron/white,
 /area/station/medical/medbay/central)
 "hWk" = (
 /obj/machinery/conveyor{
@@ -40628,11 +40479,9 @@
 /area/station/engineering/break_room)
 "ipY" = (
 /obj/structure/cable,
+/obj/structure/closet/crate/freezer/surplus_limbs,
+/obj/structure/sign/calendar/directional/south,
 /obj/effect/turf_decal/weather/snow,
-/obj/structure/closet/secure_closet/wall{
-	pixel_y = -32
-	},
-/obj/machinery/light/directional/south,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/medical/cryo)
 "iqu" = (
@@ -40651,6 +40500,7 @@
 	dir = 6
 	},
 /obj/machinery/iv_drip,
+/obj/machinery/newscaster/directional/south,
 /obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
 	dir = 4
 	},
@@ -40733,20 +40583,7 @@
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
 "irF" = (
-/obj/effect/turf_decal/trimline/blue/filled/line{
-	dir = 10
-	},
-/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
-	dir = 8
-	},
-/obj/effect/turf_decal/trimline/blue/filled/mid_joiner,
-/obj/effect/turf_decal/siding/blue{
-	color = "#8ab4cb";
-	dir = 8
-	},
-/turf/open/floor/iron/white/smooth_corner{
-	dir = 4
-	},
+/turf/open/floor/iron/white,
 /area/station/medical/treatment_center)
 "irX" = (
 /obj/machinery/power/apc/auto_name/directional/east,
@@ -41052,18 +40889,22 @@
 /turf/open/floor/iron/white/small,
 /area/station/commons/toilet)
 "ize" = (
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 1;
-	alpha = 120
+/obj/effect/mapping_helpers/airlock/unres/delayed,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 8
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 1;
-	alpha = 120
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
 	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 1
+/obj/structure/cable,
+/obj/machinery/door/firedoor,
+/obj/machinery/door/airlock/medical/glass{
+	id_tag = "MedbayFoyer";
+	name = "Medbay"
 	},
-/area/station/medical/chemistry)
+/obj/structure/disposalpipe/segment,
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "izg" = (
 /obj/machinery/microwave/engineering,
 /obj/structure/table,
@@ -42275,16 +42116,6 @@
 	dir = 1
 	},
 /area/station/security/courtroom)
-"iSB" = (
-/obj/structure/chair/office{
-	dir = 4
-	},
-/obj/effect/landmark/start/nanotrasen_consultant,
-/obj/effect/turf_decal/siding/dark{
-	dir = 4
-	},
-/turf/open/floor/carpet/green,
-/area/station/command/heads_quarters/nt_rep)
 "iSM" = (
 /obj/item/radio/intercom/directional/west,
 /turf/open/floor/wood,
@@ -42301,7 +42132,6 @@
 	c_tag = "Bar Storage"
 	},
 /obj/structure/sink/kitchen/directional/south,
-/obj/effect/spawner/random/food_or_drink/keg,
 /obj/structure/mirror/directional/north,
 /obj/effect/turf_decal/tile/bar/opposingcorners,
 /obj/effect/turf_decal/siding/wood{
@@ -43047,11 +42877,15 @@
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/supply)
 "jen" = (
-/obj/machinery/fax/heads/qm,
+/obj/machinery/fax{
+	fax_name = "Quartermaster's Office";
+	name = "Quartermaster's Fax Machine"
+	},
 /obj/structure/table,
 /obj/effect/turf_decal/siding/wideplating/dark{
 	dir = 9
 	},
+/obj/item/folder/yellow,
 /turf/open/floor/mineral/gold,
 /area/station/command/heads_quarters/qm)
 "jeI" = (
@@ -43214,7 +43048,10 @@
 	dir = 1
 	},
 /obj/machinery/airalarm/directional/north,
-/obj/machinery/fax/heads/cmo,
+/obj/machinery/fax{
+	fax_name = "Chief Medical Officer's Office";
+	name = "Chief Medical Officer's Fax Machine"
+	},
 /turf/open/floor/iron/dark,
 /area/station/command/heads_quarters/cmo)
 "jij" = (
@@ -43447,16 +43284,9 @@
 /turf/open/floor/engine,
 /area/station/engineering/atmos/hfr_room)
 "jnf" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 9
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/turf/open/floor/iron/dark,
-/area/station/command/heads_quarters/blueshield)
+/obj/structure/sign/poster/quirk/crew/hang,
+/turf/closed/wall,
+/area/station/medical/storage)
 "jng" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 6
@@ -43561,17 +43391,6 @@
 	},
 /turf/open/floor/iron/smooth_edge,
 /area/station/engineering/atmos)
-"jpp" = (
-/obj/machinery/firealarm/directional/east,
-/obj/machinery/light_switch/directional/south,
-/obj/effect/turf_decal/siding/wood{
-	dir = 10
-	},
-/obj/machinery/computer/records/security{
-	dir = 8
-	},
-/turf/open/floor/iron/dark/textured,
-/area/station/command/heads_quarters/blueshield)
 "jpu" = (
 /obj/structure/table,
 /obj/item/food/grown/grass{
@@ -43809,14 +43628,20 @@
 /turf/open/floor/plating,
 /area/station/maintenance/disposal)
 "jtt" = (
-/obj/structure/flora/grass/jungle,
-/obj/structure/window/fulltile,
-/obj/machinery/door/poddoor/preopen{
-	id = "chemistry_shutters2";
-	name = "Chemistry Shutter"
+/obj/effect/turf_decal/trimline/yellow/filled/warning{
+	alpha = 120;
+	dir = 8
 	},
-/turf/open/floor/grass,
-/area/station/medical/chemistry)
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 4
+	},
+/turf/open/floor/iron/white/smooth_edge{
+	dir = 4
+	},
+/area/station/medical/medbay/central)
 "jtw" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -44342,7 +44167,6 @@
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 1
 	},
-/obj/effect/turf_decal/weather/snow,
 /turf/open/floor/iron/dark/smooth_edge,
 /area/station/medical/cryo)
 "jFP" = (
@@ -44603,6 +44427,7 @@
 /obj/effect/turf_decal/siding/wideplating_new/dark{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/greenglow,
 /turf/open/floor/iron/textured_large,
 /area/station/command/gateway)
 "jKd" = (
@@ -45030,6 +44855,20 @@
 /obj/structure/lattice/catwalk,
 /turf/open/space/basic,
 /area/station/solars/starboard/aft)
+"jSP" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/yellow/half{
+	dir = 1
+	},
+/obj/structure/sign/poster/contraband/nri_engineer/directional/north,
+/turf/open/floor/iron/smooth_half,
+/area/station/engineering/main)
 "jSS" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/window/left/directional/north{
@@ -45167,7 +45006,6 @@
 /turf/open/floor/wood,
 /area/station/security/prison)
 "jVL" = (
-/obj/structure/cable,
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
@@ -45175,15 +45013,6 @@
 /obj/machinery/chem_mass_spec,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/medical/pharmacy)
-"jVN" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	alpha = 120
-	},
-/turf/open/floor/iron/white/smooth_edge,
-/area/station/medical/chemistry)
 "jVU" = (
 /obj/machinery/turretid{
 	control_area = "/area/station/ai/upload/chamber";
@@ -45230,13 +45059,6 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/command/gateway)
 "jWS" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/structure/cable,
 /obj/effect/turf_decal/trimline/dark_blue/filled/corner{
 	alpha = 200;
 	dir = 4
@@ -45569,15 +45391,25 @@
 /area/station/commons/storage/primary)
 "kcL" = (
 /obj/machinery/defibrillator_mount/directional/north,
-/obj/machinery/stasis{
-	dir = 4
-	},
-/obj/effect/turf_decal/tile/blue/full,
 /obj/effect/turf_decal/siding/blue{
-	dir = 9;
-	color = "#8ab4cb"
+	color = "#8ab4cb";
+	dir = 1
 	},
-/turf/open/floor/iron/white/smooth_large,
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 1
+	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 1
+	},
+/obj/structure/table/glass,
+/obj/item/stack/medical/suture,
+/obj/item/stack/medical/mesh{
+	pixel_x = 6;
+	pixel_y = 5
+	},
+/turf/open/floor/iron/white/smooth_edge{
+	dir = 1
+	},
 /area/station/medical/treatment_center)
 "kcN" = (
 /obj/structure/cable,
@@ -46536,21 +46368,10 @@
 	},
 /area/station/cargo/sorting)
 "kwq" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 8;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 8;
-	alpha = 120
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 1
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 8
-	},
-/area/station/medical/chemistry)
+/obj/structure/chair,
+/obj/machinery/light/directional/west,
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "kwt" = (
 /obj/effect/turf_decal/siding/dark{
 	dir = 9
@@ -46709,7 +46530,7 @@
 	},
 /obj/effect/spawner/structure/window/reinforced,
 /turf/open/floor/plating,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "kyp" = (
 /turf/open/floor/wood,
 /area/station/common/pool/sauna)
@@ -46841,7 +46662,7 @@
 /obj/structure/window/reinforced/plasma/spawner/directional/west,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "kBl" = (
 /obj/structure/table,
 /obj/item/clothing/mask/gas,
@@ -46965,11 +46786,14 @@
 /area/station/maintenance/disposal/incinerator)
 "kCY" = (
 /obj/structure/cable,
-/obj/effect/turf_decal/tile/red/opposingcorners,
-/obj/effect/turf_decal/tile/neutral/opposingcorners{
-	dir = 1
+/obj/effect/turf_decal/tile/red{
+	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/turf_decal/tile/red,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/landmark/start/depsec/medical,
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
@@ -46993,8 +46817,6 @@
 /area/station/hallway/secondary/entry)
 "kDg" = (
 /obj/effect/turf_decal/bot_white/right,
-/obj/effect/decal/cleanable/greenglow,
-/obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 4
 	},
@@ -47294,7 +47116,7 @@
 	},
 /obj/machinery/disposal/bin,
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "kGD" = (
 /obj/machinery/atmospherics/components/tank/air/layer4{
 	dir = 4
@@ -47366,7 +47188,7 @@
 /obj/structure/window/reinforced/plasma/spawner/directional/east,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "kIS" = (
 /obj/machinery/door/airlock/security/glass{
 	name = "Prison Wing"
@@ -48110,6 +47932,12 @@
 	},
 /turf/open/floor/wood,
 /area/station/security/prison)
+"kUQ" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "kVv" = (
 /obj/effect/turf_decal/stripes/white/line{
 	dir = 4
@@ -48670,7 +48498,7 @@
 	dir = 4
 	},
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "lhD" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -48831,12 +48659,6 @@
 /obj/effect/turf_decal/trimline/blue/filled/warning,
 /turf/open/floor/iron/large,
 /area/station/hallway/primary/central)
-"ljQ" = (
-/obj/machinery/camera/directional/south{
-	c_tag = "Consultant's Office"
-	},
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
 "ljY" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 4
@@ -48897,11 +48719,10 @@
 "llj" = (
 /obj/effect/turf_decal/trimline/yellow/filled/warning{
 	alpha = 120;
-	dir = 10
+	dir = 8
 	},
-/turf/open/floor/iron/white/smooth_corner{
-	dir = 4
-	},
+/obj/effect/turf_decal/trimline/blue/filled/corner,
+/turf/open/floor/iron/white,
 /area/station/medical/medbay/central)
 "llv" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
@@ -49302,12 +49123,13 @@
 /turf/open/floor/circuit,
 /area/station/ai/satellite/chamber)
 "lrg" = (
-/obj/effect/landmark/start/chemist,
-/obj/effect/turf_decal/tile/yellow{
+/obj/effect/turf_decal/trimline/blue/filled/warning{
 	dir = 4
 	},
-/turf/open/floor/iron/white,
-/area/station/medical/chemistry)
+/turf/open/floor/iron/white/smooth_edge{
+	dir = 4
+	},
+/area/station/medical/surgery/theatre)
 "lrm" = (
 /obj/structure/cable,
 /obj/machinery/power/apc/auto_name/directional/north,
@@ -49372,31 +49194,20 @@
 /turf/open/floor/iron,
 /area/station/science/explab)
 "lsw" = (
+/obj/structure/cable,
 /obj/machinery/door/airlock/security{
 	name = "Medbay Security Post"
 	},
 /obj/effect/mapping_helpers/airlock/access/any/security/general,
-/obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron/dark/smooth_edge{
-	dir = 8
-	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/door/firedoor,
+/turf/open/floor/plating,
 /area/station/security/checkpoint/medical)
 "lsJ" = (
 /obj/item/radio/intercom/directional/south,
 /turf/open/floor/iron/edge,
 /area/station/hallway/primary/central)
-"lsM" = (
-/obj/structure/cable,
-/obj/effect/spawner/structure/window/reinforced,
-/obj/structure/curtain/cloth/fancy/mechanical{
-	icon_state = "bounty-open";
-	icon_type = "bounty";
-	id = "bluey_priv";
-	name = "curtain"
-	},
-/turf/open/floor/plating,
-/area/station/command/heads_quarters/blueshield)
 "lsP" = (
 /obj/effect/turf_decal/trimline/blue/filled/corner{
 	dir = 1
@@ -49617,7 +49428,7 @@
 	dir = 4
 	},
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "lyo" = (
 /obj/structure/chair/sofa/corner/brown{
 	dir = 4
@@ -49716,7 +49527,6 @@
 /obj/structure/closet/crate/mail/preopen,
 /obj/item/mail,
 /obj/item/paper,
-/obj/item/paper/crumpled/plap,
 /turf/open/floor/plating,
 /area/station/maintenance/port/aft)
 "lzR" = (
@@ -50067,16 +49877,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
 /turf/open/floor/iron/large,
 /area/station/hallway/secondary/entry)
-"lFc" = (
-/obj/effect/turf_decal/trimline/blue/filled/corner{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/blue/corner{
-	color = "#8ab4cb";
-	dir = 8
-	},
-/turf/open/floor/iron/white,
-/area/station/medical/treatment_center)
 "lFg" = (
 /obj/machinery/plate_press{
 	pixel_y = -3
@@ -50626,7 +50426,6 @@
 	},
 /obj/machinery/power/apc/auto_name/directional/south,
 /obj/effect/turf_decal/tile/neutral,
-/obj/effect/landmark/start/science_guard,
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/science)
 "lPf" = (
@@ -51165,13 +50964,13 @@
 /turf/open/floor/iron,
 /area/station/maintenance/starboard/aft)
 "lYP" = (
-/obj/effect/turf_decal/tile/neutral/opposingcorners{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/red/opposingcorners,
 /obj/structure/cable,
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 1
+	},
+/obj/effect/turf_decal/tile/red,
+/obj/effect/turf_decal/tile/red{
+	dir = 4
 	},
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
@@ -51253,7 +51052,6 @@
 "mbl" = (
 /obj/effect/turf_decal/bot_white,
 /obj/structure/cable,
-/obj/effect/decal/cleanable/greenglow,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 4
 	},
@@ -51330,19 +51128,6 @@
 	},
 /turf/open/floor/iron/textured_large,
 /area/station/command/eva)
-"mbW" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/dark{
-	dir = 4
-	},
-/obj/structure/cable,
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
 "mci" = (
 /obj/structure/filingcabinet/chestdrawer,
 /turf/open/floor/iron,
@@ -51427,7 +51212,7 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "met" = (
 /obj/effect/turf_decal/tile/blue{
 	dir = 1
@@ -51488,20 +51273,11 @@
 /turf/open/floor/iron/white,
 /area/station/science/explab)
 "meW" = (
-/obj/structure/table/wood,
-/obj/machinery/fax{
-	fax_name = "Nanotrasen Consultant's Office";
-	name = "Nanotrasen Consultant's Fax Machine"
-	},
-/obj/effect/turf_decal/siding/dark{
-	dir = 9
-	},
-/obj/structure/chalkboard{
-	pixel_y = 32
-	},
-/obj/item/radio/intercom/command/directional/west,
-/turf/open/floor/carpet/green,
-/area/station/command/heads_quarters/nt_rep)
+/obj/machinery/light_switch/directional/north,
+/obj/effect/mapping_helpers/turn_off_lights_with_lightswitch,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "mfe" = (
 /obj/structure/table,
 /obj/machinery/light_switch{
@@ -51632,7 +51408,7 @@
 	},
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "mib" = (
 /obj/machinery/vending/wardrobe/law_wardrobe,
 /obj/machinery/light/small/directional/east,
@@ -52004,7 +51780,10 @@
 	},
 /obj/effect/turf_decal/tile/neutral,
 /obj/machinery/light/directional/south,
-/obj/machinery/computer/security/telescreen/research/directional/south,
+/obj/machinery/requests_console{
+	department = "Security";
+	pixel_y = -30
+	},
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/science)
 "mqQ" = (
@@ -52407,8 +52186,13 @@
 /turf/open/floor/iron/small,
 /area/station/hallway/secondary/entry)
 "myc" = (
-/turf/open/floor/iron/white/smooth_half,
-/area/station/medical/chemistry)
+/obj/machinery/light/directional/south,
+/obj/effect/turf_decal/trimline/blue/filled/line,
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner,
+/obj/structure/table,
+/obj/effect/spawner/surgery_tray/full,
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/surgery/theatre)
 "myx" = (
 /obj/machinery/light/directional/west,
 /obj/effect/turf_decal/trimline/blue/filled/line{
@@ -52459,9 +52243,6 @@
 /turf/open/floor/plating,
 /area/station/maintenance/starboard)
 "mzy" = (
-/obj/effect/turf_decal/trimline/blue/filled/line{
-	dir = 9
-	},
 /obj/machinery/iv_drip,
 /obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
 	dir = 1
@@ -52473,7 +52254,12 @@
 	color = "#8ab4cb";
 	dir = 1
 	},
-/turf/open/floor/iron/white/smooth_corner,
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 1
+	},
+/turf/open/floor/iron/white/smooth_edge{
+	dir = 1
+	},
 /area/station/medical/treatment_center)
 "mzS" = (
 /obj/structure/cable,
@@ -52533,23 +52319,6 @@
 /obj/structure/window/fulltile,
 /turf/open/floor/grass,
 /area/station/medical/virology)
-"mAX" = (
-/obj/structure/table/wood,
-/obj/item/clothing/suit/apron/chef{
-	name = "Jim Norton's Quebecois Coffee apron"
-	},
-/obj/item/clothing/head/soft/green{
-	color = "#00a62e";
-	desc = "It's a baseball hat in a tastefull green colour.";
-	name = "Jim Norton's Quebecois Coffee cap"
-	},
-/obj/machinery/button/door{
-	pixel_y = -26;
-	id = "coffee";
-	name = "Business Shutter Control"
-	},
-/turf/open/floor/wood/tile,
-/area/station/hallway/primary/port)
 "mBa" = (
 /obj/effect/spawner/structure/window/reinforced,
 /turf/open/floor/plating,
@@ -52648,14 +52417,15 @@
 /turf/open/floor/stone,
 /area/station/cargo/blacksmith)
 "mDC" = (
-/obj/effect/turf_decal/trimline/blue/filled/line{
-	alpha = 160
+/obj/structure/cable,
+/obj/effect/spawner/structure/window/reinforced,
+/obj/machinery/door/poddoor/shutters/preopen{
+	dir = 1;
+	id = "medsecprivacy";
+	name = "Privacy Shutters"
 	},
-/obj/effect/turf_decal/trimline/blue/filled/mid_joiner,
-/obj/effect/turf_decal/trimline/blue/filled/mid_joiner,
-/obj/effect/landmark/start/paramedic,
-/turf/open/floor/iron/white/smooth_edge,
-/area/station/medical/medbay/central)
+/turf/open/floor/plating,
+/area/station/medical/treatment_center)
 "mDD" = (
 /obj/item/radio/intercom/directional/south,
 /obj/effect/turf_decal/trimline/purple/filled/line{
@@ -52670,14 +52440,20 @@
 	},
 /area/station/hallway/primary/starboard)
 "mDT" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/caution/stand_clear/white,
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 2;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/obj/machinery/airalarm/directional/south,
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/chemistry)
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/medbay/central)
 "mEp" = (
 /obj/structure/sign/warning/vacuum/external/directional/north,
 /obj/effect/landmark/event_spawn,
@@ -52710,12 +52486,7 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/science/robotics/mechbay)
 "mEE" = (
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/turf/open/floor/iron/dark,
+/turf/open/space/basic,
 /area/station/command/heads_quarters/blueshield)
 "mEG" = (
 /obj/effect/mapping_helpers/airlock/cyclelink_helper{
@@ -52735,6 +52506,10 @@
 /obj/item/pen/red,
 /obj/effect/turf_decal/trimline/green/filled/line{
 	dir = 4
+	},
+/obj/item/toy/figure/virologist{
+	pixel_x = 8;
+	pixel_y = 2
 	},
 /turf/open/floor/iron/white/small,
 /area/station/medical/virology)
@@ -53418,14 +53193,13 @@
 	},
 /area/station/science/lab)
 "mQF" = (
-/obj/effect/turf_decal/siding/dark{
-	dir = 1
+/obj/effect/turf_decal/tile/red{
+	dir = 8
 	},
-/obj/machinery/computer/records/security{
-	dir = 1
-	},
+/obj/effect/turf_decal/tile/red,
 /obj/structure/reagent_dispensers/wall/peppertank/directional/south,
-/turf/open/floor/iron/dark/small,
+/obj/structure/table/reinforced,
+/turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "mQN" = (
 /obj/machinery/door/airlock/maintenance{
@@ -53459,13 +53233,38 @@
 	},
 /area/station/science/xenobiology)
 "mQU" = (
-/obj/effect/turf_decal/siding/dark,
-/obj/structure/table/reinforced,
-/obj/item/food/donut/berry{
-	pixel_x = -6;
-	pixel_y = 9
+/obj/machinery/recharger{
+	pixel_y = 4;
+	pixel_x = -3
 	},
-/turf/open/floor/iron/dark/small,
+/obj/machinery/button/door{
+	desc = "A remote control switch for the medbay foyer.";
+	id = "MedbayAft";
+	name = "Side Medbay Doors Control";
+	normaldoorcontrol = 1;
+	pixel_y = -4;
+	req_access = list("medical");
+	pixel_x = -24
+	},
+/obj/machinery/button/door{
+	desc = "A remote control switch for the medbay foyer.";
+	id = "MedbayFoyer";
+	name = "Medbay Doors Control";
+	normaldoorcontrol = 1;
+	pixel_y = 7;
+	req_access = list("medical");
+	pixel_x = -24;
+	skin = "-warning";
+	icon_state = "button-warning"
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 4
+	},
+/obj/structure/table/reinforced,
+/turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "mRj" = (
 /obj/effect/turf_decal/trimline/red/filled/warning{
@@ -53667,7 +53466,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/effect/turf_decal/tile/yellow/full,
 /turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "mWy" = (
 /obj/structure/cable,
 /turf/open/floor/iron,
@@ -53701,25 +53500,7 @@
 /turf/open/floor/iron/smooth,
 /area/station/engineering/supermatter/room)
 "mXg" = (
-/obj/structure/window/reinforced/spawner/directional/east,
-/obj/structure/closet/secure_closet/tac{
-	req_access = list("captain")
-	},
-/obj/item/gun_maintenance_supplies,
-/obj/item/clothing/suit/armor/riot,
-/obj/item/clothing/head/helmet/toggleable/riot{
-	pixel_y = 6
-	},
-/obj/item/ammo_box/magazine/wt550m9,
-/obj/item/screwdriver,
-/obj/item/shield/riot,
-/obj/item/storage/toolbox/ammobox/wt550m9,
-/obj/effect/turf_decal/siding/dark{
-	dir = 4;
-	icon_state = "siding_plain_end"
-	},
-/obj/item/mod/module/pepper_shoulders,
-/turf/open/floor/engine,
+/turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "mXk" = (
 /obj/structure/table/glass,
@@ -53992,7 +53773,7 @@
 /obj/machinery/airalarm/directional/south,
 /obj/machinery/computer/security/telescreen/entertainment/directional/east,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "ncD" = (
 /obj/machinery/modular_computer/preset/cargochat/science{
 	dir = 1
@@ -54180,33 +53961,19 @@
 /turf/open/floor/wood,
 /area/station/service/library)
 "nfH" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 4;
-	alpha = 120
+/obj/effect/spawner/structure/window/reinforced,
+/obj/structure/cable,
+/obj/machinery/door/poddoor/shutters/preopen{
+	dir = 8;
+	id = "medsecprivacy";
+	name = "Privacy Shutters"
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 4;
-	alpha = 120
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 4
-	},
-/area/station/medical/chemistry)
+/turf/open/floor/plating,
+/area/station/medical/surgery/theatre)
 "nfO" = (
 /obj/machinery/air_sensor/engine_chamber,
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/engine)
-"nfT" = (
-/obj/structure/closet/crate/wooden/blacksmith,
-/obj/machinery/airalarm/directional/south,
-/obj/machinery/button/door/directional/west{
-	name = "Blacksmith's Workshop Shutter Control";
-	id = "blacksmithworkshop";
-	req_access = list("blacksmith")
-	},
-/obj/effect/turf_decal/tile/brown/diagonal_centre,
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/cargo/blacksmith)
 "nfU" = (
 /obj/machinery/airalarm/directional/west,
 /turf/open/floor/iron/dark,
@@ -54559,7 +54326,7 @@
 	},
 /obj/effect/mapping_helpers/airlock/access/any/medical/pharmacy,
 /turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "nlQ" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -54866,7 +54633,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/structure/cable,
+/obj/structure/chair{
+	dir = 8
+	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/hallway/primary/central)
 "nsq" = (
@@ -55036,7 +54805,6 @@
 /turf/closed/wall/r_wall,
 /area/station/engineering/circuit_workshop)
 "nvX" = (
-/mob/living/basic/bot/secbot/beepsky/armsky,
 /obj/effect/landmark/event_spawn,
 /obj/effect/turf_decal/stripes/line,
 /turf/open/floor/iron/dark,
@@ -55092,14 +54860,9 @@
 /turf/open/floor/iron/dark,
 /area/station/security/execution/transfer)
 "nxi" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
-	dir = 4
-	},
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "nxx" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -55229,20 +54992,9 @@
 /turf/open/floor/iron/dark,
 /area/station/security/execution/transfer)
 "nzH" = (
-/obj/machinery/door/airlock/corporate{
-	name = "Representative's Quarters";
-	id_tag = "repdo"
-	},
-/obj/effect/turf_decal/siding/wood,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
-	dir = 4
-	},
-/obj/effect/mapping_helpers/airlock/access/any/cent_com/rep_door,
-/turf/open/floor/carpet/royalblack,
-/area/station/command/heads_quarters/nt_rep)
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "nzI" = (
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 1
@@ -55311,7 +55063,6 @@
 /obj/machinery/firealarm/directional/north,
 /obj/machinery/light/directional/north,
 /obj/item/stack/medical/mesh,
-/obj/item/stack/medical/wrap/gauze,
 /obj/item/stack/medical/suture,
 /obj/effect/turf_decal/tile/blue/full,
 /turf/open/floor/iron/dark/smooth_large,
@@ -55352,6 +55103,37 @@
 /obj/structure/reagent_dispensers/water_cooler,
 /turf/open/floor/iron/dark,
 /area/station/command/heads_quarters/nt_rep)
+"nCS" = (
+/obj/structure/table/reinforced,
+/obj/machinery/door/poddoor/shutters/preopen{
+	id = "pharmacy_shutters3";
+	name = "Pharmacy Shutters";
+	dir = 8
+	},
+/obj/structure/desk_bell/speed_demon{
+	pixel_x = 6;
+	pixel_y = 9
+	},
+/obj/machinery/door/window/right/directional/east{
+	name = "Pharmacy Desk";
+	req_access = list("pharmacy")
+	},
+/obj/machinery/door/window/left/directional/west{
+	name = "Pharmacy Desk"
+	},
+/obj/item/paper_bin{
+	pixel_x = -7;
+	pixel_y = 2
+	},
+/obj/item/pen{
+	pixel_x = -6;
+	pixel_y = 0
+	},
+/obj/machinery/door/firedoor/border_only{
+	dir = 8
+	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/station/medical/pharmacy)
 "nCT" = (
 /obj/effect/turf_decal/stripes/line,
 /obj/machinery/atmospherics/components/binary/pump/layer4{
@@ -55490,16 +55272,7 @@
 /turf/open/floor/iron,
 /area/station/science/ordnance/storage)
 "nFa" = (
-/obj/structure/closet/secure_closet/blueshield,
-/obj/item/taperecorder{
-	name = "Captain's Log"
-	},
-/obj/item/clothing/gloves/tackler/combat/insulated/blueshield,
-/obj/item/dog_bone,
-/obj/structure/reagent_dispensers/wall/peppertank/directional/north,
-/obj/item/storage/medkit/combat_surgeon/stocked,
-/obj/item/storage/medkit/regular,
-/obj/item/storage/medkit/tactical/blueshield,
+/obj/effect/mapping_helpers/broken_floor,
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "nFn" = (
@@ -55928,20 +55701,6 @@
 "nMz" = (
 /turf/closed/wall,
 /area/station/hallway/primary/port)
-"nNp" = (
-/obj/structure/bed/dogbed{
-	name = "Walter's Dogbed"
-	},
-/mob/living/basic/pet/dog/dobermann/walter{
-	gender = "male"
-	},
-/obj/item/toy/figure/syndie{
-	pixel_x = 9;
-	pixel_y = -2;
-	name = "\improper chewed up Redsuit action figure"
-	},
-/turf/open/floor/carpet/blue,
-/area/station/command/heads_quarters/blueshield)
 "nNy" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 5
@@ -56155,7 +55914,7 @@
 	pixel_y = 24
 	},
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "nQO" = (
 /obj/structure/bookcase/random/reference,
 /obj/effect/turf_decal/siding/wood{
@@ -56255,9 +56014,22 @@
 /turf/open/floor/iron/large,
 /area/station/cargo/office)
 "nTs" = (
-/mob/living/basic/bot/secbot/grievous/toy,
-/turf/open/floor/plating,
-/area/station/ai/satellite/maintenance)
+/obj/machinery/requests_console{
+	department = "Medbay";
+	name = "Medbay RC";
+	pixel_x = -30
+	},
+/obj/machinery/light/directional/west,
+/obj/effect/turf_decal/tile/blue/full,
+/obj/effect/mapping_helpers/requests_console/assistance,
+/obj/effect/turf_decal/siding/blue{
+	color = "#8ab4cb";
+	dir = 10
+	},
+/obj/structure/table/glass,
+/obj/item/book/manual/wiki/medicine,
+/turf/open/floor/iron/white/smooth_large,
+/area/station/medical/treatment_center)
 "nTA" = (
 /obj/item/radio/intercom/directional/north,
 /turf/open/floor/iron/dark/textured_large,
@@ -56409,22 +56181,18 @@
 /turf/open/floor/plating,
 /area/station/maintenance/starboard/fore)
 "nXi" = (
-/obj/effect/landmark/navigate_destination,
-/obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/door/airlock/corporate{
-	name = "Representative's Office"
-	},
-/obj/machinery/door/poddoor/shutters/preopen{
-	id = "reps";
-	name = "Privacy Shutters"
-	},
 /obj/structure/cable,
-/obj/effect/mapping_helpers/airlock/access/any/cent_com/rep_door,
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/command/heads_quarters/nt_rep)
+/obj/structure/table/reinforced,
+/obj/machinery/door/poddoor/shutters{
+	id = "commissaryshutter2";
+	name = "Vacant Commissary Shutter"
+	},
+/obj/machinery/newscaster/directional/south,
+/turf/open/floor/plating,
+/area/station/commons/vacant_room/commissary)
 "nXu" = (
 /obj/structure/cable,
 /obj/machinery/airalarm/directional/east,
@@ -56557,8 +56325,6 @@
 "nZJ" = (
 /obj/structure/filingcabinet,
 /obj/item/reagent_containers/cup/glass/bottle/whiskey,
-/obj/item/toy/figure/qm,
-/obj/item/folder/yellow,
 /obj/item/reagent_containers/cup/glass/drinkingglass/shotglass,
 /obj/item/reagent_containers/cup/glass/drinkingglass/shotglass{
 	pixel_x = 8;
@@ -56587,11 +56353,6 @@
 	dir = 1
 	},
 /area/station/security/brig)
-"oac" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/effect/spawner/random/food_or_drink/keg,
-/turf/open/floor/wood,
-/area/station/maintenance/abandon_cafeteria)
 "oag" = (
 /obj/effect/landmark/start/hangover,
 /turf/open/floor/iron/dark,
@@ -56783,7 +56544,7 @@
 	dir = 4
 	},
 /turf/open/floor/iron/freezer,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "ofc" = (
 /obj/structure/sink/directional/west,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -56806,9 +56567,7 @@
 	alpha = 120;
 	dir = 8
 	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 8
-	},
+/turf/open/floor/iron/white,
 /area/station/medical/medbay/central)
 "ofK" = (
 /obj/effect/decal/cleanable/dirt,
@@ -56992,18 +56751,28 @@
 /turf/open/floor/iron/white,
 /area/station/security/medical)
 "okA" = (
-/obj/effect/spawner/structure/window/reinforced,
-/obj/structure/cable,
-/obj/machinery/door/poddoor/shutters/preopen{
-	dir = 8;
+/obj/structure/table/reinforced,
+/obj/machinery/button/door/directional/north{
 	id = "medsecprivacy";
-	name = "Privacy Shutters"
+	name = "Privacy Shutters Control";
+	req_access = list("security");
+	pixel_x = -4;
+	pixel_y = -4
 	},
-/obj/machinery/door/poddoor/preopen{
-	id = "chemistry_shutters2";
-	name = "Chemistry Shutter"
+/obj/machinery/button/door/directional/north{
+	id = "medsecprivacy";
+	name = "Privacy Shutters Control";
+	req_access = list("security");
+	pixel_x = -4;
+	pixel_y = -4
 	},
-/turf/open/floor/plating,
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/neutral/opposingcorners{
+	dir = 1
+	},
+/turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "okP" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/siphon/monitored/plasma_output{
@@ -57203,16 +56972,17 @@
 /turf/open/floor/iron,
 /area/station/common/cryopods)
 "ooT" = (
-/obj/effect/turf_decal/siding/blue{
-	color = "#8ab4cb";
-	dir = 9
+/obj/structure/table/wood,
+/obj/item/clothing/suit/apron/chef{
+	name = "Jim Norton's Quebecois Coffee apron"
 	},
-/obj/effect/turf_decal/trimline/blue/filled/warning{
-	alpha = 160;
-	dir = 9
+/obj/item/clothing/head/soft/green{
+	color = "#00a62e";
+	desc = "It's a baseball hat in a tastefull green colour.";
+	name = "Jim Norton's Quebecois Coffee cap"
 	},
-/turf/open/floor/iron/white/smooth_corner,
-/area/station/medical/treatment_center)
+/turf/open/floor/wood/tile,
+/area/station/hallway/primary/port)
 "ooW" = (
 /obj/effect/mapping_helpers/airlock/cyclelink_helper,
 /obj/effect/mapping_helpers/airlock/access/any/engineering/maintenance,
@@ -57376,8 +57146,8 @@
 	},
 /area/station/commons/fitness)
 "orS" = (
-/obj/effect/turf_decal/bot_white{
-	color = "#00ff00"
+/obj/structure/chair{
+	dir = 8
 	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/hallway/primary/central)
@@ -57511,21 +57281,6 @@
 	dir = 4
 	},
 /area/station/hallway/primary/central)
-"ouv" = (
-/obj/structure/filingcabinet/security{
-	pixel_x = -10;
-	name = "security records filing cabinet"
-	},
-/obj/structure/filingcabinet/employment{
-	name = "employment forms filing cabinet"
-	},
-/obj/structure/filingcabinet/medical{
-	pixel_x = 10;
-	name = "medical records filing cabinet"
-	},
-/obj/effect/turf_decal/siding/dark,
-/turf/open/floor/carpet/green,
-/area/station/command/heads_quarters/nt_rep)
 "ouy" = (
 /obj/machinery/door/morgue{
 	name = "Confession Booth (Chaplain)";
@@ -57638,8 +57393,9 @@
 /obj/effect/turf_decal/tile/yellow{
 	dir = 8
 	},
+/obj/effect/landmark/start/chemist,
 /turf/open/floor/iron/dark,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "owR" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
 /obj/effect/turf_decal/trimline/red/filled/line{
@@ -58006,10 +57762,11 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 8
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/warning{
-	alpha = 120;
-	dir = 1
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 1;
+	alpha = 120
 	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner,
 /turf/open/floor/iron/white/smooth_edge{
 	dir = 1
 	},
@@ -58263,11 +58020,8 @@
 	},
 /area/station/hallway/primary/central)
 "oHm" = (
-/obj/effect/turf_decal/siding/dark{
-	dir = 4
-	},
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "oHB" = (
 /obj/effect/spawner/random/burgerstation/loot/odd_safe,
 /turf/open/floor/plating,
@@ -58552,7 +58306,10 @@
 /area/station/science/ordnance/freezerchamber)
 "oNx" = (
 /obj/structure/table/reinforced/rglass,
-/obj/machinery/fax/heads/rd,
+/obj/machinery/fax{
+	fax_name = "Research Director's Office";
+	name = "Research Director's Fax Machine"
+	},
 /obj/effect/turf_decal/siding/purple{
 	dir = 8
 	},
@@ -58600,13 +58357,20 @@
 /turf/open/floor/plating,
 /area/station/maintenance/starboard/aft)
 "oOE" = (
-/obj/structure/flora/grass/jungle,
-/obj/structure/window/fulltile,
-/obj/machinery/door/poddoor/preopen{
-	id = "chemistry_shutters2";
-	name = "Chemistry Shutter"
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 10
 	},
-/turf/open/floor/grass,
+/obj/effect/turf_decal/siding/blue{
+	color = "#8ab4cb";
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner,
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 8
+	},
+/turf/open/floor/iron/white/smooth_corner{
+	dir = 4
+	},
 /area/station/medical/treatment_center)
 "oOF" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -58859,11 +58623,19 @@
 /turf/open/floor/iron,
 /area/station/commons/storage/tools)
 "oSN" = (
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 5
+	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
 	dir = 4
 	},
-/turf/open/floor/iron/white,
-/area/station/medical/chemistry)
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 1
+	},
+/turf/open/floor/iron/white/smooth_corner{
+	dir = 8
+	},
+/area/station/medical/surgery/theatre)
 "oTb" = (
 /obj/machinery/camera/directional/north{
 	c_tag = "Tech Storage"
@@ -59128,8 +58900,8 @@
 /obj/structure/disposalpipe/junction{
 	dir = 8
 	},
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "oXU" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -59557,7 +59329,7 @@
 /obj/effect/turf_decal/stripes/white/line{
 	dir = 1
 	},
-/obj/effect/turf_decal/weather/snow,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/dark/smooth_edge{
 	dir = 1
 	},
@@ -59579,7 +59351,6 @@
 /obj/structure/chair/office/light{
 	dir = 8
 	},
-/obj/effect/landmark/start/paramedic,
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
 /obj/effect/turf_decal/tile/blue/fourcorners,
 /turf/open/floor/iron/white,
@@ -59663,7 +59434,6 @@
 /obj/effect/turf_decal/tile/dark{
 	dir = 1
 	},
-/obj/effect/landmark/start/telecomms_specialist,
 /turf/open/floor/iron/smooth,
 /area/station/engineering/break_room)
 "pjU" = (
@@ -60121,15 +59891,12 @@
 	},
 /area/station/hallway/secondary/entry)
 "psY" = (
-/obj/effect/turf_decal/tile/yellow,
-/obj/effect/turf_decal/tile/blue{
-	dir = 4
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 8
 	},
-/obj/effect/turf_decal/tile/yellow{
-	dir = 1
-	},
-/turf/open/floor/iron/white,
-/area/station/medical/chemistry)
+/obj/structure/extinguisher_cabinet/directional/north,
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "pta" = (
 /obj/machinery/light_switch{
 	pixel_y = -23
@@ -60497,7 +60264,7 @@
 "pAR" = (
 /obj/machinery/chem_master,
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "pBk" = (
 /obj/machinery/netpod,
 /obj/effect/turf_decal/stripes/line,
@@ -60544,7 +60311,6 @@
 /obj/effect/turf_decal/tile/purple/opposingcorners{
 	dir = 4
 	},
-/obj/structure/closet/secure_closet/barber,
 /obj/effect/turf_decal/bot,
 /obj/machinery/digital_clock/directional/north,
 /turf/open/floor/iron/dark,
@@ -60609,7 +60375,7 @@
 	name = "Private Restroom"
 	},
 /turf/open/floor/iron/white/smooth_large,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "pDV" = (
 /obj/machinery/pdapainter/security,
 /obj/machinery/keycard_auth/wall_mounted/directional/east,
@@ -60644,9 +60410,6 @@
 /turf/open/floor/iron/dark/small,
 /area/station/security/evidence)
 "pEd" = (
-/obj/effect/turf_decal/trimline/blue/filled/line{
-	dir = 10
-	},
 /obj/machinery/iv_drip,
 /obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
 	dir = 8
@@ -60655,9 +60418,8 @@
 /obj/effect/turf_decal/siding/blue{
 	color = "#8ab4cb"
 	},
-/turf/open/floor/iron/white/smooth_corner{
-	dir = 4
-	},
+/obj/effect/turf_decal/trimline/blue/filled/line,
+/turf/open/floor/iron/white/smooth_edge,
 /area/station/medical/treatment_center)
 "pEi" = (
 /obj/machinery/light/directional/north,
@@ -60678,7 +60440,6 @@
 	},
 /area/station/security/office)
 "pEH" = (
-/obj/structure/closet/secure_closet/armory_kiboko,
 /obj/effect/turf_decal/delivery/red,
 /turf/open/floor/iron/smooth,
 /area/station/security/armory)
@@ -60736,10 +60497,6 @@
 "pHb" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 8
-	},
-/obj/effect/turf_decal/trimline/purple/punch{
-	dir = 1;
-	alpha = 160
 	},
 /turf/open/floor/iron/white/smooth_edge{
 	dir = 1
@@ -60853,17 +60610,14 @@
 /turf/open/floor/carpet/donk,
 /area/station/commons/dorms)
 "pIc" = (
-/obj/machinery/light/directional/west,
-/obj/structure/filingcabinet{
-	pixel_x = -10
+/obj/machinery/firealarm/directional/west,
+/obj/effect/turf_decal/tile/red{
+	dir = 8
 	},
-/obj/structure/grandfatherclock{
-	pixel_x = 7
-	},
-/obj/item/cigarette/cigar/cohiba,
-/obj/item/reagent_containers/cup/glass/bottle/whiskey,
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/obj/effect/turf_decal/tile/neutral/opposingcorners,
+/obj/machinery/light/directional/south,
+/turf/open/floor/iron/dark,
+/area/station/security/checkpoint/medical)
 "pIe" = (
 /turf/open/floor/iron/dark/side{
 	dir = 4
@@ -60933,7 +60687,7 @@
 /turf/open/floor/iron/dark/smooth_corner{
 	dir = 1
 	},
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "pJv" = (
 /obj/machinery/incident_display/disease/directional/south,
 /obj/effect/turf_decal/trimline/blue/filled/line,
@@ -60963,9 +60717,14 @@
 /obj/machinery/door/airlock/maintenance{
 	name = "Chemistry Maintenance"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/chemistry,
 /obj/effect/mapping_helpers/broken_floor,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/surgery,
 /turf/open/floor/plating,
 /area/station/maintenance/department/medical/central)
 "pJL" = (
@@ -61077,20 +60836,6 @@
 	},
 /turf/open/floor/iron/dark,
 /area/station/hallway/primary/fore)
-"pLA" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/landmark/navigate_destination,
-/obj/effect/turf_decal/siding/wood,
-/obj/machinery/door/airlock/corporate{
-	name = "Blueshield's Quarters"
-	},
-/obj/effect/mapping_helpers/airlock/access/any/cent_com/rep_or_captain,
-/turf/open/floor/iron/dark/textured,
-/area/station/command/heads_quarters/blueshield)
 "pLL" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /obj/machinery/light/directional/west,
@@ -61100,6 +60845,24 @@
 /obj/structure/extinguisher_cabinet/directional/west,
 /turf/open/floor/iron/dark,
 /area/station/security/office)
+"pLW" = (
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 6;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 4;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/obj/item/kirbyplants/random,
+/turf/open/floor/iron/white/smooth_corner{
+	dir = 1
+	},
+/area/station/medical/chemistry)
 "pMj" = (
 /obj/structure/marker_beacon/olive,
 /obj/structure/lattice/catwalk,
@@ -61144,18 +60907,6 @@
 	},
 /turf/open/floor/plating,
 /area/station/maintenance/aft)
-"pNh" = (
-/obj/machinery/computer/station_goal,
-/obj/effect/turf_decal/bot,
-/obj/effect/turf_decal/siding/dark{
-	dir = 1
-	},
-/obj/item/toy/crayon/white{
-	pixel_x = 10;
-	pixel_y = 24
-	},
-/turf/open/floor/carpet/green,
-/area/station/command/heads_quarters/nt_rep)
 "pNW" = (
 /obj/machinery/hydroponics/constructable,
 /obj/machinery/door/window/right/directional/east,
@@ -61251,17 +61002,12 @@
 /turf/open/floor/carpet,
 /area/station/command/heads_quarters/rd)
 "pPI" = (
-/obj/effect/turf_decal/tile/yellow{
-	dir = 8
-	},
-/obj/effect/turf_decal/tile/blue{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/yellow{
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 4
 	},
+/obj/machinery/computer/operating,
 /turf/open/floor/iron/white,
-/area/station/medical/chemistry)
+/area/station/medical/surgery/theatre)
 "pQd" = (
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 1
@@ -61763,30 +61509,6 @@
 /obj/effect/turf_decal/stripes/red/line,
 /turf/open/floor/engine,
 /area/station/science/explab)
-"qbE" = (
-/obj/machinery/door/poddoor/preopen{
-	id = "chemistry_shutters2";
-	name = "Chemistry Shutter"
-	},
-/obj/effect/spawner/structure/window/reinforced,
-/turf/open/floor/plating,
-/area/station/medical/chemistry)
-"qcs" = (
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 4;
-	alpha = 120
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 10
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 4;
-	alpha = 120
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 4
-	},
-/area/station/medical/chemistry)
 "qct" = (
 /obj/machinery/camera/directional/south{
 	c_tag = "Starboard Primary Hallway 3"
@@ -62154,27 +61876,7 @@
 	},
 /turf/open/floor/iron/shuttle/exploration/hazard,
 /area/station/hallway/secondary/entry)
-"qjk" = (
-/obj/structure/table/wood/fancy/green,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/obj/item/reagent_containers/cup/glass/mug/nanotrasen{
-	pixel_x = 5;
-	pixel_y = 5
-	},
-/obj/item/clothing/glasses/regular/kim,
-/obj/structure/cable,
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
 "qjl" = (
-/obj/effect/turf_decal/trimline/purple/punch{
-	dir = 8;
-	alpha = 160
-	},
 /turf/open/floor/iron/white/smooth_edge{
 	dir = 8
 	},
@@ -62409,7 +62111,7 @@
 /obj/structure/disposalpipe/segment,
 /obj/effect/turf_decal/stripes,
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "qnX" = (
 /obj/structure/chair/sofa/corp/corner{
 	dir = 4
@@ -62666,11 +62368,6 @@
 	name = "Pharmacy Shutters";
 	dir = 4
 	},
-/obj/item/toy/figure/chemist{
-	pixel_x = 10;
-	pixel_y = -16;
-	name = "\improper Badass Chemist action figure"
-	},
 /obj/machinery/door/window/right/directional/west{
 	req_access = list("pharmacy");
 	name = "Pharmacy Desk"
@@ -62686,7 +62383,7 @@
 	dir = 4
 	},
 /turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "qrM" = (
 /obj/effect/turf_decal/box/white{
 	color = "#EFB341"
@@ -62882,6 +62579,16 @@
 "qwZ" = (
 /turf/closed/wall,
 /area/station/commons/fitness/recreation)
+"qxg" = (
+/obj/structure/disposalpipe/segment{
+	dir = 9
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/structure/table/optable,
+/turf/open/floor/iron/white,
+/area/station/medical/surgery/theatre)
 "qxq" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -63309,10 +63016,6 @@
 /area/station/maintenance/port/aft)
 "qHw" = (
 /obj/machinery/light/directional/east,
-/obj/item/stack/medical/wrap/gauze{
-	pixel_x = -2;
-	pixel_y = 8
-	},
 /obj/item/stack/medical/mesh{
 	pixel_x = 6;
 	pixel_y = 5
@@ -63591,6 +63294,15 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply,
 /turf/open/floor/plating,
 /area/station/maintenance/port)
+"qMp" = (
+/obj/structure/disposalpipe/segment,
+/obj/effect/turf_decal/trimline/blue/filled/warning{
+	dir = 1
+	},
+/turf/open/floor/iron/white/smooth_edge{
+	dir = 1
+	},
+/area/station/medical/surgery/theatre)
 "qMv" = (
 /obj/machinery/camera/directional/north,
 /obj/item/radio/intercom/directional/north,
@@ -63607,17 +63319,14 @@
 	},
 /area/station/hallway/primary/port)
 "qMM" = (
-/obj/effect/turf_decal/trimline/yellow/filled/warning{
-	alpha = 120;
-	dir = 4
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/machinery/door/airlock/security{
+	name = "Medbay Security Post"
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 10
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 4
-	},
-/area/station/medical/chemistry)
+/obj/structure/cable,
+/obj/machinery/door/firedoor,
+/turf/open/floor/plating,
+/area/station/medical/surgery/theatre)
 "qMS" = (
 /obj/effect/landmark/start/hangover,
 /obj/structure/closet/wardrobe/black,
@@ -63774,16 +63483,14 @@
 	},
 /area/station/hallway/secondary/entry)
 "qPQ" = (
-/obj/structure/sign/departments/chemistry/directional/south,
-/obj/effect/turf_decal/trimline/yellow/filled/warning{
-	alpha = 120;
-	dir = 10
-	},
 /obj/structure/disposalpipe/segment{
-	dir = 9
-	},
-/turf/open/floor/iron/white/smooth_corner{
 	dir = 4
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/warning{
+	dir = 8
+	},
+/turf/open/floor/iron/white/smooth_edge{
+	dir = 8
 	},
 /area/station/medical/medbay/central)
 "qPT" = (
@@ -63799,23 +63506,14 @@
 /turf/open/floor/iron/large,
 /area/station/hallway/primary/central)
 "qPX" = (
-/obj/structure/table/wood/fancy/green,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 4
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/item/clipboard{
-	pixel_y = 6
-	},
-/obj/item/flashlight/lamp{
-	pixel_y = 11;
-	pixel_x = -4
-	},
-/obj/structure/cable,
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "qQo" = (
 /obj/structure/table/wood,
 /obj/item/gavelblock,
@@ -64106,6 +63804,16 @@
 	},
 /turf/open/floor/iron/dark,
 /area/station/ai/satellite/chamber)
+"qUc" = (
+/obj/effect/turf_decal/trimline/blue/filled/line,
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner,
+/obj/machinery/camera/directional/south{
+	c_tag = "Chemistry Lab South";
+	network = list("ss13","medbay");
+	pixel_x = 22
+	},
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/surgery/theatre)
 "qUg" = (
 /obj/effect/turf_decal/siding/purple{
 	dir = 4
@@ -64328,12 +64036,6 @@
 /obj/machinery/light/directional/north,
 /obj/effect/turf_decal/delivery/red,
 /obj/structure/rack/gunrack,
-/obj/item/storage/belt/sheath/sabre/cargo{
-	pixel_x = 2
-	},
-/obj/item/storage/belt/sheath/sabre/cargo{
-	pixel_x = -6
-	},
 /turf/open/floor/iron/smooth,
 /area/station/security/armory)
 "qXk" = (
@@ -64526,6 +64228,10 @@
 /turf/open/floor/iron/edge,
 /area/station/hallway/secondary/entry)
 "rbC" = (
+/obj/structure/cable,
+/obj/structure/chair{
+	dir = 8
+	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/hallway/primary/central)
 "rbD" = (
@@ -64565,10 +64271,10 @@
 /turf/open/floor/plating,
 /area/station/maintenance/port)
 "rbV" = (
-/obj/machinery/ammo_workbench,
-/obj/effect/turf_decal/delivery/red,
-/obj/machinery/light/small/blacklight/directional/west,
-/turf/open/floor/iron/dark/textured,
+/obj/effect/decal/cleanable/blood/gibs/old,
+/obj/structure/sign/warning/vacuum/directional/west,
+/obj/machinery/light/small/directional/west,
+/turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "rcd" = (
 /obj/structure/rack,
@@ -64765,13 +64471,10 @@
 /turf/open/floor/iron/white,
 /area/station/medical/treatment_center)
 "rgF" = (
-/obj/effect/landmark/start/bouncer,
-/obj/structure/chair/stool/bar/directional/east,
-/obj/effect/turf_decal/siding/wood{
-	dir = 4
-	},
-/turf/open/floor/stone,
-/area/station/service/bar)
+/obj/effect/turf_decal/bot_white,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/iron/dark/smooth_large,
+/area/station/command/gateway)
 "rgN" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -64824,9 +64527,7 @@
 	dir = 9
 	},
 /obj/machinery/firealarm/directional/north,
-/obj/structure/disposalpipe/segment{
-	dir = 6
-	},
+/obj/machinery/light/directional/north,
 /turf/open/floor/iron/white/smooth_corner,
 /area/station/medical/medbay/central)
 "rhl" = (
@@ -64837,6 +64538,10 @@
 /obj/structure/filingcabinet,
 /obj/structure/cable,
 /obj/machinery/light/directional/south,
+/obj/item/toy/figure/psychologist{
+	pixel_y = 16;
+	pixel_x = -1
+	},
 /turf/open/floor/iron/white,
 /area/station/medical/psychology)
 "rhn" = (
@@ -64847,7 +64552,7 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "rhx" = (
 /obj/machinery/space_heater,
 /turf/open/floor/plating,
@@ -64919,14 +64624,9 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/security/office)
 "riu" = (
-/obj/structure/cable,
-/obj/machinery/power/apc/auto_name/directional/west,
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/obj/effect/turf_decal/siding/wood{
-	dir = 10
-	},
-/obj/structure/reagent_dispensers/water_cooler,
-/turf/open/floor/iron/dark,
+/obj/structure/flora/tree/palm,
+/obj/item/aquarium_prop/rocks,
+/turf/open/misc/beach/sand,
 /area/station/command/heads_quarters/blueshield)
 "riN" = (
 /obj/structure/flora/bush/sunny,
@@ -65059,6 +64759,23 @@
 /obj/structure/closet/crate/bin,
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
+"rlN" = (
+/obj/machinery/camera/directional/south{
+	c_tag = "Chemistry Lab South";
+	network = list("ss13","medbay");
+	pixel_x = 22
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 2;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/obj/structure/extinguisher_cabinet/directional/south,
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/chemistry)
 "rlW" = (
 /obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /obj/machinery/door/airlock/external{
@@ -65309,7 +65026,7 @@
 	},
 /obj/machinery/door/firedoor/border_only,
 /turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "rrS" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/light/small/dim/directional/east,
@@ -65388,15 +65105,14 @@
 /turf/open/floor/iron,
 /area/station/security/prison)
 "ruy" = (
+/obj/machinery/door/firedoor,
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
 /obj/effect/turf_decal/stripes/line{
 	dir = 4
 	},
-/obj/machinery/door/firedoor,
-/obj/effect/turf_decal/tile/yellow/full,
-/turf/open/floor/iron/dark/smooth_large,
+/turf/open/floor/iron/white,
 /area/station/medical/medbay/central)
 "ruz" = (
 /obj/machinery/shower/directional/east,
@@ -65558,6 +65274,24 @@
 	},
 /turf/closed/wall/r_wall,
 /area/station/maintenance/starboard/aft)
+"ryQ" = (
+/obj/structure/table/glass,
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	alpha = 120
+	},
+/obj/item/storage/box/beakers{
+	pixel_x = 2;
+	pixel_y = 2
+	},
+/obj/item/reagent_containers/cup/beaker/large,
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/obj/effect/turf_decal/stripes/line,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/dark/smooth_edge,
+/area/station/medical/chemistry)
 "rzd" = (
 /obj/effect/turf_decal/trimline/blue/filled/line{
 	alpha = 160;
@@ -65723,24 +65457,17 @@
 /turf/open/floor/iron/smooth,
 /area/station/engineering/supermatter/room)
 "rBC" = (
-/obj/effect/turf_decal/siding/dark/end{
-	dir = 8
+/obj/machinery/light_switch/directional/north{
+	pixel_y = 40;
+	pixel_x = -5
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+/obj/effect/turf_decal/tile/red{
 	dir = 1
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner,
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+/obj/effect/turf_decal/tile/red{
 	dir = 8
 	},
-/obj/machinery/door/airlock/security{
-	name = "Medbay Security Post"
-	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 10
-	},
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "rBN" = (
@@ -66016,10 +65743,8 @@
 /turf/open/floor/iron/grimy,
 /area/station/security/detectives_office)
 "rID" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/obj/effect/turf_decal/siding/wood,
-/turf/open/floor/iron/dark,
+/obj/item/toy/beach_ball,
+/turf/open/misc/beach/sand,
 /area/station/command/heads_quarters/blueshield)
 "rIM" = (
 /obj/machinery/light/directional/south,
@@ -66086,6 +65811,7 @@
 	},
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/greenglow,
 /turf/open/floor/iron/textured_large,
 /area/station/command/gateway)
 "rKe" = (
@@ -66225,7 +65951,6 @@
 	},
 /obj/machinery/light/directional/west,
 /obj/machinery/firealarm/directional/west,
-/obj/structure/closet/secure_closet/paramedic,
 /obj/item/surgicaldrill,
 /obj/item/clothing/under/plasmaman/paramedic,
 /obj/item/clothing/head/helmet/space/plasmaman/paramedic,
@@ -66342,7 +66067,6 @@
 /obj/effect/turf_decal/trimline/blue/filled/warning{
 	dir = 9
 	},
-/obj/machinery/wall_healer/directional/west,
 /turf/open/floor/iron/white/smooth_corner,
 /area/station/medical/medbay/central)
 "rNe" = (
@@ -66417,22 +66141,6 @@
 	},
 /turf/open/floor/iron/white,
 /area/station/medical/treatment_center)
-"rPH" = (
-/obj/effect/turf_decal/trimline/blue/filled/line{
-	dir = 9
-	},
-/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
-	dir = 1
-	},
-/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/blue{
-	color = "#8ab4cb";
-	dir = 8
-	},
-/turf/open/floor/iron/white/smooth_corner,
-/area/station/medical/treatment_center)
 "rPQ" = (
 /obj/effect/turf_decal/trimline/red/filled/warning{
 	dir = 1
@@ -66455,13 +66163,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/closed/wall,
 /area/station/maintenance/port)
-"rQe" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 1;
-	alpha = 120
-	},
-/turf/open/floor/iron/white,
-/area/station/medical/chemistry)
 "rQf" = (
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 1
@@ -66499,29 +66200,14 @@
 /turf/open/floor/iron,
 /area/station/hallway/secondary/exit)
 "rQw" = (
-/obj/effect/turf_decal/siding/dark,
-/obj/machinery/button/door{
-	desc = "A remote control switch for the medbay foyer.";
-	id = "MedbayFoyer";
-	name = "Medbay Doors Control";
-	normaldoorcontrol = 1;
-	pixel_y = 7;
-	req_access = list("medical");
-	pixel_x = -24;
-	skin = "-warning";
-	icon_state = "button-warning"
+/obj/effect/turf_decal/tile/red{
+	dir = 4
 	},
-/obj/machinery/button/door{
-	desc = "A remote control switch for the medbay foyer.";
-	id = "MedbayAft";
-	name = "Side Medbay Doors Control";
-	normaldoorcontrol = 1;
-	pixel_y = -3;
-	req_access = list("medical");
-	pixel_x = -24
+/obj/effect/turf_decal/tile/red{
+	dir = 1
 	},
-/obj/structure/table/reinforced,
-/turf/open/floor/iron/dark/small,
+/obj/machinery/computer/records/security,
+/turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "rQR" = (
 /turf/closed/wall,
@@ -66692,6 +66378,17 @@
 /obj/structure/reagent_dispensers/water_cooler,
 /turf/open/floor/iron/dark/textured_large,
 /area/station/hallway/primary/central)
+"rTJ" = (
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 1
+	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 1
+	},
+/turf/open/floor/iron/white/smooth_edge{
+	dir = 1
+	},
+/area/station/medical/surgery/theatre)
 "rTM" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
 /obj/structure/extinguisher_cabinet/directional/north,
@@ -67127,7 +66824,12 @@
 	dir = 1
 	},
 /obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
+	},
 /turf/open/floor/plating,
 /area/station/maintenance/department/medical/central)
 "sdH" = (
@@ -67531,7 +67233,7 @@
 "slW" = (
 /obj/effect/landmark/start/medical_doctor,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "smk" = (
 /obj/structure/cable,
 /turf/open/floor/plating/airless,
@@ -67641,15 +67343,6 @@
 	dir = 8
 	},
 /area/station/hallway/secondary/exit)
-"snW" = (
-/obj/effect/spawner/structure/window/reinforced,
-/obj/structure/cable,
-/obj/machinery/door/poddoor/shutters/preopen{
-	id = "reps";
-	name = "Privacy Shutters"
-	},
-/turf/open/floor/plating,
-/area/station/command/heads_quarters/nt_rep)
 "snY" = (
 /obj/machinery/light/directional/south,
 /obj/item/storage/box/chemimp{
@@ -67679,7 +67372,6 @@
 /obj/effect/turf_decal/siding/wideplating_new/dark/end{
 	dir = 8
 	},
-/obj/machinery/wall_healer/directional/west,
 /turf/open/floor/iron/textured_large,
 /area/station/command/gateway)
 "soe" = (
@@ -67757,10 +67449,15 @@
 	},
 /area/station/security/prison/safe)
 "soG" = (
-/obj/effect/spawner/structure/window/reinforced,
 /obj/structure/cable,
+/obj/effect/spawner/structure/window/reinforced,
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4;
+	id = "medsecprivacy";
+	name = "Privacy Shutters"
+	},
+/obj/machinery/door/poddoor/shutters/preopen{
+	dir = 8;
 	id = "medsecprivacy";
 	name = "Privacy Shutters"
 	},
@@ -67875,13 +67572,9 @@
 "sqF" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/holopad,
 /obj/effect/turf_decal/weather/snow,
-/obj/effect/turf_decal/stripes/white/line{
-	dir = 8
-	},
-/obj/effect/turf_decal/stripes{
-	dir = 8
-	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/medical/cryo)
 "sqU" = (
@@ -68084,13 +67777,13 @@
 /turf/open/floor/iron/dark,
 /area/station/hallway/secondary/exit)
 "svm" = (
-/obj/effect/spawner/structure/window/reinforced,
 /obj/structure/cable,
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 1;
 	id = "medsecprivacy";
 	name = "Privacy Shutters"
 	},
+/obj/effect/spawner/structure/window/reinforced,
 /turf/open/floor/plating,
 /area/station/medical/treatment_center)
 "svn" = (
@@ -68163,29 +67856,6 @@
 /obj/machinery/door/firedoor,
 /turf/open/floor/iron/large,
 /area/station/hallway/primary/central)
-"swH" = (
-/obj/structure/table/reinforced,
-/obj/machinery/door/firedoor,
-/obj/machinery/door/poddoor/shutters/preopen{
-	id = "reps";
-	name = "Privacy Shutters"
-	},
-/obj/machinery/door/window/right/directional/east{
-	name = "Representative's Desk";
-	req_access = list("cent_general")
-	},
-/obj/item/phone{
-	desc = "Supposedly a direct line to Nanotrasen Central Command. It's not even plugged in.";
-	pixel_x = 3;
-	pixel_y = 3
-	},
-/obj/machinery/door/window/brigdoor/left/directional/west{
-	name = "Consultant's Desk";
-	req_access = list("cent_general");
-	unres_sides = 8
-	},
-/turf/open/floor/iron/dark,
-/area/station/command/heads_quarters/nt_rep)
 "swP" = (
 /obj/machinery/door/airlock/maintenance_hatch{
 	name = "MiniSat Maintenance"
@@ -68248,6 +67918,25 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/plating,
 /area/station/maintenance/port/aft)
+"sym" = (
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 10;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 8;
+	alpha = 120
+	},
+/obj/structure/cable,
+/obj/machinery/power/apc/auto_name/directional/west,
+/turf/open/floor/iron/white/smooth_corner{
+	dir = 4
+	},
+/area/station/medical/chemistry)
 "syo" = (
 /obj/machinery/newscaster/directional/north,
 /turf/open/floor/wood/tile,
@@ -68267,11 +67956,7 @@
 /turf/open/floor/iron/textured_large,
 /area/station/cargo/warehouse)
 "syN" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/landmark/start/blueshield,
+/obj/effect/decal/cleanable/blood/gibs/old,
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "syQ" = (
@@ -68310,21 +67995,13 @@
 /turf/open/floor/iron/edge,
 /area/station/hallway/primary/starboard)
 "szf" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 1;
-	alpha = 120
+/obj/structure/disposalpipe/segment,
+/obj/effect/mapping_helpers/airlock/access/any/medical/surgery,
+/obj/machinery/door/airlock/medical{
+	name = "Surgery A"
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 1;
-	alpha = 120
-	},
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 8
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 1
-	},
-/area/station/medical/chemistry)
+/turf/open/floor/iron,
+/area/station/medical/surgery/theatre)
 "szk" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
@@ -68958,7 +68635,6 @@
 /obj/structure/chair{
 	dir = 4
 	},
-/obj/effect/landmark/start/security_medic,
 /obj/effect/turf_decal/trimline/red/filled/line{
 	dir = 4
 	},
@@ -69403,9 +69079,6 @@
 	},
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
-"sQh" = (
-/turf/open/floor/iron/textured_large,
-/area/station/cargo/miningdock)
 "sQp" = (
 /obj/effect/turf_decal/trimline/yellow/filled/line{
 	dir = 4;
@@ -69429,27 +69102,11 @@
 /turf/open/floor/iron/dark,
 /area/station/science/robotics/lab)
 "sQH" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 4;
-	alpha = 120
+/obj/machinery/door/airlock/public/glass{
+	name = "Jim Norton's Quebecois Coffee"
 	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 4;
-	alpha = 120
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
-	dir = 10
-	},
-/obj/machinery/light/directional/east,
-/obj/machinery/requests_console/directional/east{
-	department = "Chemistry";
-	name = "Chemistry Requests Console"
-	},
-/obj/effect/mapping_helpers/requests_console/assistance,
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 4
-	},
-/area/station/medical/chemistry)
+/turf/open/floor/plating,
+/area/station/commons/vacant_room/commissary)
 "sQU" = (
 /obj/structure/chair{
 	dir = 1
@@ -69803,6 +69460,27 @@
 	},
 /turf/open/floor/iron,
 /area/station/engineering/storage/tech)
+"sXW" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/obj/structure/table/wood/fancy/blue,
+/obj/machinery/vending/wallmed/directional/north,
+/obj/item/toy/plush/lizard_plushie/greyscale{
+	name = "Hunts-the-Traitor";
+	desc = "The Blueshield's best friend, a little too eager to go after criminals and evil-doers alike. He's grounded forever.";
+	greyscale_colors = "#FF0000#000000";
+	pixel_x = 4;
+	pixel_y = 9
+	},
+/obj/item/reagent_containers/cup/glass/trophy{
+	desc = "You did good in the worst way possible.";
+	name = "Redshield 1st prize";
+	pixel_y = 14;
+	pixel_x = -8
+	},
+/turf/open/floor/wood,
+/area/station/command/heads_quarters/blueshield)
 "sYd" = (
 /obj/structure/chair/stool/bar/directional/north,
 /obj/effect/turf_decal/siding/wood{
@@ -70512,12 +70190,6 @@
 /obj/effect/spawner/random/structure/grille,
 /turf/open/floor/plating,
 /area/station/maintenance/starboard/aft)
-"tkD" = (
-/obj/effect/turf_decal/tile/yellow{
-	dir = 1
-	},
-/turf/open/floor/iron/white,
-/area/station/medical/chemistry)
 "tkP" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
@@ -70656,10 +70328,6 @@
 	},
 /area/station/cargo/miningdock)
 "tnf" = (
-/obj/effect/turf_decal/trimline/purple/warning{
-	alpha = 160;
-	dir = 1
-	},
 /turf/open/floor/iron/white/smooth_edge{
 	dir = 1
 	},
@@ -71464,7 +71132,7 @@
 "tEf" = (
 /obj/effect/turf_decal/tile/neutral/fourcorners,
 /obj/structure/rack,
-/obj/item/clothing/suit/hooded/ablative,
+/obj/item/clothing/suit/armor/laserproof,
 /obj/item/gun/energy/temperature/security,
 /obj/item/gun/energy/ionrifle,
 /turf/open/floor/iron/dark,
@@ -71780,7 +71448,7 @@
 /obj/structure/window/reinforced/plasma/spawner/directional/west,
 /obj/machinery/power/energy_accumulator/grounding_rod/anchored,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "tKF" = (
 /obj/effect/turf_decal/siding/dark{
 	dir = 4;
@@ -72155,12 +71823,10 @@
 /turf/open/floor/plating,
 /area/station/command/heads_quarters/hos)
 "tRC" = (
-/obj/effect/turf_decal/siding/dark{
-	dir = 8;
-	icon_state = "siding_plain_end"
-	},
-/obj/machinery/suit_storage_unit/blueshield,
-/turf/open/floor/engine,
+/obj/effect/mapping_helpers/broken_floor,
+/obj/structure/table_frame/wood,
+/obj/machinery/airalarm/directional/west,
+/turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "tRF" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -72311,7 +71977,6 @@
 /turf/open/floor/iron,
 /area/station/commons/fitness)
 "tUq" = (
-/obj/structure/closet/crate/goldcrate/stocked,
 /obj/effect/turf_decal/bot,
 /obj/effect/turf_decal/box,
 /turf/open/floor/iron/dark/textured_large,
@@ -72437,14 +72102,10 @@
 /turf/open/floor/iron,
 /area/station/service/janitor)
 "tWW" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 1
-	},
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 4
-	},
-/turf/open/floor/wood/parquet,
-/area/station/command/heads_quarters/nt_rep)
+/obj/effect/spawner/random/trash,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "tXa" = (
 /obj/structure/chair{
 	dir = 8
@@ -72620,14 +72281,12 @@
 /turf/open/floor/plating,
 /area/station/security/processing)
 "uay" = (
-/obj/machinery/light/directional/north,
-/obj/machinery/disposal/bin,
-/obj/structure/disposalpipe/trunk{
-	dir = 8
+/obj/effect/turf_decal/trimline/yellow/filled/warning{
+	alpha = 120;
+	dir = 6
 	},
-/obj/item/radio/intercom/directional/north,
-/turf/open/floor/iron/dark/small,
-/area/station/medical/chemistry)
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/medbay/central)
 "uaA" = (
 /obj/structure/cable,
 /obj/effect/turf_decal/stripes/line,
@@ -73032,11 +72691,11 @@
 /obj/effect/turf_decal/siding/wideplating_new/dark/corner{
 	dir = 1
 	},
+/obj/structure/filingcabinet/chestdrawer/wheeled,
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 5
 	},
 /obj/effect/turf_decal/weather/snow,
-/obj/structure/closet/crate/freezer/surplus_limbs,
 /turf/open/floor/iron/dark/smooth_corner{
 	dir = 8
 	},
@@ -73590,6 +73249,15 @@
 	},
 /turf/open/floor/iron/dark/small,
 /area/station/medical/morgue)
+"uvJ" = (
+/obj/structure/chair/comfy/brown{
+	color = "#439C1E";
+	dir = 2
+	},
+/obj/effect/landmark/start/nanotrasen_consultant,
+/obj/structure/fireplace,
+/turf/open/floor/wood/parquet,
+/area/station/command/heads_quarters/nt_rep)
 "uvL" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 1
@@ -74025,11 +73693,9 @@
 /turf/open/floor/iron/white,
 /area/station/medical/medbay/lobby)
 "uCC" = (
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 8
-	},
-/obj/structure/bed/double,
-/obj/item/bedsheet/nanotrasen/double,
+/obj/effect/decal/cleanable/blood/old,
+/obj/structure/sign/warning/vacuum/directional/east,
+/obj/machinery/light/small/directional/east,
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "uCK" = (
@@ -74254,7 +73920,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 8
 	},
-/obj/effect/landmark/start/paramedic,
 /turf/open/floor/iron/white,
 /area/station/medical/medbay/central)
 "uGz" = (
@@ -74318,14 +73983,11 @@
 	},
 /area/station/security/execution/transfer)
 "uId" = (
-/obj/machinery/holopad,
 /obj/structure/cable,
-/obj/effect/turf_decal/tile/red/opposingcorners,
-/obj/effect/turf_decal/tile/neutral/opposingcorners{
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/chair/office/light{
 	dir = 1
 	},
-/obj/machinery/computer/security/telescreen/cmo/directional/north,
-/obj/effect/landmark/start/orderly,
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "uIy" = (
@@ -74918,38 +74580,25 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/science/research)
 "uRm" = (
-/obj/machinery/button/door{
-	id = "chemistry_shutters2";
-	name = "Chemistry Shutter Control";
-	pixel_x = -24;
-	pixel_y = -6;
-	req_access = list("plumbing")
+/obj/machinery/light/directional/south,
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 10
 	},
-/obj/machinery/camera/directional/north{
-	c_tag = "Chemistry Lab North";
-	network = list("ss13","medbay")
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
 	},
-/obj/effect/turf_decal/bot_white,
-/obj/structure/rack,
-/obj/item/book/manual/wiki/plumbing{
-	pixel_x = 4;
-	pixel_y = -4
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 8
 	},
-/obj/item/book/manual/wiki/grenades,
-/obj/item/book/manual/wiki/chemistry{
-	pixel_x = -4;
-	pixel_y = 4
+/obj/machinery/disposal/bin,
+/obj/structure/disposalpipe/trunk{
+	dir = 4
 	},
-/obj/machinery/light_switch/directional/west{
-	pixel_x = -24;
-	pixel_y = 7
+/turf/open/floor/iron/white/smooth_corner{
+	dir = 4
 	},
-/obj/structure/disposalpipe/segment{
-	dir = 6
-	},
-/obj/machinery/light/directional/west,
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/chemistry)
+/area/station/medical/medbay/central)
 "uRr" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 1
@@ -75077,7 +74726,7 @@
 	},
 /obj/machinery/firealarm/directional/west,
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "uTy" = (
 /obj/effect/turf_decal/trimline/white/filled/line{
 	dir = 1;
@@ -75176,14 +74825,8 @@
 /turf/open/floor/circuit/telecomms/mainframe,
 /area/station/tcommsat/server)
 "uUY" = (
-/obj/machinery/light/floor,
-/obj/effect/turf_decal/tile/neutral/opposingcorners{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/red/opposingcorners,
-/obj/structure/chair/office/light{
-	dir = 8
-	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/computer/security/telescreen/cmo/directional/south,
 /obj/effect/landmark/start/depsec/medical,
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
@@ -75199,9 +74842,10 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/science/robotics/lab)
 "uVf" = (
-/obj/machinery/vending/boozeomat,
-/turf/closed/wall/r_wall,
-/area/station/command/heads_quarters/nt_rep)
+/obj/structure/cable,
+/obj/machinery/light/directional/west,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "uVi" = (
 /obj/structure/disposalpipe/segment,
 /obj/structure/cable,
@@ -75263,6 +74907,12 @@
 	},
 /turf/open/floor/iron/dark,
 /area/station/commons/fitness/recreation/entertainment)
+"uWo" = (
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 1
+	},
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "uWp" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -75528,15 +75178,16 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 8
 	},
+/obj/machinery/door/firedoor,
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
 /obj/effect/turf_decal/stripes/line{
 	dir = 4
 	},
-/obj/machinery/door/firedoor,
-/obj/effect/turf_decal/tile/yellow/full,
-/turf/open/floor/iron/dark/smooth_large,
+/turf/open/floor/iron/white/smooth_edge{
+	dir = 1
+	},
 /area/station/medical/medbay/central)
 "vbD" = (
 /obj/machinery/light/small/directional/south,
@@ -76429,16 +76080,6 @@
 	},
 /turf/open/floor/plating,
 /area/station/maintenance/starboard/fore)
-"vth" = (
-/obj/effect/turf_decal/trimline/blue/filled/corner{
-	dir = 1
-	},
-/obj/effect/turf_decal/siding/blue/corner{
-	color = "#8ab4cb";
-	dir = 1
-	},
-/turf/open/floor/iron/white,
-/area/station/medical/treatment_center)
 "vtB" = (
 /obj/structure/sign/poster/official/bless_this_spess/directional/north,
 /obj/effect/turf_decal/siding/wood,
@@ -76489,12 +76130,8 @@
 /turf/open/floor/iron/dark/small,
 /area/station/science/robotics/lab)
 "vuL" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 8
-	},
+/obj/effect/mapping_helpers/broken_floor,
+/obj/effect/decal/remains/human,
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "vuY" = (
@@ -76804,6 +76441,17 @@
 /obj/structure/cable,
 /turf/open/floor/iron/white,
 /area/station/science/research)
+"vBM" = (
+/obj/machinery/door/airlock/security/glass{
+	name = "Security Office"
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/structure/cable,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/turf/open/floor/iron/dark/smooth_large,
+/area/station/security/checkpoint/supply)
 "vBW" = (
 /obj/structure/table/wood,
 /obj/item/paper_bin{
@@ -76878,10 +76526,7 @@
 /obj/item/food/grown/cocoapod,
 /obj/item/food/grown/grapes,
 /obj/item/food/grown/citrus/orange,
-/obj/item/food/grown/melonlike/watermelon,
-/obj/item/food/grown/melonlike/watermelon,
 /obj/item/food/grown/wheat,
-/obj/item/food/grown/melonlike/watermelon,
 /obj/item/food/grown/citrus/lime,
 /obj/effect/turf_decal/trimline/green/filled/line{
 	dir = 4
@@ -77055,9 +76700,8 @@
 /obj/effect/turf_decal/tile/yellow{
 	dir = 1
 	},
-/obj/effect/landmark/start/chemist,
 /turf/open/floor/iron/dark,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "vGk" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
@@ -77299,19 +76943,23 @@
 /turf/open/floor/iron/textured_large,
 /area/station/cargo/office)
 "vLU" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/trimline/yellow/filled/warning{
-	alpha = 120;
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/blue/filled/warning{
 	dir = 8
 	},
-/obj/structure/disposalpipe/segment{
-	dir = 9
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
+	dir = 4
+	},
+/obj/structure/cable,
 /turf/open/floor/iron/white/smooth_edge{
 	dir = 8
 	},
-/area/station/medical/chemistry)
+/area/station/medical/surgery/theatre)
 "vLX" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating,
@@ -77333,17 +76981,14 @@
 /turf/open/floor/wood,
 /area/station/security/prison)
 "vMQ" = (
-/obj/effect/turf_decal/tile/yellow,
-/obj/effect/turf_decal/tile/blue/half{
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/red{
 	dir = 8
 	},
-/obj/effect/turf_decal/tile/blue{
-	dir = 4
-	},
-/turf/open/floor/iron/white/smooth_edge{
-	dir = 8
-	},
-/area/station/medical/chemistry)
+/turf/open/floor/iron/dark,
+/area/station/security/checkpoint/medical)
 "vMY" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 6
@@ -77763,20 +77408,7 @@
 /area/station/maintenance/abandon_cafeteria)
 "vVd" = (
 /obj/structure/cable,
-/obj/effect/turf_decal/tile/red/opposingcorners,
-/obj/effect/turf_decal/tile/neutral/opposingcorners{
-	dir = 1
-	},
-/obj/machinery/button/door/directional/north{
-	id = "medsecprivacy";
-	name = "Privacy Shutters Control";
-	req_access = list("security");
-	pixel_x = -7;
-	pixel_y = 29
-	},
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 8
-	},
+/obj/effect/landmark/start/depsec/medical,
 /turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "vVh" = (
@@ -78118,24 +77750,16 @@
 /turf/open/floor/iron,
 /area/station/security/office)
 "wbV" = (
-/obj/machinery/modular_computer/preset/command,
-/obj/effect/mapping_helpers/requests_console/announcement,
-/obj/effect/mapping_helpers/requests_console/assistance,
-/obj/effect/mapping_helpers/requests_console/information,
 /obj/machinery/button/door{
-	id = "reps";
-	name = "Privacy Shutters Control";
-	pixel_x = 26;
-	req_access = list("cent_general")
+	name = "Commissary Shutters Control";
+	id = "commissaryshutter2";
+	pixel_x = 24
 	},
-/obj/machinery/requests_console/auto_name/directional/north,
-/obj/effect/mapping_helpers/requests_console/supplies,
-/obj/effect/turf_decal/bot,
-/obj/effect/turf_decal/siding/dark{
-	dir = 5
-	},
-/turf/open/floor/carpet/green,
-/area/station/command/heads_quarters/nt_rep)
+/obj/effect/spawner/random/trash,
+/obj/effect/decal/cleanable/dirt,
+/obj/machinery/light/small/directional/north,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "wcb" = (
 /obj/machinery/door/firedoor,
 /obj/effect/turf_decal/trimline/brown/filled/warning{
@@ -78209,31 +77833,12 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
 /obj/effect/turf_decal/weather/snow,
 /obj/effect/turf_decal/siding,
-/mob/living/basic/bot/cleanbot/medbay,
 /turf/open/floor/iron/freezer,
 /area/station/medical/cryo)
 "wdF" = (
 /obj/effect/spawner/structure/window,
 /turf/open/floor/plating,
 /area/station/command/eva)
-"wdZ" = (
-/obj/effect/turf_decal/trimline/yellow/filled/line{
-	dir = 9;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 1;
-	alpha = 120
-	},
-/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
-	dir = 8;
-	alpha = 120
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 1
-	},
-/turf/open/floor/iron/white/smooth_corner,
-/area/station/medical/chemistry)
 "wed" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
@@ -78518,8 +78123,11 @@
 /turf/open/floor/plating,
 /area/station/maintenance/port/aft)
 "wjL" = (
-/turf/open/floor/iron/white/smooth_edge,
-/area/station/medical/chemistry)
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 1
+	},
+/turf/open/floor/iron/white,
+/area/station/medical/surgery/theatre)
 "wjQ" = (
 /obj/machinery/atmospherics/components/tank/air/layer4,
 /turf/open/floor/plating,
@@ -78710,10 +78318,7 @@
 /turf/open/floor/iron/dark,
 /area/station/command/heads_quarters/qm)
 "wnm" = (
-/obj/machinery/iv_drip,
 /obj/item/radio/intercom/directional/north,
-/obj/machinery/light/directional/west,
-/obj/effect/spawner/random/medical/patient_stretcher,
 /obj/structure/extinguisher_cabinet/directional/west,
 /obj/effect/turf_decal/trimline/blue/filled/line{
 	alpha = 160;
@@ -78723,12 +78328,13 @@
 	dir = 1
 	},
 /obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
-	dir = 1
-	},
-/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
 	dir = 8;
 	alpha = 160
 	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 1
+	},
+/obj/machinery/light/directional/west,
 /turf/open/floor/iron/white/smooth_corner,
 /area/station/medical/medbay/central)
 "wnq" = (
@@ -78783,16 +78389,11 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/engineering/supermatter/room)
 "woo" = (
-/obj/machinery/button/curtain{
-	id = "nt_rep_priv";
-	name = "curtain control";
-	pixel_x = 35;
-	pixel_y = 10;
-	req_access = list("cent_general");
-	dir = 4
-	},
-/turf/closed/wall/r_wall,
-/area/station/command/gateway)
+/obj/structure/disposalpipe/segment,
+/obj/effect/turf_decal/tile/yellow/fourcorners,
+/obj/machinery/smartfridge/chemistry/preloaded,
+/turf/open/floor/iron/dark/smooth_large,
+/area/station/medical/chemistry)
 "woq" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
@@ -78824,7 +78425,7 @@
 /obj/structure/window/reinforced/plasma/spawner/directional/west,
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "wpa" = (
 /obj/structure/disposalpipe/segment,
 /obj/structure/cable,
@@ -79680,7 +79281,7 @@
 /obj/structure/sign/poster/official/periodic_table/directional/north,
 /obj/machinery/vending/wardrobe/chem_wardrobe,
 /turf/open/floor/iron/dark/small,
-/area/station/medical/pharmacy)
+/area/station/medical/chemistry)
 "wDL" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 6
@@ -80089,8 +79690,15 @@
 /turf/open/floor/iron/large,
 /area/station/medical/surgery)
 "wKG" = (
-/obj/effect/turf_decal/siding/dark,
+/obj/effect/turf_decal/tile/red{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/neutral,
+/obj/effect/turf_decal/tile/neutral{
+	dir = 1
+	},
 /obj/structure/closet/secure_closet/security/med,
+/obj/item/radio/headset/headset_med,
 /obj/item/book/manual/wiki/security_space_law,
 /obj/item/screwdriver{
 	pixel_y = 10
@@ -80098,9 +79706,7 @@
 /obj/item/radio/off{
 	pixel_x = -10
 	},
-/obj/structure/cable,
-/obj/item/radio/headset/headset_med,
-/turf/open/floor/iron/dark/small,
+/turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "wKO" = (
 /obj/effect/turf_decal/trimline/yellow/filled/line{
@@ -80214,7 +79820,6 @@
 	location = "QM #3"
 	},
 /obj/effect/turf_decal/bot,
-/mob/living/basic/bot/mulebot,
 /turf/open/floor/iron/textured_large,
 /area/station/cargo/storage)
 "wNZ" = (
@@ -80439,17 +80044,24 @@
 /turf/open/floor/plating,
 /area/station/maintenance/starboard/aft)
 "wQK" = (
-/obj/item/reagent_containers/cup/bottle/epinephrine,
-/obj/item/reagent_containers/cup/bottle/multiver{
-	pixel_x = 6
-	},
-/obj/item/reagent_containers/syringe,
-/obj/machinery/light/directional/west,
-/obj/effect/turf_decal/tile/blue/full,
-/obj/structure/table/glass,
 /obj/machinery/vitals_reader/directional/north,
-/obj/machinery/firealarm/directional/west,
-/turf/open/floor/iron/dark/smooth_large,
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 9
+	},
+/obj/machinery/stasis{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/blue{
+	color = "#8ab4cb";
+	dir = 1
+	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 1
+	},
+/turf/open/floor/iron/white/smooth_corner,
 /area/station/medical/treatment_center)
 "wQN" = (
 /obj/effect/turf_decal/trimline/brown/filled/line{
@@ -80759,25 +80371,28 @@
 /turf/open/floor/iron/white/smooth_large,
 /area/station/medical/cryo)
 "wXK" = (
-/obj/effect/mapping_helpers/requests_console/assistance,
-/obj/machinery/requests_console/directional/south,
-/obj/effect/turf_decal/siding/dark{
-	dir = 1
-	},
 /obj/effect/mapping_helpers/requests_console/information,
+/obj/effect/mapping_helpers/requests_console/assistance,
 /obj/structure/table/reinforced,
-/obj/machinery/recharger{
-	pixel_x = 6
+/obj/item/storage/fancy/donut_box,
+/obj/item/pen,
+/obj/item/paper_bin{
+	pixel_x = -3;
+	pixel_y = 7
 	},
-/obj/machinery/recharger{
-	pixel_x = -5
+/obj/item/binoculars{
+	pixel_x = 5;
+	pixel_y = 7
 	},
-/obj/machinery/light_switch{
-	pixel_x = -20;
-	pixel_y = -5
+/obj/machinery/requests_console{
+	department = "Security";
+	pixel_y = -30
 	},
-/obj/machinery/firealarm/directional/west,
-/turf/open/floor/iron/dark/small,
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/neutral/opposingcorners,
+/turf/open/floor/iron/dark,
 /area/station/security/checkpoint/medical)
 "wXN" = (
 /obj/structure/railing,
@@ -80815,7 +80430,7 @@
 	},
 /obj/effect/mapping_helpers/airlock/access/any/medical/general,
 /turf/open/floor/iron/white/smooth_large,
-/area/station/medical/break_room)
+/area/station/maintenance/aft)
 "wYJ" = (
 /obj/effect/turf_decal/trimline/red/filled/corner,
 /turf/open/floor/iron/dark/smooth_corner,
@@ -80977,6 +80592,18 @@
 "xbg" = (
 /turf/closed/wall/r_wall,
 /area/station/command/vault)
+"xbP" = (
+/obj/machinery/light/directional/south,
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	alpha = 160
+	},
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 2;
+	alpha = 160
+	},
+/obj/machinery/airalarm/directional/south,
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/medbay/central)
 "xbR" = (
 /obj/effect/turf_decal/tile/purple{
 	dir = 1
@@ -81141,6 +80768,16 @@
 	dir = 1
 	},
 /area/station/cargo/warehouse)
+"xdM" = (
+/obj/structure/chair/office{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 10
+	},
+/obj/effect/landmark/start/customs_agent,
+/turf/open/floor/iron/dark,
+/area/station/security/checkpoint/supply)
 "xei" = (
 /obj/structure/table,
 /obj/item/flashlight/lamp{
@@ -81241,22 +80878,20 @@
 /turf/open/floor/grass,
 /area/station/security/prison)
 "xfl" = (
-/obj/item/storage/toolbox/mechanical{
-	pixel_y = 5
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 8
 	},
-/obj/item/clothing/head/utility/welding{
-	pixel_x = -4
-	},
-/obj/item/multitool{
-	pixel_x = 8
-	},
-/obj/structure/table/glass,
-/obj/structure/disposalpipe/segment{
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 4
 	},
-/obj/machinery/firealarm/directional/north,
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/chemistry)
+/obj/effect/turf_decal/trimline/yellow/filled/warning{
+	alpha = 120
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 10
+	},
+/turf/open/floor/iron/white/smooth_edge,
+/area/station/medical/medbay/central)
 "xfm" = (
 /obj/machinery/camera/directional/east{
 	c_tag = "Service Hallway East";
@@ -81378,7 +81013,7 @@
 /obj/structure/window/reinforced/plasma/spawner/directional/east,
 /obj/machinery/power/energy_accumulator/grounding_rod/anchored,
 /turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/area/station/engineering/supermatter)
 "xha" = (
 /obj/machinery/button/door/directional/north{
 	id = "rndbreak";
@@ -81500,6 +81135,28 @@
 /obj/machinery/light/directional/west,
 /turf/open/floor/iron/dark/textured_large,
 /area/station/hallway/primary/central)
+"xjt" = (
+/obj/effect/turf_decal/trimline/yellow/filled/line{
+	dir = 6;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 4;
+	alpha = 120
+	},
+/obj/effect/turf_decal/trimline/yellow/filled/mid_joiner{
+	dir = 2;
+	alpha = 120
+	},
+/obj/effect/turf_decal/stripes/line,
+/obj/structure/table/glass,
+/obj/machinery/reagentgrinder,
+/obj/item/stack/sheet/mineral/plasma,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/dark/smooth_corner{
+	dir = 1
+	},
+/area/station/medical/chemistry)
 "xjv" = (
 /obj/structure/table/glass,
 /obj/item/bodybag/environmental/nanotrasen{
@@ -81552,14 +81209,8 @@
 /turf/open/floor/iron/dark/textured_large,
 /area/station/hallway/primary/central)
 "xkT" = (
-/obj/machinery/light/directional/north,
-/obj/structure/dresser,
-/obj/item/modular_computer/laptop/preset/security{
-	pixel_y = 8
-	},
-/obj/machinery/light_switch/directional/north{
-	pixel_x = 7
-	},
+/obj/structure/table/wood,
+/obj/item/knife/shiv,
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/blueshield)
 "xkW" = (
@@ -82048,14 +81699,16 @@
 /turf/open/floor/wood/tile,
 /area/station/service/library)
 "xtO" = (
-/obj/structure/dresser,
-/obj/item/clothing/neck/link_scryer/loaded{
-	pixel_x = 5;
-	pixel_y = 7
+/obj/structure/sign/calendar/directional/north,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/table/wood,
+/obj/item/clipboard{
+	pixel_x = -3;
+	pixel_y = 3
 	},
-/obj/machinery/light/small/directional/north,
-/turf/open/floor/carpet/royalblack,
-/area/station/command/heads_quarters/nt_rep)
+/obj/item/pen,
+/turf/open/floor/iron,
+/area/station/commons/vacant_room/commissary)
 "xuc" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4{
 	dir = 4
@@ -82570,16 +82223,25 @@
 /turf/open/floor/wood,
 /area/station/maintenance/aft)
 "xDl" = (
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 1
-	},
-/obj/machinery/light/directional/south,
 /obj/machinery/firealarm/directional/south,
 /obj/effect/turf_decal/siding/dark{
 	dir = 4
 	},
 /turf/open/floor/wood/parquet,
 /area/station/command/heads_quarters/nt_rep)
+"xDp" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/trimline/white/filled/line{
+	alpha = 160
+	},
+/obj/effect/turf_decal/trimline/purple/line{
+	alpha = 200;
+	dir = 2;
+	color = "#a56dc2"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/iron,
+/area/station/science/explab)
 "xDL" = (
 /obj/machinery/firealarm/directional/west,
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
@@ -83132,18 +82794,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/open/floor/iron,
 /area/station/hallway/primary/fore)
-"xPm" = (
-/obj/structure/closet/secure_closet/nanotrasen_consultant,
-/obj/item/clothing/accessory/medal/gold/ordom,
-/obj/item/clothing/accessory/medal/silver/bureaucracy,
-/obj/item/hand_labeler,
-/obj/machinery/newscaster/directional/north,
-/obj/item/stack/sheet/mineral/wood/fifty,
-/obj/item/lighter/royal,
-/obj/item/clothing/accessory/pocketprotector,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
-/turf/open/floor/carpet/royalblack,
-/area/station/command/heads_quarters/nt_rep)
 "xPs" = (
 /obj/effect/turf_decal/trimline/red/filled/line,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -83328,8 +82978,12 @@
 	},
 /obj/structure/table/glass,
 /obj/item/reagent_containers/spray/cleaner,
+/obj/item/toy/figure/md{
+	pixel_x = 10;
+	pixel_y = 4
+	},
 /turf/open/floor/iron/white,
-/area/station/medical/break_room)
+/area/station/medical/medbay/aft)
 "xSo" = (
 /obj/effect/mapping_helpers/airlock/access/any/supply/general,
 /obj/machinery/door/airlock/mining{
@@ -83337,6 +82991,18 @@
 	},
 /turf/open/floor/iron/large,
 /area/station/cargo/warehouse)
+"xSB" = (
+/obj/item/soap/deluxe,
+/obj/item/bikehorn/rubberducky,
+/obj/structure/curtain,
+/obj/machinery/shower/directional/south,
+/obj/machinery/light/small/directional/south,
+/obj/effect/turf_decal/siding/thinplating_new/light/end{
+	color = "#a3bfbc";
+	dir = 2
+	},
+/turf/open/floor/iron/freezer,
+/area/station/medical/break_room)
 "xSH" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 10
@@ -83551,8 +83217,8 @@
 /turf/open/floor/wood,
 /area/station/service/bar)
 "xXp" = (
-/turf/closed/wall,
-/area/station/medical/break_room)
+/turf/open/floor/iron/dark/small,
+/area/station/medical/surgery/theatre)
 "xXy" = (
 /obj/machinery/light/directional/north,
 /obj/effect/turf_decal/siding/dark{
@@ -83582,14 +83248,17 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/engineering/supermatter/room)
 "xYA" = (
-/obj/effect/turf_decal/tile/yellow/fourcorners,
-/obj/machinery/smartfridge/chemistry/preloaded,
-/obj/machinery/door/poddoor/preopen{
-	id = "chemistry_shutters2";
-	name = "Chemistry Shutter"
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 4
 	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/station/medical/treatment_center)
+/obj/effect/turf_decal/trimline/blue/filled/mid_joiner{
+	dir = 4
+	},
+/obj/machinery/light/directional/east,
+/turf/open/floor/iron/white/smooth_edge{
+	dir = 4
+	},
+/area/station/medical/surgery/theatre)
 "xYD" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/effect/turf_decal/trimline/neutral/filled/line{
@@ -84015,17 +83684,8 @@
 /turf/open/floor/wood,
 /area/station/command/heads_quarters/captain)
 "yhq" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/wood{
-	dir = 8
-	},
-/obj/effect/turf_decal/tile/dark_blue/opposingcorners,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 8
-	},
-/turf/open/floor/iron/dark,
+/obj/structure/flora/ocean/seaweed,
+/turf/open/space/basic,
 /area/station/command/heads_quarters/blueshield)
 "yhM" = (
 /obj/machinery/door/poddoor/shutters{
@@ -105455,7 +105115,7 @@ hfL
 pkb
 aPz
 aWx
-csZ
+aPz
 abt
 ioz
 bxu
@@ -106210,10 +105870,10 @@ btX
 aph
 tRC
 rbV
-iNM
-aDj
-bjj
-aFX
+nFa
+cyz
+ciq
+mEE
 aHj
 riu
 iNM
@@ -106271,7 +105931,7 @@ bCq
 bCq
 oWX
 gYQ
-oac
+tlT
 bCq
 bHE
 fHt
@@ -106464,16 +106124,16 @@ arP
 arP
 arP
 btX
-aph
+csZ
 mXg
-aJa
-iNM
-aDi
-bjn
+sXW
+mXg
+aDx
+mEE
 ewj
 aJA
 rID
-lsM
+iNM
 nwd
 cyT
 xPz
@@ -106722,30 +106382,30 @@ axR
 bli
 skL
 aph
-rIa
+sXW
 vuL
-iNM
+syN
 aDx
 aFW
 apg
 bCx
 aps
-pLA
+iNM
 jWS
 aMU
 aLE
 mfK
 aSs
 pcB
-bJO
+fQa
 avD
 xPm
 fJu
 uVf
 hMP
 oXE
-pIc
-avD
+oHm
+ctp
 bfj
 aZK
 bia
@@ -106978,16 +106638,16 @@ arP
 arP
 aqR
 eup
-aph
+aqR
 nFa
 syN
-fwj
-jnf
+mXg
+cyz
 yhq
-fXT
 mEE
-ghm
-lsM
+mEE
+ewj
+iNM
 neo
 jTW
 gDC
@@ -106995,14 +106655,14 @@ xzg
 aPQ
 jAm
 nqD
-avD
+ctp
 xtO
-aYi
+oHm
 nzH
 nxi
 cPF
 tWW
-avD
+ctp
 aZH
 aZK
 uKZ
@@ -107238,12 +106898,12 @@ aka
 aph
 xkT
 uCC
-iNM
+nFa
 cyz
-nNp
-dhN
+mEE
+mEE
 ciq
-jpp
+mEE
 iNM
 tYP
 aMV
@@ -107252,14 +106912,14 @@ nMz
 nMz
 nMz
 nMz
-avD
+ctp
 avD
 cSX
 avD
-tfp
+uvJ
 qPX
 dfJ
-avD
+ctp
 aZH
 dpP
 moc
@@ -107511,12 +107171,12 @@ gsO
 wmt
 ctp
 meW
-vBW
-ouv
+oHm
+oHm
 aCB
-qjk
-ljQ
-avD
+qPX
+nzH
+ctp
 tTE
 nMg
 cNJ
@@ -107765,15 +107425,15 @@ xnI
 ees
 iLN
 urE
-mAX
-avD
-pNh
-epc
-avr
+ovL
+sQH
 oHm
-mbW
+oHm
+nzH
+oHm
+kUQ
 xDl
-avD
+ctp
 aZH
 oZu
 snE
@@ -108020,17 +107680,17 @@ xyP
 jTW
 aLE
 sFy
-ovL
+ooT
 uzP
 jca
-avD
+ctp
 wbV
-iSB
-gES
-aAB
-hSa
+oHm
+oHm
+oHm
+dCU
 nCP
-avD
+ctp
 beA
 feh
 kVU
@@ -108266,7 +107926,7 @@ eup
 aph
 xKN
 hfv
-woo
+xKN
 mGP
 xKN
 hfv
@@ -108280,14 +107940,14 @@ nMz
 krl
 pbM
 cIF
-avD
-avD
-swH
-snW
+ctp
+ctp
+baU
+baU
 baU
 nXi
-avD
-avD
+ctp
+ctp
 bfn
 sTk
 rFw
@@ -108537,14 +108197,14 @@ aJw
 tfl
 tfl
 tfl
-avD
+ctp
 mPr
-bbQ
+orS
 orS
 rbC
 nrB
 gcO
-avD
+ctp
 bHg
 aZK
 cNI
@@ -108780,7 +108440,7 @@ oRW
 aph
 cGL
 mRr
-gwP
+iAn
 kdW
 kMt
 amM
@@ -109294,7 +108954,7 @@ cfF
 aph
 oLG
 tWK
-iAn
+rgF
 kDg
 uFS
 kuT
@@ -113736,7 +113396,7 @@ aLR
 cfb
 cfb
 ccw
-cfg
+jSP
 cgR
 ddF
 cii
@@ -117560,7 +117220,7 @@ vdC
 fqN
 bIH
 caS
-dld
+cnc
 phS
 pfR
 bKI
@@ -117809,17 +117469,17 @@ mtV
 bqM
 hTU
 hTU
-bwv
-bwv
-bwv
-bwv
-hTU
-hTU
-hTU
+bwG
+bwG
+bwG
+bwG
+bwG
+bwG
+bwG
 pJJ
-hTU
-hTU
-hTU
+bwG
+bwG
+bwG
 hxs
 bLK
 bMS
@@ -118064,18 +117724,18 @@ bob
 bfF
 rhi
 qPQ
-hTU
+uvJ
 uRm
-wdZ
+bwG
+dld
+aDi
 kwq
-kwq
-kwq
-fLw
+bzS
 eqn
 hTE
 vLU
 aUu
-tTH
+sym
 qbE
 bKJ
 rgU
@@ -118321,18 +117981,18 @@ qnW
 nlN
 aeP
 geH
-bLX
+hjZ
 mDT
-eQl
-bui
-bip
-bip
-bip
-bip
-bip
+bwG
+cSX
+xXp
+bzS
+bzS
+eqn
+rTJ
 bCE
 bip
-ked
+eXr
 hTU
 hxs
 bLK
@@ -118577,7 +118237,7 @@ bkL
 pAR
 bjQ
 hrW
-bRf
+fXE
 bwv
 bJG
 szf
@@ -118589,7 +118249,7 @@ bip
 bip
 bRs
 bip
-tUQ
+rlN
 hTU
 hxs
 bLK
@@ -118834,7 +118494,7 @@ owD
 lhu
 rrM
 oCW
-mNt
+gWa
 hTU
 xfl
 ize
@@ -118846,7 +118506,7 @@ gDa
 gDa
 psY
 bip
-jVN
+fxI
 qbE
 hxs
 bLK
@@ -119092,18 +118752,18 @@ bod
 bpt
 eAS
 hVY
-hTU
+hVY
 uay
-rQe
-bui
-myc
-vMQ
+bwG
+ryQ
+uWo
 bzS
 bzS
-bzS
+eqn
+rTJ
 pPI
 bip
-vMl
+hGL
 hTU
 hxs
 bLK
@@ -119352,7 +119012,7 @@ ruy
 hTU
 bvj
 bwG
-bHv
+gGW
 gIQ
 tkD
 bip
@@ -119360,7 +119020,7 @@ bip
 bip
 bip
 bip
-jVN
+fxI
 hTU
 hxs
 bLK
@@ -119609,7 +119269,7 @@ llj
 jtt
 bvh
 fKL
-uun
+ryQ
 bip
 eeP
 bip
@@ -119617,7 +119277,7 @@ bip
 bip
 oSN
 bip
-jVN
+fxI
 qbE
 hxs
 bIH
@@ -119862,11 +119522,11 @@ juH
 sdT
 pVg
 bpN
-eiq
+sWE
 jtt
 btg
 bDR
-rKf
+xjt
 bFv
 qcs
 sQp
@@ -119874,7 +119534,7 @@ sQH
 sQp
 qMM
 nfH
-hTY
+pLW
 hTU
 hxs
 bIH
@@ -120121,17 +119781,17 @@ rPV
 uYv
 gpB
 wvH
-bCQ
-bCQ
-xYA
-aUt
+eFO
+dhN
+bFv
+gDa
 oOE
-bCQ
-bCQ
+nTs
+mDC
 okA
 rBC
-okA
-bza
+vMQ
+pIc
 hDl
 hxs
 bIH
@@ -120356,7 +120016,7 @@ aMC
 aNI
 eIf
 bwS
-rgF
+lcd
 acN
 lcd
 kmD
@@ -120380,11 +120040,11 @@ tRt
 wvH
 wQK
 bwD
-ooT
-hUg
-klp
+irF
+irF
+rPy
 bCN
-svm
+mDC
 mQU
 vVd
 fHi
@@ -120636,12 +120296,12 @@ cdP
 eiq
 wvH
 kcL
-rPH
-vth
-lFc
+irF
+irF
+irF
 irF
 bCO
-svm
+bjj
 rQw
 uId
 uUY
@@ -120896,7 +120556,7 @@ mzy
 fUZ
 rHD
 ykp
-rPy
+irF
 pEd
 svm
 wKG
@@ -121140,8 +120800,8 @@ iKz
 pJv
 bfH
 sFj
-fya
-eFO
+tnf
+eKq
 nfn
 uCB
 boj
@@ -121486,7 +121146,7 @@ pjU
 pjU
 cvX
 cvX
-nTs
+cvX
 cvX
 cwq
 cwq
@@ -121926,7 +121586,7 @@ hrd
 dAP
 qQu
 iqC
-bfG
+wvH
 uQH
 pHl
 bFA
@@ -123760,7 +123420,7 @@ bzs
 bzs
 cdL
 bzs
-caI
+uRx
 bzs
 bzs
 bzs
@@ -123932,7 +123592,7 @@ arf
 qar
 arf
 cTF
-fnC
+cTF
 jZq
 scA
 arf
@@ -124749,19 +124409,19 @@ gyG
 ktF
 lHs
 tdF
-mDC
+fGx
 bsN
 pZN
 aUV
 bCZ
 bEk
 bsM
-xXp
+pSk
 bFP
-xXp
+pSk
 bKQ
 uTu
-xXp
+pSk
 gjC
 bNd
 dQC
@@ -125269,13 +124929,13 @@ inY
 bBQ
 qaV
 bEl
-bsM
+jnf
 bHb
 bIw
 slW
 bKT
 mhU
-xXp
+pSk
 oeX
 bNd
 hIZ
@@ -125533,7 +125193,7 @@ hGO
 lyl
 ncB
 xXp
-mcA
+xSB
 bNd
 cKG
 jRA
@@ -128079,10 +127739,9 @@ rqA
 ewl
 bfV
 bhv
-biK
 cQg
 blz
-oyG
+bly
 gTp
 bpR
 naP

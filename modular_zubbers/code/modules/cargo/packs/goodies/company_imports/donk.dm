@@ -2,7 +2,7 @@
 	subcategory = "Donk Co."
 
 /datum/supply_pack/company_import/donk/food
-	cost = PAYCHECK_CREW
+	cost = PAYCHECK_COMMAND * 2.5
 
 /datum/supply_pack/company_import/donk/food/ready_donk
 	item_type = /obj/item/food/ready_donk
@@ -33,35 +33,35 @@
 
 /datum/supply_pack/company_import/donk/merch/donk_carpet
 	item_type = /obj/item/stack/tile/carpet/donk/thirty
-	cost = PAYCHECK_CREW
+	cost = PAYCHECK_COMMAND * 3
 
 /datum/supply_pack/company_import/donk/merch/tacticool_turtleneck
 	item_type = /obj/item/clothing/under/syndicate/tacticool
-	cost = PAYCHECK_CREW
+	cost = PAYCHECK_COMMAND * 2
 
 /datum/supply_pack/company_import/donk/merch/tacticool_turtleneck_skirt
 	item_type = /obj/item/clothing/under/syndicate/tacticool/skirt
-	cost = PAYCHECK_CREW
+	cost = PAYCHECK_COMMAND * 2
 
 /datum/supply_pack/company_import/donk/merch/fake_centcom_turtleneck
 	item_type = /obj/item/clothing/under/rank/centcom/officer/replica
-	cost = PAYCHECK_CREW
+	cost = PAYCHECK_COMMAND * 2
 
 /datum/supply_pack/company_import/donk/merch/fake_centcom_turtleneck_skirt
 	item_type = /obj/item/clothing/under/rank/centcom/officer_skirt/replica
-	cost = PAYCHECK_CREW
+	cost = PAYCHECK_COMMAND * 2
 
 /datum/supply_pack/company_import/donk/merch/snack_rig
 	item_type = /obj/item/storage/belt/military/snack
-	cost = PAYCHECK_COMMAND
+	cost = PAYCHECK_COMMAND * 3
 
 /datum/supply_pack/company_import/donk/merch/fake_syndie_suit
 	item_type = /obj/item/storage/box/fakesyndiesuit
-	cost = PAYCHECK_CREW
+	cost = PAYCHECK_COMMAND * 4.5
 
 /datum/supply_pack/company_import/donk/merch/valid_bloon
 	item_type = /obj/item/toy/balloon/arrest
-	cost = PAYCHECK_CREW
+	cost = PAYCHECK_COMMAND * 1.5
 
 /datum/supply_pack/company_import/donk/foamforce/foam_baton
 	item_type = /obj/item/foam_baton
@@ -73,58 +73,58 @@
 
 /datum/supply_pack/company_import/donk/foamforce/foam_pistol
 	item_type = /obj/item/gun/ballistic/automatic/pistol/toy
-	cost = PAYCHECK_COMMAND
+	cost = PAYCHECK_COMMAND * 5
 
 /datum/supply_pack/company_import/donk/foamforce/foam_shotgun
 	item_type = /obj/item/gun/ballistic/shotgun/toy/riot
-	cost = PAYCHECK_COMMAND
-
-/datum/supply_pack/company_import/donk/foamforce/foam_smg
-	item_type = /obj/item/gun/ballistic/automatic/toy/riot
-	cost = PAYCHECK_COMMAND * 3
-
-/datum/supply_pack/company_import/donk/foamforce/foam_c20
-	item_type = /obj/item/gun/ballistic/automatic/c20r/toy/unrestricted
-	cost = PAYCHECK_COMMAND * 3
-
-/datum/supply_pack/company_import/donk/foamforce/foam_lmg
-	item_type = /obj/item/gun/ballistic/automatic/l6_saw/toy/unrestricted
 	cost = PAYCHECK_COMMAND * 5
+
+// /datum/supply_pack/company_import/donk/foamforce/foam_smg
+// 	item_type = /obj/item/gun/ballistic/automatic/toy/riot
+// 	cost = PAYCHECK_COMMAND * 7.5
+
+// /datum/supply_pack/company_import/donk/foamforce/foam_c20
+// 	item_type = /obj/item/gun/ballistic/automatic/c20r/toy/unrestricted
+// 	cost = PAYCHECK_COMMAND * 8
+
+// /datum/supply_pack/company_import/donk/foamforce/foam_lmg
+// 	item_type = /obj/item/gun/ballistic/automatic/l6_saw/toy/unrestricted
+// 	cost = PAYCHECK_COMMAND * 5
 
 /datum/supply_pack/company_import/donk/foamforce/foam_turret
 	item_type = /obj/item/storage/toolbox/emergency/turret/mag_fed/toy/pre_filled
-	cost = PAYCHECK_COMMAND * 4
+	cost = PAYCHECK_COMMAND * 6.5
 
-/datum/supply_pack/company_import/donk/mod_modules
-	cost = PAYCHECK_COMMAND
+// /datum/supply_pack/company_import/donk/mod_modules
+// 	cost = PAYCHECK_COMMAND
 
-/datum/supply_pack/company_import/donk/mod_modules/dart_collector_safe
-	item_type = /obj/item/mod/module/recycler/donk/safe
-	cost = PAYCHECK_COMMAND
+// /datum/supply_pack/company_import/donk/mod_modules/dart_collector_safe
+// 	item_type = /obj/item/mod/module/recycler/donk/safe
+// 	cost = PAYCHECK_COMMAND
 
-/datum/supply_pack/company_import/donk/mod_modules/dart_collector
-	item_type = /obj/item/mod/module/recycler/donk
-	cost = PAYCHECK_COMMAND * 4
+// /datum/supply_pack/company_import/donk/mod_modules/dart_collector
+// 	item_type = /obj/item/mod/module/recycler/donk
+// 	cost = PAYCHECK_COMMAND * 4
 
 /datum/supply_pack/company_import/donk/foamforce_ammo
-	cost = PAYCHECK_CREW
+	cost = PAYCHECK_COMMAND * 2
 
 /datum/supply_pack/company_import/donk/foamforce_ammo/darts
 	item_type = /obj/item/ammo_box/foambox
-	cost = PAYCHECK_LOWER
+	cost = PAYCHECK_COMMAND * 2
 
 /datum/supply_pack/company_import/donk/foamforce_ammo/riot_darts
 	item_type = /obj/item/ammo_box/foambox/riot
-	cost = PAYCHECK_COMMAND * 1.5
+	cost = PAYCHECK_COMMAND * 4.5
 
 /datum/supply_pack/company_import/donk/foamforce_ammo/pistol_mag
 	item_type = /obj/item/ammo_box/magazine/toy/pistol
 
-/datum/supply_pack/company_import/donk/foamforce_ammo/smg_mag
-	item_type = /obj/item/ammo_box/magazine/toy/smg
+// /datum/supply_pack/company_import/donk/foamforce_ammo/smg_mag
+// 	item_type = /obj/item/ammo_box/magazine/toy/smg
 
-/datum/supply_pack/company_import/donk/foamforce_ammo/smgm45_mag
-	item_type = /obj/item/ammo_box/magazine/toy/smgm45
+// /datum/supply_pack/company_import/donk/foamforce_ammo/smgm45_mag
+// 	item_type = /obj/item/ammo_box/magazine/toy/smgm45
 
-/datum/supply_pack/company_import/donk/foamforce_ammo/m762_mag
-	item_type = /obj/item/ammo_box/magazine/toy/m762
+// /datum/supply_pack/company_import/donk/foamforce_ammo/m762_mag
+// 	item_type = /obj/item/ammo_box/magazine/toy/m762
